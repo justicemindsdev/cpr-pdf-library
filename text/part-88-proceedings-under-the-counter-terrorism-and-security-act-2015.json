@@ -10,268 +10,346 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nI APPLICATION OF THIS PART\nScope and interpretation Rule 88.1\nModification to the overriding objective Rule 88.2\nII PERMISSION APPLICATIONS, REVIEWS AND REFERENCES TO THE HIGH COURT RELATING TO TEMPORARY EXCLUSION ORDERS\nScope of this Section Rule 88.3\nApplication for permission to impose a TEO Rule 88.4\nReference of TEO imposed without permission Rule 88.5\nApplication for review under section 11 of the Act Rule 88.6\nApplications (general) and modification of Part 8 Rule 88.7\nReview applications Rule 88.8\nFixing of directions hearing date Rule 88.9\nService of the claim form and accompanying documents Rule 88.10\nAcknowledgment of service Rule 88.11\nDirections hearing Rule 88.12\nResponse by the Secretary of State Rule 88.13\nFiling and service of evidence Rule 88.14\nIII APPEALS TO THE COURT OF APPEAL\nModification of Part 52 (appeals) Rule 88.15\nIV GENERAL PROVISIONS\nScope of this Section Rule 88.16\nAddress for filing proceedings Rule 88.17\nApplications for anonymity Rule 88.18\nNotification of hearings Rule 88.19\nProceedings which must be determined at a hearing Rule 88.20\nHearings in private Rule 88.21\nAppointment of a special advocate Rule 88.22\nFunctions of a special advocate Rule 88.23\nSpecial advocate: communicating about proceedings Rule 88.24\nModification of the general rules of evidence and disclosure Rule 88.25\nFiling and service of relevant material Rule 88.26\nClosed material Rule 88.27\nConsideration of the Secretary of State’s objection or application Rule 88.28\nOrder of filing and serving material and written submissions Rule 88.29\nFailure to comply with directions Rule 88.30\nJudgments Rule 88.31\nApplication by the Secretary of State or relevant person for reconsideration of decision Rule 88.32\nSupply of court documents Rule 88.33"
+   "words": "Contents of this Part\nTitle Number\nI APPLICATION OF THIS PART\nScope and interpretation Rule 88.1\nModification to the overriding objective Rule 88.2\nII PERMISSION APPLICATIONS, REVIEWS AND REFERENCES TO THE HIGH COURT RELATING TO TEMPORARY EXCLUSION ORDERS\nScope of this Section Rule 88.3\nApplication for permission to impose a TEO Rule 88.4\nReference of TEO imposed without permission Rule 88.5\nApplication for review under section 11 of the Act Rule 88.6\nApplications (general) and modification of Part 8 Rule 88.7\nReview applications Rule 88.8\nFixing of directions hearing date Rule 88.9\nService of the claim form and accompanying documents Rule 88.10\nAcknowledgment of service Rule 88.11\nDirections hearing Rule 88.12\nResponse by the Secretary of State Rule 88.13\nFiling and service of evidence Rule 88.14\nIII APPEALS TO THE COURT OF APPEAL\nModification of Part 52 (appeals) Rule 88.15\nIV GENERAL PROVISIONS\nScope of this Section Rule 88.16\nAddress for filing proceedings Rule 88.17\nApplications for anonymity Rule 88.18\nNotification of hearings Rule 88.19\nProceedings which must be determined at a hearing Rule 88.20\nHearings in private Rule 88.21\nAppointment of a special advocate Rule 88.22\nFunctions of a special advocate Rule 88.23\nSpecial advocate: communicating about proceedings Rule 88.24\nModification of the general rules of evidence and disclosure Rule 88.25\nFiling and service of relevant material Rule 88.26\nClosed material Rule 88.27\nConsideration of the Secretary of State’s objection or application Rule 88.28\nOrder of filing and serving material and written submissions Rule 88.29\nFailure to comply with directions Rule 88.30\nJudgments Rule 88.31\nApplication by the Secretary of State or relevant person for reconsideration of decision Rule 88.32\nSupply of court documents Rule 88.33",
+   "name": "CPR Part 88, opening text",
+   "page": 1
   },
   {
    "ref": "CPR Part 88, I APPLICATION OF THIS PART",
    "label": "",
    "heading": "I APPLICATION OF THIS PART",
    "anchor": "I",
-   "words": "I APPLICATION OF THIS PART"
+   "words": "I APPLICATION OF THIS PART",
+   "name": "CPR Part 88, I APPLICATION OF THIS PART",
+   "page": 1
   },
   {
    "ref": "CPR 88.1",
    "label": "88.1",
    "heading": "Scope and interpretation",
    "anchor": "88.1",
-   "words": "Scope and interpretation\n88.1\n(1) This Part contains rules about—\n(a) TEO proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings.\n(2) In this Part—\n(a) “the Act” means the Counter-Terrorism and Security Act 2015;\n(b) “closed material” means any relevant material that the Secretary of State objects to disclosing to a relevant party on the grounds that disclosure is contrary to the public interest;\n(c) “legal representative” is to be construed in accordance with paragraph 4(4)(b) of Schedule 3 to the Act;\n(d) “TEO” means a temporary exclusion order (which has the same meaning as in section 2 of the Act);\n(e) “open material” means any relevant material that the Secretary of State does not object to disclosing to a relevant party on the grounds that disclosure is contrary to the public interest;\n(f) “relevant material” means the material described in paragraph 3(1)(a) to (c) of Schedule 3 to the Act;\n(g) “relevant party” means any party to the proceedings other than the Secretary of State;\n(h) “special advocate” means a person appointed under paragraph 10(1) of Schedule 3 to the Act;\n(i) “TEO proceedings” has the same meaning as in paragraph 1 of Schedule 3 to the Act;\n(j) “TEO subject” means an individual on whom the Secretary of State has imposed, or is proposing to impose, a TEO.\n(3) For the purposes of this Part, disclosure is contrary to the public interest if it is made contrary to the interests of national security, the international relations of the United Kingdom or the detection and prevention of crime, or in any other circumstances where disclosure is likely to harm the public interest."
+   "words": "Scope and interpretation\n88.1\n(1) This Part contains rules about—\n(a) TEO proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings.\n(2) In this Part—\n(a) “the Act” means the Counter-Terrorism and Security Act 2015;\n(b) “closed material” means any relevant material that the Secretary of State objects to disclosing to a relevant party on the grounds that disclosure is contrary to the public interest;\n(c) “legal representative” is to be construed in accordance with paragraph 4(4)(b) of Schedule 3 to the Act;\n(d) “TEO” means a temporary exclusion order (which has the same meaning as in section 2 of the Act);\n(e) “open material” means any relevant material that the Secretary of State does not object to disclosing to a relevant party on the grounds that disclosure is contrary to the public interest;\n(f) “relevant material” means the material described in paragraph 3(1)(a) to (c) of Schedule 3 to the Act;\n(g) “relevant party” means any party to the proceedings other than the Secretary of State;\n(h) “special advocate” means a person appointed under paragraph 10(1) of Schedule 3 to the Act;\n(i) “TEO proceedings” has the same meaning as in paragraph 1 of Schedule 3 to the Act;\n(j) “TEO subject” means an individual on whom the Secretary of State has imposed, or is proposing to impose, a TEO.\n(3) For the purposes of this Part, disclosure is contrary to the public interest if it is made contrary to the interests of national security, the international relations of the United Kingdom or the detection and prevention of crime, or in any other circumstances where disclosure is likely to harm the public interest.",
+   "name": "CPR 88.1",
+   "page": 3
   },
   {
    "ref": "CPR 88.2",
    "label": "88.2",
    "heading": "Modification to the overriding objective",
    "anchor": "88.2",
-   "words": "Modification to the overriding objective\n88.2\n(1) Where any of the rules in this Part applies, the overriding objective in Part 1, and so far as possible any other rule, must be read and given effect in a way which is compatible with the duty set out in paragraph (2).\n(2) The court must ensure that information is not disclosed contrary to the public interest.\n(3) Subject to paragraph (2), the court must satisfy itself that the material available to it enables it properly to determine proceedings."
+   "words": "Modification to the overriding objective\n88.2\n(1) Where any of the rules in this Part applies, the overriding objective in Part 1, and so far as possible any other rule, must be read and given effect in a way which is compatible with the duty set out in paragraph (2).\n(2) The court must ensure that information is not disclosed contrary to the public interest.\n(3) Subject to paragraph (2), the court must satisfy itself that the material available to it enables it properly to determine proceedings.",
+   "name": "CPR 88.2",
+   "page": 4
   },
   {
    "ref": "CPR Part 88, II PERMISSION APPLICATIONS, REVIEWS AND REFERENCES TO THE HIGH COURT RELATING TO TEMPORARY EXCLUSION ORDERS",
    "label": "",
    "heading": "II PERMISSION APPLICATIONS, REVIEWS AND REFERENCES TO THE HIGH COURT RELATING TO TEMPORARY EXCLUSION ORDERS",
    "anchor": "II",
-   "words": "II PERMISSION APPLICATIONS, REVIEWS AND REFERENCES TO THE HIGH COURT RELATING TO TEMPORARY EXCLUSION ORDERS"
+   "words": "II PERMISSION APPLICATIONS, REVIEWS AND REFERENCES TO THE HIGH COURT RELATING TO TEMPORARY EXCLUSION ORDERS",
+   "name": "CPR Part 88, II PERMISSION APPLICATIONS, REVIEWS AND REFERENCES TO THE HIGH COURT RELATING TO TEMPORARY EXCLUSION ORDERS",
+   "page": 4
   },
   {
    "ref": "CPR 88.3",
    "label": "88.3",
    "heading": "Scope of this Section",
    "anchor": "88.3",
-   "words": "Scope of this Section\n88.3 This Section contains rules about—\n(a) applications under section 3(1)(b) of the Act (application for permission to impose a TEO);\n(b) references under paragraph 3(1) of Schedule 2 to the Act (reference of the imposition of measures imposed without permission); and\n(c) applications to the High Court under section 11 of the Act (applications to the court to review decisions of the Secretary of State relating to a TEO)."
+   "words": "Scope of this Section\n88.3 This Section contains rules about—\n(a) applications under section 3(1)(b) of the Act (application for permission to impose a TEO);\n(b) references under paragraph 3(1) of Schedule 2 to the Act (reference of the imposition of measures imposed without permission); and\n(c) applications to the High Court under section 11 of the Act (applications to the court to review decisions of the Secretary of State relating to a TEO).",
+   "name": "CPR 88.3",
+   "page": 4
   },
   {
    "ref": "CPR 88.4",
    "label": "88.4",
    "heading": "Application for permission to impose a TEO",
    "anchor": "88.4",
-   "words": "Application for permission to impose a TEO\n88.4 An application under section 3(1)(b) of the Act for permission to impose a TEO must be made by the Secretary of State filing with the court—\n(a) a statement of reasons to support the application;\n(b) any relevant material of which the Secretary of State is aware at that stage; and\n(c) any written submissions."
+   "words": "Application for permission to impose a TEO\n88.4 An application under section 3(1)(b) of the Act for permission to impose a TEO must be made by the Secretary of State filing with the court—\n(a) a statement of reasons to support the application;\n(b) any relevant material of which the Secretary of State is aware at that stage; and\n(c) any written submissions.",
+   "name": "CPR 88.4",
+   "page": 4
   },
   {
    "ref": "CPR 88.5",
    "label": "88.5",
    "heading": "Reference of TEO imposed without permission",
    "anchor": "88.5",
-   "words": "Reference of TEO imposed without permission\n88.5 A reference under paragraph 3(1) of Schedule 2 to the Act of the imposition of a TEO imposed without permission must be made by the Secretary of State filing with the court—\n(a) a statement of reasons for imposing the TEO;\n(b) any relevant material of which the Secretary of State is aware at that stage; and\n(c) any written submissions."
+   "words": "Reference of TEO imposed without permission\n88.5 A reference under paragraph 3(1) of Schedule 2 to the Act of the imposition of a TEO imposed without permission must be made by the Secretary of State filing with the court—\n(a) a statement of reasons for imposing the TEO;\n(b) any relevant material of which the Secretary of State is aware at that stage; and\n(c) any written submissions.",
+   "name": "CPR 88.5",
+   "page": 4
   },
   {
    "ref": "CPR 88.6",
    "label": "88.6",
    "heading": "Application for review under section 11 of the Act",
    "anchor": "88.6",
-   "words": "Application for review under section 11 of the Act\n88.6 Rules 88.7 to 88.14 apply to a review under section 11 of the Act."
+   "words": "Application for review under section 11 of the Act\n88.6 Rules 88.7 to 88.14 apply to a review under section 11 of the Act.",
+   "name": "CPR 88.6",
+   "page": 4
   },
   {
    "ref": "CPR 88.7",
    "label": "88.7",
    "heading": "Applications (general) and modification of Part 8",
    "anchor": "88.7",
-   "words": "Applications (general) and modification of Part 8\n88.7\n(1) An application to the court to review a decision under section 11 of the Act (“a review application”) must be made pursuant to Part 8, as modified by this Part, and subject to paragraph (2).\n(2) The following rules do not apply to a review application—\n(a) rule 8.1(3) (court may order claim to continue as if claimant had not used Part 8 procedure);\n(b) rule 8.2A (issue of claim form without naming defendants)1;\n(c) rule 8.4 (consequence of not filing an acknowledgment of service);\n(d) rule 8.5 (filing and serving written evidence);\n(e) rule 8.6 (evidence – general); and\n(f) rule 8.8 (defendant objects to use of Part 8)."
+   "words": "Applications (general) and modification of Part 8\n88.7\n(1) An application to the court to review a decision under section 11 of the Act (“a review application”) must be made pursuant to Part 8, as modified by this Part, and subject to paragraph (2).\n(2) The following rules do not apply to a review application—\n(a) rule 8.1(3) (court may order claim to continue as if claimant had not used Part 8 procedure);\n(b) rule 8.2A (issue of claim form without naming defendants)1;\n(c) rule 8.4 (consequence of not filing an acknowledgment of service);\n(d) rule 8.5 (filing and serving written evidence);\n(e) rule 8.6 (evidence – general); and\n(f) rule 8.8 (defendant objects to use of Part 8).",
+   "name": "CPR 88.7",
+   "page": 5
   },
   {
    "ref": "CPR 88.8",
    "label": "88.8",
    "heading": "Review application",
    "anchor": "88.8",
-   "words": "Review application\n88.8\n(1) A review application must be started by a claim form.\n(2) The claim form must set out—\n(a) the details of the decision which it is sought to review;\n(b) details of how the TEO subject is affected by the TEO; and\n(c) the grounds on which the TEO subject seeks to review the decision.\n(3) The TEO subject must file with the claim form—\n(a) a copy of—\n(i) the written notice under section 4 of the Act of the imposition of the TEO; or\n(ii) where relevant, any notice under section 9 of the Act imposing any or all of the permitted conditions; and\n(b) any evidence, including witness statements, on which the TEO subject relies at that stage."
+   "words": "Review application\n88.8\n(1) A review application must be started by a claim form.\n(2) The claim form must set out—\n(a) the details of the decision which it is sought to review;\n(b) details of how the TEO subject is affected by the TEO; and\n(c) the grounds on which the TEO subject seeks to review the decision.\n(3) The TEO subject must file with the claim form—\n(a) a copy of—\n(i) the written notice under section 4 of the Act of the imposition of the TEO; or\n(ii) where relevant, any notice under section 9 of the Act imposing any or all of the permitted conditions; and\n(b) any evidence, including witness statements, on which the TEO subject relies at that stage.",
+   "name": "CPR 88.8",
+   "page": 5
   },
   {
    "ref": "CPR 88.9",
    "label": "88.9",
    "heading": "Fixing of directions hearing date",
    "anchor": "88.9",
-   "words": "Fixing of directions hearing date\n88.9\n(1) When the court issues the claim form it must fix a date for a directions hearing. (2) Unless the court directs otherwise, the directions hearing will be not less than 14 days but not more than 28 days after the date of issue of the claim form."
+   "words": "Fixing of directions hearing date\n88.9\n(1) When the court issues the claim form it must fix a date for a directions hearing. (2) Unless the court directs otherwise, the directions hearing will be not less than 14 days but not more than 28 days after the date of issue of the claim form.",
+   "name": "CPR 88.9",
+   "page": 5
   },
   {
    "ref": "CPR 88.10",
    "label": "88.10",
    "heading": "Service of the claim form and accompanying documents",
    "anchor": "88.10",
-   "words": "Service of the claim form and accompanying documents\n88.10 The court must—\n(a) serve on the Secretary of State and any special advocate (if one has been appointed)—\n(i) the claim form; and\n(ii) the documents specified in rule 88.8(3); and\n(b) send to all parties and to any special advocate a notice of the directions hearing date (where such date is not endorsed on the claim form)."
+   "words": "Service of the claim form and accompanying documents\n88.10 The court must—\n(a) serve on the Secretary of State and any special advocate (if one has been appointed)—\n(i) the claim form; and\n(ii) the documents specified in rule 88.8(3); and\n(b) send to all parties and to any special advocate a notice of the directions hearing date (where such date is not endorsed on the claim form).",
+   "name": "CPR 88.10",
+   "page": 5
   },
   {
    "ref": "CPR 88.11",
    "label": "88.11",
    "heading": "Acknowledgment of service",
    "anchor": "88.11",
-   "words": "Acknowledgment of service\n88.11 Where a special advocate has been appointed, the Secretary of State must serve on that special advocate a copy of the acknowledgment of service filed under rule 8.3."
+   "words": "Acknowledgment of service\n88.11 Where a special advocate has been appointed, the Secretary of State must serve on that special advocate a copy of the acknowledgment of service filed under rule 8.3.",
+   "name": "CPR 88.11",
+   "page": 6
   },
   {
    "ref": "CPR 88.12",
    "label": "88.12",
    "heading": "Directions hearing",
    "anchor": "88.12",
-   "words": "Directions hearing\n88.12 At the directions hearing the court may give case management directions, in particular—\n(a) for the holding of a further hearing to determine the application;\n(b) fixing a date, time and place for the further hearing at which the parties, their legal representatives (if any) and any special advocate can be present; and\n(c) as to the order in which, and the time within which, the following are to be filed and served—\n(i) any response to the application to be filed and served by the Secretary of State under rule 88.13(1), (2) and (4);\n(ii) any application to be made under rule 88.13(5);\n(iii) any information to be filed and served by the Secretary of State pursuant to an order under rule 88.13(7);\n(iv) any evidence to be filed and served by the TEO subject under rule 88.14(1);\n(v) any evidence to be filed and served by the Secretary of State under rule 88.14(2);\n(vi) any application by the Secretary of State under rule 88.13(3), 88.13(8) or 88.14(3); and\n(vii) any further evidence, including witness statements, written submissions or skeleton arguments, to be filed and served by the parties and any special advocate."
+   "words": "Directions hearing\n88.12 At the directions hearing the court may give case management directions, in particular—\n(a) for the holding of a further hearing to determine the application;\n(b) fixing a date, time and place for the further hearing at which the parties, their legal representatives (if any) and any special advocate can be present; and\n(c) as to the order in which, and the time within which, the following are to be filed and served—\n(i) any response to the application to be filed and served by the Secretary of State under rule 88.13(1), (2) and (4);\n(ii) any application to be made under rule 88.13(5);\n(iii) any information to be filed and served by the Secretary of State pursuant to an order under rule 88.13(7);\n(iv) any evidence to be filed and served by the TEO subject under rule 88.14(1);\n(v) any evidence to be filed and served by the Secretary of State under rule 88.14(2);\n(vi) any application by the Secretary of State under rule 88.13(3), 88.13(8) or 88.14(3); and\n(vii) any further evidence, including witness statements, written submissions or skeleton arguments, to be filed and served by the parties and any special advocate.",
+   "name": "CPR 88.12",
+   "page": 6
   },
   {
    "ref": "CPR 88.13",
    "label": "88.13",
    "heading": "Response by the Secretary of State",
    "anchor": "88.13",
-   "words": "Response by the Secretary of State\n88.13\n(1) Where the Secretary of State intends to oppose the exercise of any of the court’s powers under section 11(3) or (5) of the Act, the Secretary of State must file with the court—\n(a) the grounds for opposing the exercise of those powers; and\n(b) any relevant evidence of which the Secretary of State is aware at that stage.\n(2) Unless the Secretary of State objects to the grounds and evidence referred to in paragraph (1) being disclosed to the TEO subject and the TEO subject’s legal representative, the Secretary of State must serve a copy of the grounds and evidence on the TEO subject at the same time as filing them.\n(3) Where the Secretary of State objects to the grounds and evidence referred to in paragraph (1) being disclosed to the TEO subject and the TEO subject’s legal representative, the Secretary of State must make an application in accordance with rule 88.27.\n(4) Where a special advocate has been appointed, the Secretary of State must serve on the special advocate a copy of the grounds and evidence filed under paragraph (1).\n(5) The TEO subject and any special advocate may apply to the court for an order directing the Secretary of State to file and serve further information about the Secretary of State’s grounds filed under paragraph (1)(a).\n(6) An application under paragraph (5) must set out—\n(a) what information is sought; and\n(b) why the information sought is necessary for the determination of the review application.\n(7) The court may make an order on an application under paragraph (5) where it considers that the information sought—\n(a) is necessary for the determination of the review application; and (b) may be provided without disproportionate cost, time or effort.\n(8) Where the Secretary of State objects to serving on the TEO subject and the TEO subject’s legal representative the information sought under paragraph (5), the Secretary of State must make an application in accordance with rule 88.27."
+   "words": "Response by the Secretary of State\n88.13\n(1) Where the Secretary of State intends to oppose the exercise of any of the court’s powers under section 11(3) or (5) of the Act, the Secretary of State must file with the court—\n(a) the grounds for opposing the exercise of those powers; and\n(b) any relevant evidence of which the Secretary of State is aware at that stage.\n(2) Unless the Secretary of State objects to the grounds and evidence referred to in paragraph (1) being disclosed to the TEO subject and the TEO subject’s legal representative, the Secretary of State must serve a copy of the grounds and evidence on the TEO subject at the same time as filing them.\n(3) Where the Secretary of State objects to the grounds and evidence referred to in paragraph (1) being disclosed to the TEO subject and the TEO subject’s legal representative, the Secretary of State must make an application in accordance with rule 88.27.\n(4) Where a special advocate has been appointed, the Secretary of State must serve on the special advocate a copy of the grounds and evidence filed under paragraph (1).\n(5) The TEO subject and any special advocate may apply to the court for an order directing the Secretary of State to file and serve further information about the Secretary of State’s grounds filed under paragraph (1)(a).\n(6) An application under paragraph (5) must set out—\n(a) what information is sought; and\n(b) why the information sought is necessary for the determination of the review application.\n(7) The court may make an order on an application under paragraph (5) where it considers that the information sought—\n(a) is necessary for the determination of the review application; and (b) may be provided without disproportionate cost, time or effort.\n(8) Where the Secretary of State objects to serving on the TEO subject and the TEO subject’s legal representative the information sought under paragraph (5), the Secretary of State must make an application in accordance with rule 88.27.",
+   "name": "CPR 88.13",
+   "page": 6
   },
   {
    "ref": "CPR 88.14",
    "label": "88.14",
    "heading": "Filing and service of evidence",
    "anchor": "88.14",
-   "words": "Filing and service of evidence\n88.14\n(1) Where the TEO subject wishes to rely on evidence in support of the review application and—\n(a) such evidence was not filed with the court with the claim form; or\n(b) such evidence was filed with the court with the claim form but the TEO subject wishes to rely on further evidence,\nthe TEO subject must file and serve that evidence, including any witness statement, on the Secretary of State and any special advocate.\n(2) Where the TEO subject serves evidence in support of the application, the Secretary of State must file and serve, subject to paragraph (3), any further evidence, including any witness statement, on the TEO subject and any special advocate.\n(3) Where the Secretary of State wishes to withhold disclosure of any closed material from the TEO subject and the TEO subject’s legal representative, the Secretary of State must make an application in accordance with rule 88.27.\n(4) The Secretary of State must serve any closed material on the special advocate.\n(5) The parties and, where relevant, any special advocate must file and serve any further evidence, including witness statements, written submissions or skeleton arguments, as directed by the court."
+   "words": "Filing and service of evidence\n88.14\n(1) Where the TEO subject wishes to rely on evidence in support of the review application and—\n(a) such evidence was not filed with the court with the claim form; or\n(b) such evidence was filed with the court with the claim form but the TEO subject wishes to rely on further evidence,\nthe TEO subject must file and serve that evidence, including any witness statement, on the Secretary of State and any special advocate.\n(2) Where the TEO subject serves evidence in support of the application, the Secretary of State must file and serve, subject to paragraph (3), any further evidence, including any witness statement, on the TEO subject and any special advocate.\n(3) Where the Secretary of State wishes to withhold disclosure of any closed material from the TEO subject and the TEO subject’s legal representative, the Secretary of State must make an application in accordance with rule 88.27.\n(4) The Secretary of State must serve any closed material on the special advocate.\n(5) The parties and, where relevant, any special advocate must file and serve any further evidence, including witness statements, written submissions or skeleton arguments, as directed by the court.",
+   "name": "CPR 88.14",
+   "page": 7
   },
   {
    "ref": "CPR Part 88, III APPEALS TO THE COURT OF APPEAL",
    "label": "",
    "heading": "III APPEALS TO THE COURT OF APPEAL",
    "anchor": "III",
-   "words": "III APPEALS TO THE COURT OF APPEAL"
+   "words": "III APPEALS TO THE COURT OF APPEAL",
+   "name": "CPR Part 88, III APPEALS TO THE COURT OF APPEAL",
+   "page": 8
   },
   {
    "ref": "CPR 88.15",
    "label": "88.15",
    "heading": "Modification of Part 52 (appeals)",
    "anchor": "88.15",
-   "words": "Modification of Part 52 (appeals)\n88.15\n(1) Part 52 (appeals) applies to an appeal to the Court of Appeal against an order of the High Court in TEO proceedings subject to—\n(a) rule 88.2;\n(b) the rules in Section IV of this Part; and\n(c) paragraphs (2) and (3) of this rule.\n(2) The following rules do not apply to appeals to the Court of Appeal—\n(a) rule 52.12(1) (appellant’s notice); and\n(b) rule 52.13 (respondent’s notice).\n(3) Rule 52.2 (all parties to comply with Practice Directions 52A to 52E) applies, but the parties are not required to comply with paragraphs 3(3), 7.2 and 27 of Practice Direction 52C."
+   "words": "Modification of Part 52 (appeals)\n88.15\n(1) Part 52 (appeals) applies to an appeal to the Court of Appeal against an order of the High Court in TEO proceedings subject to—\n(a) rule 88.2;\n(b) the rules in Section IV of this Part; and\n(c) paragraphs (2) and (3) of this rule.\n(2) The following rules do not apply to appeals to the Court of Appeal—\n(a) rule 52.12(1) (appellant’s notice); and\n(b) rule 52.13 (respondent’s notice).\n(3) Rule 52.2 (all parties to comply with Practice Directions 52A to 52E) applies, but the parties are not required to comply with paragraphs 3(3), 7.2 and 27 of Practice Direction 52C.",
+   "name": "CPR 88.15",
+   "page": 8
   },
   {
    "ref": "CPR Part 88, IV GENERAL PROVISIONS",
    "label": "",
    "heading": "IV GENERAL PROVISIONS",
    "anchor": "IV",
-   "words": "IV GENERAL PROVISIONS"
+   "words": "IV GENERAL PROVISIONS",
+   "name": "CPR Part 88, IV GENERAL PROVISIONS",
+   "page": 8
   },
   {
    "ref": "CPR 88.16",
    "label": "88.16",
    "heading": "Scope of this Section",
    "anchor": "88.16",
-   "words": "Scope of this Section\n88.16 This Section applies to\n(a) TEO proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings."
+   "words": "Scope of this Section\n88.16 This Section applies to\n(a) TEO proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings.",
+   "name": "CPR 88.16",
+   "page": 8
   },
   {
    "ref": "CPR 88.17",
    "label": "88.17",
    "heading": "Address for filing proceedings",
    "anchor": "88.17",
-   "words": "Address for filing proceedings\n88.17\n(1) Any TEO proceedings must be filed at the Administrative Court Office, Room C315, Royal Courts of Justice, Strand, London WC2A 2LL.\n(2) Any appeals to the Court of Appeal against an order of the High Court in TEO proceedings must be filed at the Civil Appeals Office, Room E307, Royal Courts of Justice, Strand, London WC2A 2LL."
+   "words": "Address for filing proceedings\n88.17\n(1) Any TEO proceedings must be filed at the Administrative Court Office, Room C315, Royal Courts of Justice, Strand, London WC2A 2LL.\n(2) Any appeals to the Court of Appeal against an order of the High Court in TEO proceedings must be filed at the Civil Appeals Office, Room E307, Royal Courts of Justice, Strand, London WC2A 2LL.",
+   "name": "CPR 88.17",
+   "page": 8
   },
   {
    "ref": "CPR 88.18",
    "label": "88.18",
    "heading": "Applications for anonymity",
    "anchor": "88.18",
-   "words": "Applications for anonymity\n88.18\n(1) The TEO subject or the Secretary of State may apply for an order requiring anonymity for the TEO subject.\n(2) An application under paragraph (1) may be made at any time, irrespective of whether any TEO proceedings have been commenced.\n(3) An application may be made without notice to the other party.\n(4) The reference in this rule to an order requiring anonymity for the TEO subject is to be construed in accordance with paragraph 6(3) of Schedule 3 to the Act."
+   "words": "Applications for anonymity\n88.18\n(1) The TEO subject or the Secretary of State may apply for an order requiring anonymity for the TEO subject.\n(2) An application under paragraph (1) may be made at any time, irrespective of whether any TEO proceedings have been commenced.\n(3) An application may be made without notice to the other party.\n(4) The reference in this rule to an order requiring anonymity for the TEO subject is to be construed in accordance with paragraph 6(3) of Schedule 3 to the Act.",
+   "name": "CPR 88.18",
+   "page": 8
   },
   {
    "ref": "CPR 88.19",
    "label": "88.19",
    "heading": "Notification of hearings",
    "anchor": "88.19",
-   "words": "Notification of hearings\n88.19 Unless the court directs otherwise, it must serve notice of the date, time and place fixed for any hearing on—\n(a) every party, whether or not entitled to attend that hearing; and\n(b) if one has been appointed for the purposes of the hearing, the special advocate or those instructing the special advocate."
+   "words": "Notification of hearings\n88.19 Unless the court directs otherwise, it must serve notice of the date, time and place fixed for any hearing on—\n(a) every party, whether or not entitled to attend that hearing; and\n(b) if one has been appointed for the purposes of the hearing, the special advocate or those instructing the special advocate.",
+   "name": "CPR 88.19",
+   "page": 9
   },
   {
    "ref": "CPR 88.20",
    "label": "88.20",
    "heading": "Proceedings which must be determined at a hearing",
    "anchor": "88.20",
-   "words": "Proceedings which must be determined at a hearing\n88.20\n(1) The following proceedings must be determined at a hearing—\n(a) a review application under section 11 of the Act (review of decisions relating to temporary exclusion orders);\n(b) an appeal to the Court of Appeal from a decision or order of the High Court made in the proceedings mentioned in sub-paragraph (a) above; and\n(c) a hearing under rule 88.28(2) (consideration of the Secretary of State’s objection or application.\n(2) Paragraph (1)(b) does not apply where—\n(a) the appeal is withdrawn by the appellant;\n(b) the Court of Appeal allows the appeal with consent; or\n(c) the Court of Appeal strikes out the appeal."
+   "words": "Proceedings which must be determined at a hearing\n88.20\n(1) The following proceedings must be determined at a hearing—\n(a) a review application under section 11 of the Act (review of decisions relating to temporary exclusion orders);\n(b) an appeal to the Court of Appeal from a decision or order of the High Court made in the proceedings mentioned in sub-paragraph (a) above; and\n(c) a hearing under rule 88.28(2) (consideration of the Secretary of State’s objection or application.\n(2) Paragraph (1)(b) does not apply where—\n(a) the appeal is withdrawn by the appellant;\n(b) the Court of Appeal allows the appeal with consent; or\n(c) the Court of Appeal strikes out the appeal.",
+   "name": "CPR 88.20",
+   "page": 9
   },
   {
    "ref": "CPR 88.21",
    "label": "88.21",
    "heading": "Hearings in private",
    "anchor": "88.21",
-   "words": "Hearings in private\n88.21\n(1) If the court considers it necessary for any party and that party’s legal representative to be excluded from any hearing or part of a hearing in order to secure that information is not disclosed contrary to the public interest, it must—\n(a) direct accordingly; and\n(b) conduct the hearing, or that part of it from which that party and that party’s legal representative are excluded, in private but attended by a special advocate to represent the interests of the excluded party.\n(2) The court may conduct a hearing or part of a hearing in private for any other good reason."
+   "words": "Hearings in private\n88.21\n(1) If the court considers it necessary for any party and that party’s legal representative to be excluded from any hearing or part of a hearing in order to secure that information is not disclosed contrary to the public interest, it must—\n(a) direct accordingly; and\n(b) conduct the hearing, or that part of it from which that party and that party’s legal representative are excluded, in private but attended by a special advocate to represent the interests of the excluded party.\n(2) The court may conduct a hearing or part of a hearing in private for any other good reason.",
+   "name": "CPR 88.21",
+   "page": 9
   },
   {
    "ref": "CPR 88.22",
    "label": "88.22",
    "heading": "Appointment of a special advocate",
    "anchor": "88.22",
-   "words": "Appointment of a special advocate\n88.22\n(1) Subject to paragraph (2), the Secretary of State must immediately give notice of the proceedings to the Attorney General (who, under paragraph 10(1) of Schedule 3 to the Act, has the power to appoint a special advocate), on—\n(a) making an application under section 3(1)(b) of the Act (application for permission to impose a TEO);\n(b) making a reference under paragraph 3(1) of Schedule 2 to the Act (reference of urgent TEO imposed without permission); or\n(c) being served with a copy of any applications, claim or notice of appeal in proceedings to which this Part applies.\n(2) Paragraph (1) applies unless—\n(a) the Secretary of State does not intend to—\n(i) oppose the application, claim or appeal; or\n(ii) withhold closed material from a relevant party; or\n(b) a special advocate has already been appointed to represent the interests of the relevant party in the proceedings and that special advocate is not prevented from communicating with that party by virtue of rule 88.24 (special advocate: communicating about proceedings).\n(3) Where any proceedings to which this Section applies are pending but no special advocate has been appointed, a relevant party or the Secretary of State may request that the Attorney General appoint a special advocate."
+   "words": "Appointment of a special advocate\n88.22\n(1) Subject to paragraph (2), the Secretary of State must immediately give notice of the proceedings to the Attorney General (who, under paragraph 10(1) of Schedule 3 to the Act, has the power to appoint a special advocate), on—\n(a) making an application under section 3(1)(b) of the Act (application for permission to impose a TEO);\n(b) making a reference under paragraph 3(1) of Schedule 2 to the Act (reference of urgent TEO imposed without permission); or\n(c) being served with a copy of any applications, claim or notice of appeal in proceedings to which this Part applies.\n(2) Paragraph (1) applies unless—\n(a) the Secretary of State does not intend to—\n(i) oppose the application, claim or appeal; or\n(ii) withhold closed material from a relevant party; or\n(b) a special advocate has already been appointed to represent the interests of the relevant party in the proceedings and that special advocate is not prevented from communicating with that party by virtue of rule 88.24 (special advocate: communicating about proceedings).\n(3) Where any proceedings to which this Section applies are pending but no special advocate has been appointed, a relevant party or the Secretary of State may request that the Attorney General appoint a special advocate.",
+   "name": "CPR 88.22",
+   "page": 9
   },
   {
    "ref": "CPR 88.23",
    "label": "88.23",
    "heading": "Functions of a special advocate",
    "anchor": "88.23",
-   "words": "Functions of a special advocate\n88.23 The functions of a special advocate are to represent the interests of a relevant party by—\n(a) making submissions to the court at any hearing or part of a hearing from which the relevant party and the relevant party’s legal representative are excluded;\n(b) adducing evidence and cross-examining witnesses at any such hearing or part of a hearing;\n(c) making applications to the court or seeking directions from the court where necessary; and\n(d) making written submissions to the court."
+   "words": "Functions of a special advocate\n88.23 The functions of a special advocate are to represent the interests of a relevant party by—\n(a) making submissions to the court at any hearing or part of a hearing from which the relevant party and the relevant party’s legal representative are excluded;\n(b) adducing evidence and cross-examining witnesses at any such hearing or part of a hearing;\n(c) making applications to the court or seeking directions from the court where necessary; and\n(d) making written submissions to the court.",
+   "name": "CPR 88.23",
+   "page": 10
   },
   {
    "ref": "CPR 88.24",
    "label": "88.24",
    "heading": "Special advocate: communicating about proceedings",
    "anchor": "88.24",
-   "words": "Special advocate: communicating about proceedings\n88.24\n(1) The special advocate may communicate with the relevant party or the relevant party’s legal representative at any time before the Secretary of State serves closed material on the special advocate.\n(2) After the Secretary of State serves closed material on the special advocate, the special advocate must not communicate with any person about any matter connected with the proceedings, except in accordance with paragraph (3) or (6)(b) or with a direction of the court pursuant to a request under paragraph (4).\n(3) The special advocate may, without directions from the court, communicate about the proceedings with—\n(a) the court;\n(b) the Secretary of State or any person acting for the Secretary of State;\n(c) the Attorney General or any person acting for the Attorney General; or\n(d) any other person, except the relevant party or the relevant party’s legal representative, with whom it is necessary for administrative purposes for the special advocate to communicate about matters not connected with the substance of the proceedings.\n(4) The special advocate may request directions from the court authorising the special advocate to communicate with the relevant party or the relevant party’s legal representative or with any other person.\n(5) Where the special advocate makes a request for directions under paragraph (4)—\n(a) the court must notify the Secretary of State of the request and of the content of the proposed communication and the form in which it is proposed to be made; and\n(b) the Secretary of State must, within a period specified by the court, file with the court and serve on the special advocate notice of any objection which the Secretary of State has to the proposed communication or to the form in which it is proposed to be made.\n(6) Paragraph (2) does not prohibit the relevant party from communicating with the special advocate after the Secretary of State has served material on the special advocate, but—\n(a) the relevant party may only communicate with the special advocate in writing through the relevant party’s legal representative; and\n(b) the special advocate must not reply to the communication other than in accordance with directions of the court, except that the special advocate may without such directions send a written acknowledgment of receipt to the relevant party’s legal representative."
+   "words": "Special advocate: communicating about proceedings\n88.24\n(1) The special advocate may communicate with the relevant party or the relevant party’s legal representative at any time before the Secretary of State serves closed material on the special advocate.\n(2) After the Secretary of State serves closed material on the special advocate, the special advocate must not communicate with any person about any matter connected with the proceedings, except in accordance with paragraph (3) or (6)(b) or with a direction of the court pursuant to a request under paragraph (4).\n(3) The special advocate may, without directions from the court, communicate about the proceedings with—\n(a) the court;\n(b) the Secretary of State or any person acting for the Secretary of State;\n(c) the Attorney General or any person acting for the Attorney General; or\n(d) any other person, except the relevant party or the relevant party’s legal representative, with whom it is necessary for administrative purposes for the special advocate to communicate about matters not connected with the substance of the proceedings.\n(4) The special advocate may request directions from the court authorising the special advocate to communicate with the relevant party or the relevant party’s legal representative or with any other person.\n(5) Where the special advocate makes a request for directions under paragraph (4)—\n(a) the court must notify the Secretary of State of the request and of the content of the proposed communication and the form in which it is proposed to be made; and\n(b) the Secretary of State must, within a period specified by the court, file with the court and serve on the special advocate notice of any objection which the Secretary of State has to the proposed communication or to the form in which it is proposed to be made.\n(6) Paragraph (2) does not prohibit the relevant party from communicating with the special advocate after the Secretary of State has served material on the special advocate, but—\n(a) the relevant party may only communicate with the special advocate in writing through the relevant party’s legal representative; and\n(b) the special advocate must not reply to the communication other than in accordance with directions of the court, except that the special advocate may without such directions send a written acknowledgment of receipt to the relevant party’s legal representative.",
+   "name": "CPR 88.24",
+   "page": 10
   },
   {
    "ref": "CPR 88.25",
    "label": "88.25",
    "heading": "Modification of the general rules of evidence and disclosure",
    "anchor": "88.25",
-   "words": "Modification of the general rules of evidence and disclosure\n88.25\n(1) Part 31 (disclosure and inspection of documents), Part 32 (evidence) and Part 33 (miscellaneous rules about evidence) do not apply to any proceedings to which this Part applies.\n(2) Subject to the other rules in this Part, the evidence of a witness may be given either—\n(a) orally before the court; or\n(b) in writing, in which case it must be given in such manner and at such time as the court directs.\n(3) The court may also receive evidence in documentary or any other form.\n(4) The court may receive evidence that would not, but for this rule, be admissible in a court of law.\n(5) Every party is entitled to adduce evidence and to cross-examine witnesses during any hearing or part of a hearing from which that party and that party’s legal representatives are not excluded.\n(6) A special advocate is entitled to adduce evidence and to cross-examine a witness only during a hearing or part of a hearing from which the relevant party and the relevant party’s legal representatives are excluded.\n(7) The court may require a witness to give evidence on oath."
+   "words": "Modification of the general rules of evidence and disclosure\n88.25\n(1) Part 31 (disclosure and inspection of documents), Part 32 (evidence) and Part 33 (miscellaneous rules about evidence) do not apply to any proceedings to which this Part applies.\n(2) Subject to the other rules in this Part, the evidence of a witness may be given either—\n(a) orally before the court; or\n(b) in writing, in which case it must be given in such manner and at such time as the court directs.\n(3) The court may also receive evidence in documentary or any other form.\n(4) The court may receive evidence that would not, but for this rule, be admissible in a court of law.\n(5) Every party is entitled to adduce evidence and to cross-examine witnesses during any hearing or part of a hearing from which that party and that party’s legal representatives are not excluded.\n(6) A special advocate is entitled to adduce evidence and to cross-examine a witness only during a hearing or part of a hearing from which the relevant party and the relevant party’s legal representatives are excluded.\n(7) The court may require a witness to give evidence on oath.",
+   "name": "CPR 88.25",
+   "page": 11
   },
   {
    "ref": "CPR 88.26",
    "label": "88.26",
    "heading": "Filing and service of relevant material",
    "anchor": "88.26",
-   "words": "Filing and service of relevant material\n88.26 The Secretary of State must—\n(a)make a reasonable search for relevant material; and\n(b) file and serve that material in accordance with the rules in this Part."
+   "words": "Filing and service of relevant material\n88.26 The Secretary of State must—\n(a)make a reasonable search for relevant material; and\n(b) file and serve that material in accordance with the rules in this Part.",
+   "name": "CPR 88.26",
+   "page": 11
   },
   {
    "ref": "CPR 88.27",
    "label": "88.27",
    "heading": "Closed material",
    "anchor": "88.27",
-   "words": "Closed material\n88.27\n(1) The Secretary of State—\n(a) must apply to the court for permission to withhold closed material from a relevant party or the relevant party’s legal representative in accordance with this rule; and\n(b) may not rely on closed material at a hearing on notice unless a special advocate has been appointed to represent the interests of the relevant party.\n(2) The Secretary of State must file with the court and, at such time as the court directs, serve on the special advocate—\n(a) the closed material;\n(b) a statement of the Secretary of State’s reasons for withholding that material from the relevant party and the relevant party’s legal representatives; and\n(c) if the Secretary of State considers it possible to provide a summary of that material without disclosing information contrary to the public interest, a summary of that material in a form which can be served on the relevant party.\n(3) The Secretary of State may at any time amend or supplement material filed under this rule, but only with—\n(a) the agreement of the special advocate; or\n(b) the permission of the court."
+   "words": "Closed material\n88.27\n(1) The Secretary of State—\n(a) must apply to the court for permission to withhold closed material from a relevant party or the relevant party’s legal representative in accordance with this rule; and\n(b) may not rely on closed material at a hearing on notice unless a special advocate has been appointed to represent the interests of the relevant party.\n(2) The Secretary of State must file with the court and, at such time as the court directs, serve on the special advocate—\n(a) the closed material;\n(b) a statement of the Secretary of State’s reasons for withholding that material from the relevant party and the relevant party’s legal representatives; and\n(c) if the Secretary of State considers it possible to provide a summary of that material without disclosing information contrary to the public interest, a summary of that material in a form which can be served on the relevant party.\n(3) The Secretary of State may at any time amend or supplement material filed under this rule, but only with—\n(a) the agreement of the special advocate; or\n(b) the permission of the court.",
+   "name": "CPR 88.27",
+   "page": 12
   },
   {
    "ref": "CPR 88.28",
    "label": "88.28",
    "heading": "Consideration of the Secretary of State’s objection or application",
    "anchor": "88.28",
-   "words": "Consideration of the Secretary of State’s objection or application\n88.28\n(1) This rule applies where the Secretary of State has—\n(a) objected under rule 88.24(5)(b) (special advocate: communicating about proceedings) to a proposed communication by the special advocate or to the form in which it is proposed to be made; or\n(b) applied under rule 88.27 (closed material) for permission to withhold closed material.\n(2) The court must fix a hearing for the Secretary of State and the special advocate to make oral representations, unless—\n(a) the special advocate gives notice that he or she does not challenge the application or objection;\n(b) the court has previously considered—\n(i) an objection under rule 88.24(5)(b) to the same or substantially the same proposed communication; or\n(ii) an application under rule 88.27(1) for permission to withhold the same or substantially the same material; and\nis satisfied that it would be just to give permission or uphold the objection without a hearing; or\n(c) the Secretary of State and the special advocate consent to the court deciding the objection or application without a hearing.\n(3) If the special advocate does not challenge the objection or the application, he or she must give notice of that fact to the court and the Secretary of State no later than the end of—\n(a) 14 days after the date on which the Secretary of State serves on the special advocate the notice under rule 88.24(5)(b) or the material under rule 88.27(2); or\n(b) such other period as the court may direct. (4) Where the court fixes a hearing under this rule, the Secretary of State and the special advocate must before the hearing file with the court a schedule identifying the issues which cannot be agreed between them, which must also—\n(a) give brief reasons for their contentions in relation to each issue; and\n(b) set out any proposals for the court to resolve those issues.\n(5) A hearing under this rule shall take place in the absence of the relevant party and the relevant party’s legal representative.\n(6) Where the court gives permission to the Secretary of State to withhold sensitive material, the court must—\n(a) consider whether to direct the Secretary of State to serve a summary of that material on the relevant party and the relevant party’s legal representative; but\n(b) ensure that any such summary does not contain material the disclosure of which would be contrary to the public interest.\n(7) Where the court has not given permission to the Secretary of State to withhold sensitive material from, or has directed the Secretary of State to serve a summary of that material on, the relevant party and the relevant party’s legal representative—\n(a) the Secretary of State shall not be required to serve that material or summary; but\n(b) if the Secretary of State does not do so, at a hearing on notice the court may—\n(i) if it considers that the material or anything that is required to be summarised might be of assistance to the relevant party in relation to a matter under consideration by the court, direct that the matter is withdrawn from its consideration or that the Secretary of State makes such concessions or takes such other steps as the court may direct; and\n(ii) in any other case, direct that the Secretary of State must not rely in the proceedings on that material or (as the case may be) on what is required to be summarised.\n(8) The court must give permission to the Secretary of State to withhold sensitive material where it considers that disclosure of that material would be contrary to the public interest."
+   "words": "Consideration of the Secretary of State’s objection or application\n88.28\n(1) This rule applies where the Secretary of State has—\n(a) objected under rule 88.24(5)(b) (special advocate: communicating about proceedings) to a proposed communication by the special advocate or to the form in which it is proposed to be made; or\n(b) applied under rule 88.27 (closed material) for permission to withhold closed material.\n(2) The court must fix a hearing for the Secretary of State and the special advocate to make oral representations, unless—\n(a) the special advocate gives notice that he or she does not challenge the application or objection;\n(b) the court has previously considered—\n(i) an objection under rule 88.24(5)(b) to the same or substantially the same proposed communication; or\n(ii) an application under rule 88.27(1) for permission to withhold the same or substantially the same material; and\nis satisfied that it would be just to give permission or uphold the objection without a hearing; or\n(c) the Secretary of State and the special advocate consent to the court deciding the objection or application without a hearing.\n(3) If the special advocate does not challenge the objection or the application, he or she must give notice of that fact to the court and the Secretary of State no later than the end of—\n(a) 14 days after the date on which the Secretary of State serves on the special advocate the notice under rule 88.24(5)(b) or the material under rule 88.27(2); or\n(b) such other period as the court may direct. (4) Where the court fixes a hearing under this rule, the Secretary of State and the special advocate must before the hearing file with the court a schedule identifying the issues which cannot be agreed between them, which must also—\n(a) give brief reasons for their contentions in relation to each issue; and\n(b) set out any proposals for the court to resolve those issues.\n(5) A hearing under this rule shall take place in the absence of the relevant party and the relevant party’s legal representative.\n(6) Where the court gives permission to the Secretary of State to withhold sensitive material, the court must—\n(a) consider whether to direct the Secretary of State to serve a summary of that material on the relevant party and the relevant party’s legal representative; but\n(b) ensure that any such summary does not contain material the disclosure of which would be contrary to the public interest.\n(7) Where the court has not given permission to the Secretary of State to withhold sensitive material from, or has directed the Secretary of State to serve a summary of that material on, the relevant party and the relevant party’s legal representative—\n(a) the Secretary of State shall not be required to serve that material or summary; but\n(b) if the Secretary of State does not do so, at a hearing on notice the court may—\n(i) if it considers that the material or anything that is required to be summarised might be of assistance to the relevant party in relation to a matter under consideration by the court, direct that the matter is withdrawn from its consideration or that the Secretary of State makes such concessions or takes such other steps as the court may direct; and\n(ii) in any other case, direct that the Secretary of State must not rely in the proceedings on that material or (as the case may be) on what is required to be summarised.\n(8) The court must give permission to the Secretary of State to withhold sensitive material where it considers that disclosure of that material would be contrary to the public interest.",
+   "name": "CPR 88.28",
+   "page": 12
   },
   {
    "ref": "CPR 88.29",
    "label": "88.29",
    "heading": "Order of filing and serving material and written submissions",
    "anchor": "88.29",
-   "words": "Order of filing and serving material and written submissions\n88.29 Subject to any directions given by the court, the parties must file and serve any material and written submissions, and the special advocate must file and serve any written submissions, in the following order—\n(a) the Secretary of State must file with the court any relevant material of which the Secretary of State is aware;\n(b) the Secretary of State must serve on—\n(i) the relevant party or the relevant party’s legal representative; and\n(ii) the special advocate (as soon as one is appointed) or those instructing the special advocate,\nany open material;\n(c) the relevant party must file with the court and serve on the Secretary of State and special advocate (if one is appointed) or those instructing the special advocate any written evidence which the relevant party wishes the court to take into account at the hearing;\n(d) the Secretary of State must file with the court any further relevant material;\n(e) the Secretary of State must serve on—\n(i) the relevant party or the relevant party’s legal representative; and\n(ii) the special advocate (as soon as one is appointed) or those instructing the special advocate,\nany open material filed with the court under sub-paragraph (d);\n(f) the Secretary of State must serve on the special advocate (if one has been appointed) any closed material;\n(g) the parties and the special advocate (if one has been appointed) must file and serve any written submissions as directed by the court.\n(Rules 88.27 and 88.28 will apply where any closed material is filed by the Secretary of State.)"
+   "words": "Order of filing and serving material and written submissions\n88.29 Subject to any directions given by the court, the parties must file and serve any material and written submissions, and the special advocate must file and serve any written submissions, in the following order—\n(a) the Secretary of State must file with the court any relevant material of which the Secretary of State is aware;\n(b) the Secretary of State must serve on—\n(i) the relevant party or the relevant party’s legal representative; and\n(ii) the special advocate (as soon as one is appointed) or those instructing the special advocate,\nany open material;\n(c) the relevant party must file with the court and serve on the Secretary of State and special advocate (if one is appointed) or those instructing the special advocate any written evidence which the relevant party wishes the court to take into account at the hearing;\n(d) the Secretary of State must file with the court any further relevant material;\n(e) the Secretary of State must serve on—\n(i) the relevant party or the relevant party’s legal representative; and\n(ii) the special advocate (as soon as one is appointed) or those instructing the special advocate,\nany open material filed with the court under sub-paragraph (d);\n(f) the Secretary of State must serve on the special advocate (if one has been appointed) any closed material;\n(g) the parties and the special advocate (if one has been appointed) must file and serve any written submissions as directed by the court.\n(Rules 88.27 and 88.28 will apply where any closed material is filed by the Secretary of State.)",
+   "name": "CPR 88.29",
+   "page": 13
   },
   {
    "ref": "CPR 88.30",
    "label": "88.30",
    "heading": "Failure to comply with directions",
    "anchor": "88.30",
-   "words": "Failure to comply with directions\n88.30\n(1) Where a party or the special advocate fails to comply with a direction of the court, the court may serve on that person a notice which states—\n(a) the respect in which that person has failed to comply with the direction;\n(b) a time limit for complying with the direction; and\n(c) that the court may proceed to determine the proceedings before it on the material before it if that person fails to comply with the direction within that time limit.\n(2) Where a party or the special advocate fails to comply with the direction after such a notice, the court may proceed in accordance with paragraph (1)(c)."
+   "words": "Failure to comply with directions\n88.30\n(1) Where a party or the special advocate fails to comply with a direction of the court, the court may serve on that person a notice which states—\n(a) the respect in which that person has failed to comply with the direction;\n(b) a time limit for complying with the direction; and\n(c) that the court may proceed to determine the proceedings before it on the material before it if that person fails to comply with the direction within that time limit.\n(2) Where a party or the special advocate fails to comply with the direction after such a notice, the court may proceed in accordance with paragraph (1)(c).",
+   "name": "CPR 88.30",
+   "page": 14
   },
   {
    "ref": "CPR 88.31",
    "label": "88.31",
    "heading": "Judgments",
    "anchor": "88.31",
-   "words": "Judgments\n88.31\n(1) Where the court gives judgment in any proceedings to which this Part applies, it may withhold any, or any part, of its reasons if and to the extent that it is not possible to give those reasons without disclosing information contrary to the public interest.\n(2) Where the judgment of the court does not include the full reasons for its decision, the court must serve on the Secretary of State and the special advocate a separate written judgment giving those reasons."
+   "words": "Judgments\n88.31\n(1) Where the court gives judgment in any proceedings to which this Part applies, it may withhold any, or any part, of its reasons if and to the extent that it is not possible to give those reasons without disclosing information contrary to the public interest.\n(2) Where the judgment of the court does not include the full reasons for its decision, the court must serve on the Secretary of State and the special advocate a separate written judgment giving those reasons.",
+   "name": "CPR 88.31",
+   "page": 14
   },
   {
    "ref": "CPR 88.32",
    "label": "88.32",
    "heading": "Application by the Secretary of State for reconsideration of decision",
    "anchor": "88.32",
-   "words": "Application by the Secretary of State for reconsideration of decision\n88.32\n(1) If the court proposes, in any proceedings to which this Part applies, to serve on a relevant party—\n(a) notice of any order or direction made or given in the absence of the Secretary of State; or\n(b) any written judgment;\nthen before the court serves any such notice or judgment on the relevant party, it must first serve notice on the Secretary of State of its intention to do so.\n(2) The Secretary of State may, within 5 days of being served with notice under paragraph (1), apply to the court to reconsider the terms of the order or direction or to review the terms of the proposed judgment if the Secretary of State considers that—\n(a) the Secretary of State’s compliance with the order or direction; or\n(b) the notification to the relevant party of any matter contained in the judgment, order or direction,\nwould cause information to be disclosed contrary to the public interest.\n(3) Where the Secretary of State makes an application under paragraph (2), the Secretary of State must at the same time serve on the special advocate (if one has been appointed)—\n(a) a copy of the application; and\n(b) a copy of the notice served on the Secretary of State pursuant to paragraph (1).\n(4) Rule 88.28 (consideration of Secretary of State’s objection or application), except for paragraphs (6) and (7) of that rule, applies where a special advocate has been appointed and with any necessary modifications to the consideration of an application under paragraph (2) of this rule.\n(5) The court must not serve notice or a written judgment on the relevant party as mentioned in paragraph (1) before the time for the Secretary of State or relevant person to make an application under paragraph (2) has expired."
+   "words": "Application by the Secretary of State for reconsideration of decision\n88.32\n(1) If the court proposes, in any proceedings to which this Part applies, to serve on a relevant party—\n(a) notice of any order or direction made or given in the absence of the Secretary of State; or\n(b) any written judgment;\nthen before the court serves any such notice or judgment on the relevant party, it must first serve notice on the Secretary of State of its intention to do so.\n(2) The Secretary of State may, within 5 days of being served with notice under paragraph (1), apply to the court to reconsider the terms of the order or direction or to review the terms of the proposed judgment if the Secretary of State considers that—\n(a) the Secretary of State’s compliance with the order or direction; or\n(b) the notification to the relevant party of any matter contained in the judgment, order or direction,\nwould cause information to be disclosed contrary to the public interest.\n(3) Where the Secretary of State makes an application under paragraph (2), the Secretary of State must at the same time serve on the special advocate (if one has been appointed)—\n(a) a copy of the application; and\n(b) a copy of the notice served on the Secretary of State pursuant to paragraph (1).\n(4) Rule 88.28 (consideration of Secretary of State’s objection or application), except for paragraphs (6) and (7) of that rule, applies where a special advocate has been appointed and with any necessary modifications to the consideration of an application under paragraph (2) of this rule.\n(5) The court must not serve notice or a written judgment on the relevant party as mentioned in paragraph (1) before the time for the Secretary of State or relevant person to make an application under paragraph (2) has expired.",
+   "name": "CPR 88.32",
+   "page": 15
   },
   {
    "ref": "CPR 88.33",
    "label": "88.33",
    "heading": "Supply of court documents",
    "anchor": "88.33",
-   "words": "Supply of court documents\n88.33 Unless the court otherwise directs, rule 5.4 (Register of Claims), rule 5.4B (supply of documents from court records – a party) and rule 5.4C (supply of court documents – a non-party) do not apply to any proceedings to which this Part applies.”\nFootnote\nRule 8.2A was inserted by S.I. 2000/221. Back to text"
+   "words": "Supply of court documents\n88.33 Unless the court otherwise directs, rule 5.4 (Register of Claims), rule 5.4B (supply of documents from court records – a party) and rule 5.4C (supply of court documents – a non-party) do not apply to any proceedings to which this Part applies.”\nFootnote\nRule 8.2A was inserted by S.I. 2000/221. Back to text",
+   "name": "CPR 88.33",
+   "page": 15
   }
  ],
  "sha": "16e5e8c40d125805b7c52c36bbe2a45c14ccd1fba6ccdc5d4247fef4b66b4321",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 15,
+ "pdf_sha": "3bb2d173ff88b6821b9058a46a0b1822fcd97a5cc3238e8263f55af6d1ca5d2c"
 }

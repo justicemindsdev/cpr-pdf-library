@@ -10,23 +10,31 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nObtaining further information Rule 18.1\nRestriction on the use of further information Rule 18.2"
+   "words": "Contents of this Part\nTitle Number\nObtaining further information Rule 18.1\nRestriction on the use of further information Rule 18.2",
+   "name": "CPR Part 18, opening text",
+   "page": 1
   },
   {
    "ref": "CPR 18.1",
    "label": "18.1",
    "heading": "Obtaining further information",
    "anchor": "18.1",
-   "words": "Obtaining further information\n18.1\n(1) The court may at any time order a party to –\n(a) clarify any matter which is in dispute in the proceedings; or\n(b) give additional information in relation to any such matter,\nwhether or not the matter is contained or referred to in a statement of case.\n(2) Paragraph (1) is subject to any rule of law to the contrary.\n(3) Where the court makes an order under paragraph (1), the party against whom it is made must –\n(a) file their response; and\n(b) serve it on the other parties,\nwithin the time specified by the court.\n(Part 22 requires a statement of case, including a response to be verified by a statement of truth)\n(Part 53 (defamation) restricts requirements for providing further information about sources of information in defamation claims)"
+   "words": "Obtaining further information\n18.1\n(1) The court may at any time order a party to –\n(a) clarify any matter which is in dispute in the proceedings; or\n(b) give additional information in relation to any such matter,\nwhether or not the matter is contained or referred to in a statement of case.\n(2) Paragraph (1) is subject to any rule of law to the contrary.\n(3) Where the court makes an order under paragraph (1), the party against whom it is made must –\n(a) file their response; and\n(b) serve it on the other parties,\nwithin the time specified by the court.\n(Part 22 requires a statement of case, including a response to be verified by a statement of truth)\n(Part 53 (defamation) restricts requirements for providing further information about sources of information in defamation claims)",
+   "name": "CPR 18.1",
+   "page": 1
   },
   {
    "ref": "CPR 18.2",
    "label": "18.2",
    "heading": "Restriction on the use of further information",
    "anchor": "18.2",
-   "words": "Restriction on the use of further information\n18.2 The court may direct that information provided by a party to another party (whether given voluntarily or following an order made under rule 18.1) must not be used for any purpose except for that of the proceedings in which it is given."
+   "words": "Restriction on the use of further information\n18.2 The court may direct that information provided by a party to another party (whether given voluntarily or following an order made under rule 18.1) must not be used for any purpose except for that of the proceedings in which it is given.",
+   "name": "CPR 18.2",
+   "page": 1
   }
  ],
  "sha": "aa5ca66c5fd9b8f803a10afb8f995a3a4faddf3bf5f294c1790c0d6d2c813d1c",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 1,
+ "pdf_sha": "b380215899766fa27bf2e1b6465adf1459bd4e8fb0681be78a2154654b536c98"
 }

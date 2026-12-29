@@ -10,58 +10,76 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nScope of this Part and interpretation Rule 66.1\nApplication of the Civil Procedure Rules Rule 66.2\nAction on behalf of the Crown Rule 66.3\nCounterclaims, other additional claims, and set-off Rule 66.4\nApplications in revenue matters Rule 66.5\nEnforcement against the Crown Rule 66.6\nMoney due from the Crown Rule 66.7"
+   "words": "Contents of this Part\nTitle Number\nScope of this Part and interpretation Rule 66.1\nApplication of the Civil Procedure Rules Rule 66.2\nAction on behalf of the Crown Rule 66.3\nCounterclaims, other additional claims, and set-off Rule 66.4\nApplications in revenue matters Rule 66.5\nEnforcement against the Crown Rule 66.6\nMoney due from the Crown Rule 66.7",
+   "name": "CPR Part 66, opening text",
+   "page": 1
   },
   {
    "ref": "CPR 66.1",
    "label": "66.1",
    "heading": "Scope of this Part and interpretation",
    "anchor": "",
-   "words": "Scope of this Part and interpretation\n66.1\n(1) This Part contains rules for civil proceedings by or against the Crown, and other civil proceedings to which the Crown is a party.\n(2) In this Part –\n(a) ‘the Act’ means the Crown Proceedings Act 1947;\n(b) ‘civil proceedings by the Crown’ means the civil proceedings described in section 23(1) of the Act, but excluding the proceedings described in section 23(3);\n(c) ‘civil proceedings against the Crown’ means the civil proceedings described in section 23(2) of the Act, but excluding the proceedings described in section 23(3);\n(d) ‘civil proceedings to which the Crown is a party’ has the same meaning as it has for the purposes of Parts III and IV of the Act by virtue of section 38(4)."
+   "words": "Scope of this Part and interpretation\n66.1\n(1) This Part contains rules for civil proceedings by or against the Crown, and other civil proceedings to which the Crown is a party.\n(2) In this Part –\n(a) ‘the Act’ means the Crown Proceedings Act 1947;\n(b) ‘civil proceedings by the Crown’ means the civil proceedings described in section 23(1) of the Act, but excluding the proceedings described in section 23(3);\n(c) ‘civil proceedings against the Crown’ means the civil proceedings described in section 23(2) of the Act, but excluding the proceedings described in section 23(3);\n(d) ‘civil proceedings to which the Crown is a party’ has the same meaning as it has for the purposes of Parts III and IV of the Act by virtue of section 38(4).",
+   "name": "CPR 66.1",
+   "page": 1
   },
   {
    "ref": "CPR 66.2",
    "label": "66.2",
    "heading": "Application of the Civil Procedure Rules",
    "anchor": "",
-   "words": "Application of the Civil Procedure Rules\n66.2\nThese Rules and their practice directions apply to civil proceedings by or against the Crown and to other civil proceedings to which the Crown is a party unless this Part, a practice direction or any other enactment provides otherwise."
+   "words": "Application of the Civil Procedure Rules\n66.2\nThese Rules and their practice directions apply to civil proceedings by or against the Crown and to other civil proceedings to which the Crown is a party unless this Part, a practice direction or any other enactment provides otherwise.",
+   "name": "CPR 66.2",
+   "page": 1
   },
   {
    "ref": "CPR 66.3",
    "label": "66.3",
    "heading": "Action on behalf of the Crown",
    "anchor": "",
-   "words": "Action on behalf of the Crown\n66.3\n(1) Where by reason of a rule, practice direction or court order the Crown is permitted or required –\n(a) to make a witness statement,\n(b) to swear an affidavit,\n(c) to verify a document by a statement of truth;\n(d) to make a disclosure statement; or\n(e) to discharge any other procedural obligation,\nthat function shall be performed by an appropriate officer acting on behalf of the Crown.\n(2) The court may if necessary nominate an appropriate officer."
+   "words": "Action on behalf of the Crown\n66.3\n(1) Where by reason of a rule, practice direction or court order the Crown is permitted or required –\n(a) to make a witness statement,\n(b) to swear an affidavit,\n(c) to verify a document by a statement of truth;\n(d) to make a disclosure statement; or\n(e) to discharge any other procedural obligation,\nthat function shall be performed by an appropriate officer acting on behalf of the Crown.\n(2) The court may if necessary nominate an appropriate officer.",
+   "name": "CPR 66.3",
+   "page": 2
   },
   {
    "ref": "CPR 66.4",
    "label": "66.4",
    "heading": "Counterclaims, other additional claims, and set-off",
    "anchor": "",
-   "words": "Counterclaims, other additional claims, and set-off\n66.4\n(1) In a claim by the Crown for taxes, duties or penalties, the defendant cannot make a counterclaim or other additional claim or raise a defence of set-off.\n(2) In any other claim by the Crown, the defendant cannot make a counterclaim or other additional claim or raise a defence of set-off which is based on a claim for repayment of taxes, duties or penalties.\n(3) In proceedings by or against the Crown in the name of the Attorney-General, no counterclaim or other additional claim can be made or defence of set-off raised without the permission of the court.\n(4) In proceedings by or against the Crown in the name of a government department, no counterclaim or other additional claim can be made or defence of set-off raised without the permission of the court unless the subject-matter relates to that government department."
+   "words": "Counterclaims, other additional claims, and set-off\n66.4\n(1) In a claim by the Crown for taxes, duties or penalties, the defendant cannot make a counterclaim or other additional claim or raise a defence of set-off.\n(2) In any other claim by the Crown, the defendant cannot make a counterclaim or other additional claim or raise a defence of set-off which is based on a claim for repayment of taxes, duties or penalties.\n(3) In proceedings by or against the Crown in the name of the Attorney-General, no counterclaim or other additional claim can be made or defence of set-off raised without the permission of the court.\n(4) In proceedings by or against the Crown in the name of a government department, no counterclaim or other additional claim can be made or defence of set-off raised without the permission of the court unless the subject-matter relates to that government department.",
+   "name": "CPR 66.4",
+   "page": 2
   },
   {
    "ref": "CPR 66.5",
    "label": "66.5",
    "heading": "Applications in revenue matters",
    "anchor": "",
-   "words": "Applications in revenue matters\n66.5\n(1) This rule sets out the procedure under section 14 of the Act, which allows the Crown to make summary applications in the High Court in certain revenue matters.\n(2) The application must be made in the High Court using the Part 8 procedure.\n(3) The title of the claim form must clearly identify the matters which give rise to the application."
+   "words": "Applications in revenue matters\n66.5\n(1) This rule sets out the procedure under section 14 of the Act, which allows the Crown to make summary applications in the High Court in certain revenue matters.\n(2) The application must be made in the High Court using the Part 8 procedure.\n(3) The title of the claim form must clearly identify the matters which give rise to the application.",
+   "name": "CPR 66.5",
+   "page": 2
   },
   {
    "ref": "CPR 66.6",
    "label": "66.6",
    "heading": "Enforcement against the Crown",
    "anchor": "",
-   "words": "Enforcement against the Crown\n66.6\n(1) The following rules do not apply to any order against the Crown –\n(a) Rules 40.8A and 70.2A and Parts 69 to 73, 81, 83, 84 and 89; and;\n(b) Omitted\n(c) CCR Order 28.\n(2) In paragraph (1), ‘order against the Crown’ means any judgment or order against the Crown, a government department, or an officer of the Crown as such, made –\n(a) in civil proceedings by or against the Crown;\n(b) in proceedings in the Administrative Court;\n(c) in connection with an arbitration to which the Crown is a party; or\n(d) in other civil proceedings to which the Crown is a party.\n(3) An application under section 25(1) of the Act for a separate certificate of costs payable to the applicant may be made without notice."
+   "words": "Enforcement against the Crown\n66.6\n(1) The following rules do not apply to any order against the Crown –\n(a) Rules 40.8A and 70.2A and Parts 69 to 73, 81, 83, 84 and 89; and;\n(b) Omitted\n(c) CCR Order 28.\n(2) In paragraph (1), ‘order against the Crown’ means any judgment or order against the Crown, a government department, or an officer of the Crown as such, made –\n(a) in civil proceedings by or against the Crown;\n(b) in proceedings in the Administrative Court;\n(c) in connection with an arbitration to which the Crown is a party; or\n(d) in other civil proceedings to which the Crown is a party.\n(3) An application under section 25(1) of the Act for a separate certificate of costs payable to the applicant may be made without notice.",
+   "name": "CPR 66.6",
+   "page": 3
   },
   {
    "ref": "CPR 66.7",
    "label": "66.7",
    "heading": "Money due from the Crown",
    "anchor": "",
-   "words": "Money due from the Crown\n66.7\n(1) None of the following orders –\n(a) a third party debt order under Part 72;\n(b) an order for the appointment of a receiver under Part 69; or\n(c) an order for the appointment of a sequestrator under RSC Order 45,\nmay be made or have effect in respect of any money due from the Crown.\n(2) In paragraph (1), ‘money due from the Crown’ includes money accruing due, and money alleged to be due or accruing due.\n(3) An application for an order under section 27 of the Act –\n(a) restraining a person from receiving money payable to him by the Crown; and\n(b) directing payment of the money to the applicant or another person,\nmay be made under Part 23.\n(4) The application must be supported by written evidence setting out the facts on which it is based, and in particular identifying the debt from the Crown.\n(5) Where the debt from the Crown is money in a National Savings Bank account, the witness must if possible identify the number of the account and the name and address of the branch where it is held.\n(6) Notice of the application, with a copy of the written evidence, must be served –\n(a) on the Crown, and\n(b) on the person to be restrained,\nat least 7 days before the hearing.\n(7) Rule 72.8 applies to an application under this rule as it applies to an application under rule 72.2 for a third party debt order, except that the court will not have the power to order enforcement to issue against the Crown."
+   "words": "Money due from the Crown\n66.7\n(1) None of the following orders –\n(a) a third party debt order under Part 72;\n(b) an order for the appointment of a receiver under Part 69; or\n(c) an order for the appointment of a sequestrator under RSC Order 45,\nmay be made or have effect in respect of any money due from the Crown.\n(2) In paragraph (1), ‘money due from the Crown’ includes money accruing due, and money alleged to be due or accruing due.\n(3) An application for an order under section 27 of the Act –\n(a) restraining a person from receiving money payable to him by the Crown; and\n(b) directing payment of the money to the applicant or another person,\nmay be made under Part 23.\n(4) The application must be supported by written evidence setting out the facts on which it is based, and in particular identifying the debt from the Crown.\n(5) Where the debt from the Crown is money in a National Savings Bank account, the witness must if possible identify the number of the account and the name and address of the branch where it is held.\n(6) Notice of the application, with a copy of the written evidence, must be served –\n(a) on the Crown, and\n(b) on the person to be restrained,\nat least 7 days before the hearing.\n(7) Rule 72.8 applies to an application under this rule as it applies to an application under rule 72.2 for a third party debt order, except that the court will not have the power to order enforcement to issue against the Crown.",
+   "name": "CPR 66.7",
+   "page": 3
   }
  ],
  "sha": "62f143ea33db5a2e902d5ec46fdc56cf3f70fb3c819792cf1db23ed849c10a3f",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 4,
+ "pdf_sha": "88c487ec9ceaad6b215e51fe0b234f41aaf466572c2636a5d38a54e5cd0cd53a"
 }

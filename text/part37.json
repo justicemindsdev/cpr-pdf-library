@@ -10,37 +10,49 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nMoney paid into court under a court order Rule 37.1\nMoney paid into court where defendant wishes to rely on a defence of tender before claim Rule 37.2\nPayment out of money paid into court Rule 37.3\nPayment into court under enactments Rule 37.4"
+   "words": "Contents of this Part\nTitle Number\nMoney paid into court under a court order Rule 37.1\nMoney paid into court where defendant wishes to rely on a defence of tender before claim Rule 37.2\nPayment out of money paid into court Rule 37.3\nPayment into court under enactments Rule 37.4",
+   "name": "CPR Part 37, opening text",
+   "page": 1
   },
   {
    "ref": "CPR 37.1",
    "label": "37.1",
    "heading": "Money paid into court under a court order",
    "anchor": "",
-   "words": "Money paid into court under a court order\n37.1\nA party who makes a payment into court under a court order must –\n(a) serve notice of the payment on every other party; and\n(b) in relation to each such notice, file a certificate of service."
+   "words": "Money paid into court under a court order\n37.1\nA party who makes a payment into court under a court order must –\n(a) serve notice of the payment on every other party; and\n(b) in relation to each such notice, file a certificate of service.",
+   "name": "CPR 37.1",
+   "page": 1
   },
   {
    "ref": "CPR 37.2",
    "label": "37.2",
    "heading": "Money paid into court where defendant wishes to rely on a defence of tender before claim",
    "anchor": "",
-   "words": "Money paid into court where defendant wishes to rely on a defence of tender before claim\n37.2\n(1) Where a defendant wishes to rely on a defence of tender before claim (GL) he must make a payment into court of the amount he says was tendered.\n(2) If the defendant does not make a payment in accordance with paragraph (1), the defence of tender before claim will not be available to him until he does so."
+   "words": "Money paid into court where defendant wishes to rely on a defence of tender before claim\n37.2\n(1) Where a defendant wishes to rely on a defence of tender before claim (GL) he must make a payment into court of the amount he says was tendered.\n(2) If the defendant does not make a payment in accordance with paragraph (1), the defence of tender before claim will not be available to him until he does so.",
+   "name": "CPR 37.2",
+   "page": 1
   },
   {
    "ref": "CPR 37.3",
    "label": "37.3",
    "heading": "Payment out of money paid into court",
    "anchor": "",
-   "words": "Payment out of money paid into court\n37.3\n(1) Money paid into court under a court order or in support of a defence of tender before claim (GL) may not be paid out without the court’s permission except where –\n(a) a Part 36 offer is accepted without needing the permission of the court; and\n(b) the defendant agrees that a sum paid into court by him should be used to satisfy the offer (in whole or in part).\n(Rule 36.11 sets out when the court’s permission is required to accept a Part 36 offer)"
+   "words": "Payment out of money paid into court\n37.3\n(1) Money paid into court under a court order or in support of a defence of tender before claim (GL) may not be paid out without the court’s permission except where –\n(a) a Part 36 offer is accepted without needing the permission of the court; and\n(b) the defendant agrees that a sum paid into court by him should be used to satisfy the offer (in whole or in part).\n(Rule 36.11 sets out when the court’s permission is required to accept a Part 36 offer)",
+   "name": "CPR 37.3",
+   "page": 1
   },
   {
    "ref": "CPR 37.4",
    "label": "37.4",
    "heading": "Payment into court under enactments",
    "anchor": "",
-   "words": "Payment into court under enactments\n37.4\nA practice direction may set out special provisions with regard to payments into court under various enactments."
+   "words": "Payment into court under enactments\n37.4\nA practice direction may set out special provisions with regard to payments into court under various enactments.",
+   "name": "CPR 37.4",
+   "page": 2
   }
  ],
  "sha": "07dd67f30a51705446f67ccf4246edb7b4e72213a9f0a0b386de6236151980a8",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 2,
+ "pdf_sha": "f3a65db7e792cd66b9aa6dd3d2e8da19d67ebd4e4b0fb915ce46c6f29ef4ed32"
 }

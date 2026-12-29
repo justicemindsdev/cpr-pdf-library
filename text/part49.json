@@ -10,16 +10,22 @@
    "label": "",
    "heading": "49",
    "anchor": "",
-   "words": "49"
+   "words": "49",
+   "name": "CPR Part 49, 49",
+   "page": 1
   },
   {
    "ref": "CPR 49.1",
    "label": "49.1",
    "heading": "Practice directions for specific proceedings",
    "anchor": "",
-   "words": "Practice directions for specific proceedings\n49.1. The practice directions made under this Rule apply to proceedings of the types described in them and may modify or disapply any provision of these Rules in connection with those proceedings."
+   "words": "Practice directions for specific proceedings\n49.1. The practice directions made under this Rule apply to proceedings of the types described in them and may modify or disapply any provision of these Rules in connection with those proceedings.",
+   "name": "CPR 49.1",
+   "page": 1
   }
  ],
  "sha": "0d713b1f9863822678b5cbf9f6eb3f42d924ed04bf07f2d95477bd8c61ccf9cb",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 1,
+ "pdf_sha": "1e60a3f38040020abccf37ccb51b22b971c008dc26ee89a14fda625975dcb826"
 }

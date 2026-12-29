@@ -10,506 +10,652 @@
    "label": "",
    "heading": "This Practice Direction supplements CPR Part 31",
    "anchor": "Back-to-top",
-   "words": "This Practice Direction supplements CPR Part 31\nContents of this Practice Direction\nTitle Number\nPurpose, scope and interpretation Para. 1\nGeneral principles Para. 6\nPreservation of documents Para. 7\nDiscussions between the parties before the first Case Management Conference in relation to the use of technology and disclosure Para. 8\nThe Electronic Documents questionnaire Para. 10\nPreparation for the first Case Management Conference Para. 14\nWhere the parties are unable to reach an appropriate agreement in relation to the disclosure of Electronic Documents Para. 17\nThe reasonable search Para. 20\nKeyword and other automated searches Para. 25\nDisclosure of metadata Para. 28\nLists of documents Para. 30\nProvision of disclosure data in electronic form Para. 31\nProvision of electronic copies of disclosed documents Para. 32\nSpecialised technology Para. 36\nSCHEDULE"
+   "words": "This Practice Direction supplements CPR Part 31\nContents of this Practice Direction\nTitle Number\nPurpose, scope and interpretation Para. 1\nGeneral principles Para. 6\nPreservation of documents Para. 7\nDiscussions between the parties before the first Case Management Conference in relation to the use of technology and disclosure Para. 8\nThe Electronic Documents questionnaire Para. 10\nPreparation for the first Case Management Conference Para. 14\nWhere the parties are unable to reach an appropriate agreement in relation to the disclosure of Electronic Documents Para. 17\nThe reasonable search Para. 20\nKeyword and other automated searches Para. 25\nDisclosure of metadata Para. 28\nLists of documents Para. 30\nProvision of disclosure data in electronic form Para. 31\nProvision of electronic copies of disclosed documents Para. 32\nSpecialised technology Para. 36\nSCHEDULE",
+   "name": "PD 31B, This Practice Direction supplements CPR Part 31",
+   "page": 1
   },
   {
    "ref": "PD 31B para 1",
    "label": "1",
    "heading": "Purpose, scope and interpretation",
    "anchor": "1.1",
-   "words": "Purpose, scope and interpretation\n1 Rule 31.4 contains a broad definition of ‘document’. This extends to Electronic Documents."
+   "words": "Purpose, scope and interpretation\n1 Rule 31.4 contains a broad definition of ‘document’. This extends to Electronic Documents.",
+   "name": "PD 31B para 1",
+   "page": 2
   },
   {
    "ref": "PD 31B para 2",
    "label": "2",
    "heading": "Purpose, scope and interpretation",
    "anchor": "",
-   "words": "2 The purpose of this Practice Direction is to encourage and assist the parties to reach agreement in relation to the disclosure of Electronic Documents in a proportionate and cost-effective manner."
+   "words": "2 The purpose of this Practice Direction is to encourage and assist the parties to reach agreement in relation to the disclosure of Electronic Documents in a proportionate and cost-effective manner.",
+   "name": "PD 31B para 2",
+   "page": 2
   },
   {
    "ref": "PD 31B para 3",
    "label": "3",
    "heading": "Purpose, scope and interpretation",
    "anchor": "",
-   "words": "3 Unless the court orders otherwise, this Practice Direction only applies to proceedings that are (or are likely to be) allocated to the multi-track."
+   "words": "3 Unless the court orders otherwise, this Practice Direction only applies to proceedings that are (or are likely to be) allocated to the multi-track.",
+   "name": "PD 31B para 3",
+   "page": 2
   },
   {
    "ref": "PD 31B para 4",
    "label": "4",
    "heading": "Purpose, scope and interpretation",
    "anchor": "",
-   "words": "4 Unless the court orders otherwise, this Practice Direction only applies to proceedings started on or after 1st October 2010. Paragraph 2A.2 to 2A.5 of Practice Direction 31A in force immediately before that date continues to apply to proceedings started before that date."
+   "words": "4 Unless the court orders otherwise, this Practice Direction only applies to proceedings started on or after 1st October 2010. Paragraph 2A.2 to 2A.5 of Practice Direction 31A in force immediately before that date continues to apply to proceedings started before that date.",
+   "name": "PD 31B para 4",
+   "page": 2
   },
   {
    "ref": "PD 31B para 5",
    "label": "5",
    "heading": "Purpose, scope and interpretation",
    "anchor": "",
-   "words": "5 In this Practice Direction –\n(1) ‘Data Sampling’ means the process of checking data by identifying and checking representative individual documents;\n(2) ‘Disclosure Data’ means data relating to disclosed documents, including for example the type of document, the date of the document, the names of the author or sender and the recipient, and the party disclosing the document;\n(3) ‘Electronic Document’ means any document held in electronic form. It includes, for example, email and other electronic communications such as text messages and voicemail, word-processed documents and databases, and documents stored on portable devices such as memory sticks and mobile phones. In addition to documents that are readily accessible from computer systems and other electronic devices and media, it includes documents that are stored on servers and back-up systems and documents that have been deleted. It also includes metadata and other embedded data which is not typically visible on screen or a print out;\n(4) ‘Electronic Image’ means an electronic representation of a paper document;\n(5) ‘Electronic Documents Questionnaire’ means the questionnaire in the Schedule to this Practice Direction;\n(6) ‘Keyword Search’ means a software-aided search for words across the text of an Electronic Document;\n(7) ‘Metadata’ is data about data. In the case of an Electronic Document, metadata is typically embedded information about the document which is not readily accessible once the Native Electronic Document has been converted into an Electronic Image or paper document. It may include (for example) the date and time of creation or modification of a word-processing file, or the author and the date and time of sending an email. Metadata may be created automatically by a computer system or manually by a user;\n(8) ‘Native Electronic Document’ or ‘Native Format’ means an Electronic Document stored in the original form in which it was created by a computer software program; and\n(9) ‘Optical Character Recognition (OCR)’ means the computer-facilitated recognition of printed or written text characters in an Electronic Image in which the text-based contents cannot be searched electronically."
+   "words": "5 In this Practice Direction –\n(1) ‘Data Sampling’ means the process of checking data by identifying and checking representative individual documents;\n(2) ‘Disclosure Data’ means data relating to disclosed documents, including for example the type of document, the date of the document, the names of the author or sender and the recipient, and the party disclosing the document;\n(3) ‘Electronic Document’ means any document held in electronic form. It includes, for example, email and other electronic communications such as text messages and voicemail, word-processed documents and databases, and documents stored on portable devices such as memory sticks and mobile phones. In addition to documents that are readily accessible from computer systems and other electronic devices and media, it includes documents that are stored on servers and back-up systems and documents that have been deleted. It also includes metadata and other embedded data which is not typically visible on screen or a print out;\n(4) ‘Electronic Image’ means an electronic representation of a paper document;\n(5) ‘Electronic Documents Questionnaire’ means the questionnaire in the Schedule to this Practice Direction;\n(6) ‘Keyword Search’ means a software-aided search for words across the text of an Electronic Document;\n(7) ‘Metadata’ is data about data. In the case of an Electronic Document, metadata is typically embedded information about the document which is not readily accessible once the Native Electronic Document has been converted into an Electronic Image or paper document. It may include (for example) the date and time of creation or modification of a word-processing file, or the author and the date and time of sending an email. Metadata may be created automatically by a computer system or manually by a user;\n(8) ‘Native Electronic Document’ or ‘Native Format’ means an Electronic Document stored in the original form in which it was created by a computer software program; and\n(9) ‘Optical Character Recognition (OCR)’ means the computer-facilitated recognition of printed or written text characters in an Electronic Image in which the text-based contents cannot be searched electronically.",
+   "name": "PD 31B para 5",
+   "page": 2
   },
   {
    "ref": "PD 31B para 6",
    "label": "6",
    "heading": "General principles",
    "anchor": "6.1",
-   "words": "General principles\n6 When considering disclosure of Electronic Documents, the parties and their legal representatives should bear in mind the following general principles –\n(1) Electronic Documents should be managed efficiently in order to minimise the cost incurred;\n(2) technology should be used in order to ensure that document management activities are undertaken efficiently and effectively;\n(3) disclosure should be given in a manner which gives effect to the overriding objective;\n(4) Electronic Documents should generally be made available for inspection in a form which allows the party receiving the documents the same ability to access, search, review and display the documents as the party giving disclosure; and\n(5) disclosure of Electronic Documents which are of no relevance to the proceedings may place an excessive burden in time and cost on the party to whom disclosure is given."
+   "words": "General principles\n6 When considering disclosure of Electronic Documents, the parties and their legal representatives should bear in mind the following general principles –\n(1) Electronic Documents should be managed efficiently in order to minimise the cost incurred;\n(2) technology should be used in order to ensure that document management activities are undertaken efficiently and effectively;\n(3) disclosure should be given in a manner which gives effect to the overriding objective;\n(4) Electronic Documents should generally be made available for inspection in a form which allows the party receiving the documents the same ability to access, search, review and display the documents as the party giving disclosure; and\n(5) disclosure of Electronic Documents which are of no relevance to the proceedings may place an excessive burden in time and cost on the party to whom disclosure is given.",
+   "name": "PD 31B para 6",
+   "page": 3
   },
   {
    "ref": "PD 31B para 7",
    "label": "7",
    "heading": "Preservation of documents",
    "anchor": "7.1",
-   "words": "Preservation of documents\n7 As soon as litigation is contemplated, the parties’ legal representatives must notify their clients of the need to preserve disclosable documents. The documents to be preserved include Electronic Documents which would otherwise be deleted in accordance with a document retention policy or otherwise deleted in the ordinary course of business."
+   "words": "Preservation of documents\n7 As soon as litigation is contemplated, the parties’ legal representatives must notify their clients of the need to preserve disclosable documents. The documents to be preserved include Electronic Documents which would otherwise be deleted in accordance with a document retention policy or otherwise deleted in the ordinary course of business.",
+   "name": "PD 31B para 7",
+   "page": 3
   },
   {
    "ref": "PD 31B para 8",
    "label": "8",
    "heading": "Discussions between the parties before the first Case Management Conference in relation to the use of technology and disclosure",
    "anchor": "8.1",
-   "words": "Discussions between the parties before the first Case Management Conference in relation to the use of technology and disclosure\n8 The parties and their legal representatives must, before the first case management conference, discuss the use of technology in the management of Electronic Documents and the conduct of proceedings, in particular for the purpose of –\n(1) creating lists of documents to be disclosed;\n(2) giving disclosure by providing documents and information regarding documents in electronic format; and\n(3) presenting documents and other material to the court at the trial."
+   "words": "Discussions between the parties before the first Case Management Conference in relation to the use of technology and disclosure\n8 The parties and their legal representatives must, before the first case management conference, discuss the use of technology in the management of Electronic Documents and the conduct of proceedings, in particular for the purpose of –\n(1) creating lists of documents to be disclosed;\n(2) giving disclosure by providing documents and information regarding documents in electronic format; and\n(3) presenting documents and other material to the court at the trial.",
+   "name": "PD 31B para 8",
+   "page": 3
   },
   {
    "ref": "PD 31B para 9",
    "label": "9",
    "heading": "Discussions between the parties before the first Case Management Conference in relation to the use of technology and disclosure",
    "anchor": "",
-   "words": "9 The parties and their legal representatives must also, before the first case management conference, discuss the disclosure of Electronic Documents. In some cases (for example heavy and complex cases) it may be appropriate to begin discussions before proceedings are commenced. The discussions should include (where appropriate) the following matters –\n(1) the categories of Electronic Documents within the parties’ control, the computer systems, electronic devices and media on which any relevant documents may be held, storage systems and document retention policies;\n(2) the scope of the reasonable search for Electronic Documents required by rule 31.7;\n(3) the tools and techniques (if any) which should be considered to reduce the burden and cost of disclosure of Electronic Documents, including –\n(a) limiting disclosure of documents or certain categories of documents to particular date ranges, to particular custodians of documents, or to particular types of documents;\n(b) the use of agreed Keyword Searches;\n(c) the use of agreed software tools;\n(d) the methods to be used to identify duplicate documents;\n(e) the use of Data Sampling;\n(f) the methods to be used to identify privileged documents and other non-disclosable documents, to redact documents (where redaction is appropriate), and for dealing with privileged or other documents which have been inadvertently disclosed; and\n(g) the use of a staged approach to the disclosure of Electronic Documents;\n(4) the preservation of Electronic Documents, with a view to preventing loss of such documents before the trial;\n(5) the exchange of data relating to Electronic Documents in an agreed electronic format using agreed fields;\n(6) the formats in which Electronic Documents are to be provided on inspection and the methods to be used;\n(7) the basis of charging for or sharing the cost of the provision of Electronic Documents, and whether any arrangements for charging or sharing of costs are final or are subject to re-allocation in accordance with any order for costs subsequently made; and\n(8) whether it would be appropriate to use the services of a neutral electronic repository for storage of Electronic Documents."
+   "words": "9 The parties and their legal representatives must also, before the first case management conference, discuss the disclosure of Electronic Documents. In some cases (for example heavy and complex cases) it may be appropriate to begin discussions before proceedings are commenced. The discussions should include (where appropriate) the following matters –\n(1) the categories of Electronic Documents within the parties’ control, the computer systems, electronic devices and media on which any relevant documents may be held, storage systems and document retention policies;\n(2) the scope of the reasonable search for Electronic Documents required by rule 31.7;\n(3) the tools and techniques (if any) which should be considered to reduce the burden and cost of disclosure of Electronic Documents, including –\n(a) limiting disclosure of documents or certain categories of documents to particular date ranges, to particular custodians of documents, or to particular types of documents;\n(b) the use of agreed Keyword Searches;\n(c) the use of agreed software tools;\n(d) the methods to be used to identify duplicate documents;\n(e) the use of Data Sampling;\n(f) the methods to be used to identify privileged documents and other non-disclosable documents, to redact documents (where redaction is appropriate), and for dealing with privileged or other documents which have been inadvertently disclosed; and\n(g) the use of a staged approach to the disclosure of Electronic Documents;\n(4) the preservation of Electronic Documents, with a view to preventing loss of such documents before the trial;\n(5) the exchange of data relating to Electronic Documents in an agreed electronic format using agreed fields;\n(6) the formats in which Electronic Documents are to be provided on inspection and the methods to be used;\n(7) the basis of charging for or sharing the cost of the provision of Electronic Documents, and whether any arrangements for charging or sharing of costs are final or are subject to re-allocation in accordance with any order for costs subsequently made; and\n(8) whether it would be appropriate to use the services of a neutral electronic repository for storage of Electronic Documents.",
+   "name": "PD 31B para 9",
+   "page": 3
   },
   {
    "ref": "PD 31B para 10",
    "label": "10",
    "heading": "The Electronic Documents Questionnaire",
    "anchor": "10.1",
-   "words": "The Electronic Documents Questionnaire\n10 In some cases the parties may find it helpful to exchange the Electronic Documents Questionnaire in order to provide information to each other in relation to the scope, extent and most suitable format for disclosure of Electronic Documents in the proceedings."
+   "words": "The Electronic Documents Questionnaire\n10 In some cases the parties may find it helpful to exchange the Electronic Documents Questionnaire in order to provide information to each other in relation to the scope, extent and most suitable format for disclosure of Electronic Documents in the proceedings.",
+   "name": "PD 31B para 10",
+   "page": 4
   },
   {
    "ref": "PD 31B para 11",
    "label": "11",
    "heading": "The Electronic Documents Questionnaire",
    "anchor": "",
-   "words": "11 The answers to the Electronic Documents Questionnaire must be verified by a statement of truth."
+   "words": "11 The answers to the Electronic Documents Questionnaire must be verified by a statement of truth.",
+   "name": "PD 31B para 11",
+   "page": 4
   },
   {
    "ref": "PD 31B para 12",
    "label": "12",
    "heading": "The Electronic Documents Questionnaire",
    "anchor": "",
-   "words": "12 Answers to the Electronic Documents Questionnaire will only be available for inspection by non-parties if permission is given under rule 5.4C(2)."
+   "words": "12 Answers to the Electronic Documents Questionnaire will only be available for inspection by non-parties if permission is given under rule 5.4C(2).",
+   "name": "PD 31B para 12",
+   "page": 4
   },
   {
    "ref": "PD 31B para 13",
    "label": "13",
    "heading": "The Electronic Documents Questionnaire",
    "anchor": "",
-   "words": "13 Rule 31.22 makes provision regulating the use of answers to the Electronic Documents Questionnaire."
+   "words": "13 Rule 31.22 makes provision regulating the use of answers to the Electronic Documents Questionnaire.",
+   "name": "PD 31B para 13",
+   "page": 4
   },
   {
    "ref": "PD 31B para 14",
    "label": "14",
    "heading": "Preparation for the first Case Management Conference",
    "anchor": "14.1",
-   "words": "Preparation for the first Case Management Conference\n14 The documents submitted to the court in advance of the first case management conference should include a summary of the matters on which the parties agree in relation to the disclosure of Electronic Documents and a summary of the matters on which they disagree."
+   "words": "Preparation for the first Case Management Conference\n14 The documents submitted to the court in advance of the first case management conference should include a summary of the matters on which the parties agree in relation to the disclosure of Electronic Documents and a summary of the matters on which they disagree.",
+   "name": "PD 31B para 14",
+   "page": 5
   },
   {
    "ref": "PD 31B para 15",
    "label": "15",
    "heading": "Preparation for the first Case Management Conference",
    "anchor": "",
-   "words": "15 If the parties indicate that they have been unable to reach agreement in relation to the disclosure of Electronic Documents and that no agreement is likely, the court will give written directions in relation to disclosure or order a separate hearing in relation to disclosure. When doing so, the court will consider making an order that the parties must complete and exchange all or any part of the Electronic Documents Questionnaire within 14 days or such other period as the court may direct."
+   "words": "15 If the parties indicate that they have been unable to reach agreement in relation to the disclosure of Electronic Documents and that no agreement is likely, the court will give written directions in relation to disclosure or order a separate hearing in relation to disclosure. When doing so, the court will consider making an order that the parties must complete and exchange all or any part of the Electronic Documents Questionnaire within 14 days or such other period as the court may direct.",
+   "name": "PD 31B para 15",
+   "page": 5
   },
   {
    "ref": "PD 31B para 16",
    "label": "16",
    "heading": "Preparation for the first Case Management Conference",
    "anchor": "",
-   "words": "16 The person signing the Electronic Documents Questionnaire should attend the first case management conference, and any subsequent hearing at which disclosure is likely to be considered."
+   "words": "16 The person signing the Electronic Documents Questionnaire should attend the first case management conference, and any subsequent hearing at which disclosure is likely to be considered.",
+   "name": "PD 31B para 16",
+   "page": 5
   },
   {
    "ref": "PD 31B para 17",
    "label": "17",
    "heading": "Where the parties are unable to reach an appropriate agreement in relation to the disclosure of Electronic Documents",
    "anchor": "17.1",
-   "words": "Where the parties are unable to reach an appropriate agreement in relation to the disclosure of Electronic Documents\n17 If at any time it becomes apparent that the parties are unable to reach agreement in relation to the disclosure of Electronic Documents, the parties should seek directions from the court at the earliest practical date."
+   "words": "Where the parties are unable to reach an appropriate agreement in relation to the disclosure of Electronic Documents\n17 If at any time it becomes apparent that the parties are unable to reach agreement in relation to the disclosure of Electronic Documents, the parties should seek directions from the court at the earliest practical date.",
+   "name": "PD 31B para 17",
+   "page": 5
   },
   {
    "ref": "PD 31B para 18",
    "label": "18",
    "heading": "Where the parties are unable to reach an appropriate agreement in relation to the disclosure of Electronic Documents",
    "anchor": "",
-   "words": "18 If the court considers that the parties’ agreement in relation to the disclosure of Electronic Documents is inappropriate or insufficient, the court will give directions in relation to disclosure. When doing so, the court will consider making an order that the parties must complete and exchange all or any part of the Electronic Documents Questionnaire within 14 days or such other period as the court may direct."
+   "words": "18 If the court considers that the parties’ agreement in relation to the disclosure of Electronic Documents is inappropriate or insufficient, the court will give directions in relation to disclosure. When doing so, the court will consider making an order that the parties must complete and exchange all or any part of the Electronic Documents Questionnaire within 14 days or such other period as the court may direct.",
+   "name": "PD 31B para 18",
+   "page": 5
   },
   {
    "ref": "PD 31B para 19",
    "label": "19",
    "heading": "Where the parties are unable to reach an appropriate agreement in relation to the disclosure of Electronic Documents",
    "anchor": "",
-   "words": "19 If a party gives disclosure of Electronic Documents without first discussing with other parties how to plan and manage such disclosure, the court may require that party to carry out further searches for documents or to repeat other steps which that party has already carried out."
+   "words": "19 If a party gives disclosure of Electronic Documents without first discussing with other parties how to plan and manage such disclosure, the court may require that party to carry out further searches for documents or to repeat other steps which that party has already carried out.",
+   "name": "PD 31B para 19",
+   "page": 5
   },
   {
    "ref": "PD 31B para 20",
    "label": "20",
    "heading": "The reasonable search",
    "anchor": "20.1",
-   "words": "The reasonable search\n20 The extent of the reasonable search required by rule 31.7 for the purposes of standard disclosure is affected by the existence of Electronic Documents. The extent of the search which must be made will depend on the circumstances of the case including, in particular, the factors referred to in rule 31.7(2). The parties should bear in mind that the overriding objective includes dealing with the case in ways which are proportionate."
+   "words": "The reasonable search\n20 The extent of the reasonable search required by rule 31.7 for the purposes of standard disclosure is affected by the existence of Electronic Documents. The extent of the search which must be made will depend on the circumstances of the case including, in particular, the factors referred to in rule 31.7(2). The parties should bear in mind that the overriding objective includes dealing with the case in ways which are proportionate.",
+   "name": "PD 31B para 20",
+   "page": 5
   },
   {
    "ref": "PD 31B para 21",
    "label": "21",
    "heading": "The reasonable search",
    "anchor": "",
-   "words": "21 The factors that may be relevant in deciding the reasonableness of a search for Electronic Documents include (but are not limited to) the following –\n(1) the number of documents involved;\n(2) the nature and complexity of the proceedings;\n(3) the ease and expense of retrieval of any particular document. This includes:\n(a) the accessibility of Electronic Documents including e-mail communications on computer systems, servers, back-up systems and other electronic devices or media that may contain such documents taking into account alterations or developments in hardware or software systems used by the disclosing party and/or available to enable access to such documents;\n(b) the location of relevant Electronic Documents, data, computer systems, servers, back-up systems and other electronic devices or media that may contain such documents;\n(c) the likelihood of locating relevant data;\n(d) the cost of recovering any Electronic Documents;\n(e) the cost of disclosing and providing inspection of any relevant Electronic Documents; and\n(f) the likelihood that Electronic Documents will be materially altered in the course of recovery, disclosure or inspection;\n(4) the availability of documents or contents of documents from other sources; and\n(5) the significance of any document which is likely to be located during the search."
+   "words": "21 The factors that may be relevant in deciding the reasonableness of a search for Electronic Documents include (but are not limited to) the following –\n(1) the number of documents involved;\n(2) the nature and complexity of the proceedings;\n(3) the ease and expense of retrieval of any particular document. This includes:\n(a) the accessibility of Electronic Documents including e-mail communications on computer systems, servers, back-up systems and other electronic devices or media that may contain such documents taking into account alterations or developments in hardware or software systems used by the disclosing party and/or available to enable access to such documents;\n(b) the location of relevant Electronic Documents, data, computer systems, servers, back-up systems and other electronic devices or media that may contain such documents;\n(c) the likelihood of locating relevant data;\n(d) the cost of recovering any Electronic Documents;\n(e) the cost of disclosing and providing inspection of any relevant Electronic Documents; and\n(f) the likelihood that Electronic Documents will be materially altered in the course of recovery, disclosure or inspection;\n(4) the availability of documents or contents of documents from other sources; and\n(5) the significance of any document which is likely to be located during the search.",
+   "name": "PD 31B para 21",
+   "page": 5
   },
   {
    "ref": "PD 31B para 22",
    "label": "22",
    "heading": "The reasonable search",
    "anchor": "",
-   "words": "22 Depending on the circumstances, it may be reasonable to search all of the parties’ electronic storage systems, or to search only some part of those systems. For example, it may be reasonable to decide not to search for documents coming into existence before a particular date, or to limit the search to documents in a particular place or places, or to documents falling into particular categories."
+   "words": "22 Depending on the circumstances, it may be reasonable to search all of the parties’ electronic storage systems, or to search only some part of those systems. For example, it may be reasonable to decide not to search for documents coming into existence before a particular date, or to limit the search to documents in a particular place or places, or to documents falling into particular categories.",
+   "name": "PD 31B para 22",
+   "page": 6
   },
   {
    "ref": "PD 31B para 23",
    "label": "23",
    "heading": "The reasonable search",
    "anchor": "",
-   "words": "23 In some cases a staged approach may be appropriate, with disclosure initially being given of limited categories of documents. Those categories may subsequently be extended or limited depending on the results initially obtained."
+   "words": "23 In some cases a staged approach may be appropriate, with disclosure initially being given of limited categories of documents. Those categories may subsequently be extended or limited depending on the results initially obtained.",
+   "name": "PD 31B para 23",
+   "page": 6
   },
   {
    "ref": "PD 31B para 24",
    "label": "24",
    "heading": "The reasonable search",
    "anchor": "",
-   "words": "24 The primary source of disclosure of Electronic Documents is normally reasonably accessible data. A party requesting under rule 31.12 specific disclosure of Electronic Documents which are not reasonably accessible must demonstrate that the relevance and materiality justify the cost and burden of retrieving and producing it."
+   "words": "24 The primary source of disclosure of Electronic Documents is normally reasonably accessible data. A party requesting under rule 31.12 specific disclosure of Electronic Documents which are not reasonably accessible must demonstrate that the relevance and materiality justify the cost and burden of retrieving and producing it.",
+   "name": "PD 31B para 24",
+   "page": 6
   },
   {
    "ref": "PD 31B para 25",
    "label": "25",
    "heading": "Keyword and other automated searches",
    "anchor": "25.1",
-   "words": "Keyword and other automated searches\n25 It may be reasonable to search for Electronic Documents by means of Keyword Searches or other automated methods of searching if a full review of each and every document would be unreasonable."
+   "words": "Keyword and other automated searches\n25 It may be reasonable to search for Electronic Documents by means of Keyword Searches or other automated methods of searching if a full review of each and every document would be unreasonable.",
+   "name": "PD 31B para 25",
+   "page": 6
   },
   {
    "ref": "PD 31B para 26",
    "label": "26",
    "heading": "Keyword and other automated searches",
    "anchor": "",
-   "words": "26 However, it will often be insufficient to use simple Keyword Searches or other automated methods of searching alone. The injudicious use of Keyword Searches and other automated search techniques –\n(1) may result in failure to find important documents which ought to be disclosed, and/or\n(2) may find excessive quantities of irrelevant documents, which if disclosed would place an excessive burden in time and cost on the party to whom disclosure is given."
+   "words": "26 However, it will often be insufficient to use simple Keyword Searches or other automated methods of searching alone. The injudicious use of Keyword Searches and other automated search techniques –\n(1) may result in failure to find important documents which ought to be disclosed, and/or\n(2) may find excessive quantities of irrelevant documents, which if disclosed would place an excessive burden in time and cost on the party to whom disclosure is given.",
+   "name": "PD 31B para 26",
+   "page": 6
   },
   {
    "ref": "PD 31B para 27",
    "label": "27",
    "heading": "Keyword and other automated searches",
    "anchor": "",
-   "words": "27 The parties should consider supplementing Keyword Searches and other automated searches with additional techniques such as individually reviewing certain documents or categories of documents (for example important documents generated by key personnel) and taking such other steps as may be required in order to justify the selection to the court."
+   "words": "27 The parties should consider supplementing Keyword Searches and other automated searches with additional techniques such as individually reviewing certain documents or categories of documents (for example important documents generated by key personnel) and taking such other steps as may be required in order to justify the selection to the court.",
+   "name": "PD 31B para 27",
+   "page": 6
   },
   {
    "ref": "PD 31B para 28",
    "label": "28",
    "heading": "Disclosure of metadata",
    "anchor": "28.1",
-   "words": "Disclosure of metadata\n28 Where copies of disclosed documents are provided in Native Format in accordance with paragraph 33 below, some metadata will be disclosed with each document. A party requesting disclosure of additional metadata or forensic image copies of disclosed documents (for example in relation to a dispute concerning authenticity) must demonstrate that the relevance and materiality of the requested metadata justify the cost and burden of producing that metadata."
+   "words": "Disclosure of metadata\n28 Where copies of disclosed documents are provided in Native Format in accordance with paragraph 33 below, some metadata will be disclosed with each document. A party requesting disclosure of additional metadata or forensic image copies of disclosed documents (for example in relation to a dispute concerning authenticity) must demonstrate that the relevance and materiality of the requested metadata justify the cost and burden of producing that metadata.",
+   "name": "PD 31B para 28",
+   "page": 6
   },
   {
    "ref": "PD 31B para 29",
    "label": "29",
    "heading": "Disclosure of metadata",
    "anchor": "",
-   "words": "29 Parties using document management or litigation support systems should be alert to the possibility that Metadata or other useful information relating to documents may not be stored with the documents."
+   "words": "29 Parties using document management or litigation support systems should be alert to the possibility that Metadata or other useful information relating to documents may not be stored with the documents.",
+   "name": "PD 31B para 29",
+   "page": 7
   },
   {
    "ref": "PD 31B para 30",
    "label": "30",
    "heading": "Lists of documents",
    "anchor": "30.1",
-   "words": "Lists of documents\n30 If a party is giving disclosure of Electronic Documents, paragraph 3 of Practice Direction 31A is to be read subject to the following –\n(1) Form N265 may be amended to accommodate the sub-paragraphs which follow;\n(2) a list of documents may by agreement between the parties be an electronic file in .csv (comma-separated values) or other agreed format;\n(3) documents may be listed otherwise than in date order where a different order would be more convenient;\n(4) save where otherwise agreed or ordered, documents should be listed individually if a party already possesses data relating to the document (for example, type of document and date of creation) which make this possible (so that as far as possible each document may be given a unique reference number);\n(5) a party should be consistent in the way in which documents are listed;\n(6) consistent column headings should be repeated on each page of the list on which documents are listed, where the software used for preparing the list enables this to be carried out automatically; and\n(7) the disclosure list number used in any supplemental list of documents should be unique and should run sequentially from the last number used in the previous list."
+   "words": "Lists of documents\n30 If a party is giving disclosure of Electronic Documents, paragraph 3 of Practice Direction 31A is to be read subject to the following –\n(1) Form N265 may be amended to accommodate the sub-paragraphs which follow;\n(2) a list of documents may by agreement between the parties be an electronic file in .csv (comma-separated values) or other agreed format;\n(3) documents may be listed otherwise than in date order where a different order would be more convenient;\n(4) save where otherwise agreed or ordered, documents should be listed individually if a party already possesses data relating to the document (for example, type of document and date of creation) which make this possible (so that as far as possible each document may be given a unique reference number);\n(5) a party should be consistent in the way in which documents are listed;\n(6) consistent column headings should be repeated on each page of the list on which documents are listed, where the software used for preparing the list enables this to be carried out automatically; and\n(7) the disclosure list number used in any supplemental list of documents should be unique and should run sequentially from the last number used in the previous list.",
+   "name": "PD 31B para 30",
+   "page": 7
   },
   {
    "ref": "PD 31B para 31",
    "label": "31",
    "heading": "Provision of disclosure data in electronic form",
    "anchor": "31.1",
-   "words": "Provision of disclosure data in electronic form\n31 Where a party provides another party with disclosure data in electronic form, the following provisions will apply unless the parties agree or the court directs otherwise –\n(1) Disclosure data should be set out in a single, continuous table or spreadsheet, each separate column containing exclusively one of the following types of disclosure data –\n(a) disclosure list number (sequential)\n(b) date\n(c) document type\n(d) author/sender\n(e) recipient\n(f) disclosure list number of any parent or covering document;\n(2) other than for disclosure list numbers, blank entries are permissible and preferred if there is no relevant disclosure data (that is, the field should be left blank rather than state ‘Undated’);\n(3) dates should be set out in the alphanumeric form ‘01 Jan 2010’; and\n(4) Disclosure data should be set out in a consistent manner."
+   "words": "Provision of disclosure data in electronic form\n31 Where a party provides another party with disclosure data in electronic form, the following provisions will apply unless the parties agree or the court directs otherwise –\n(1) Disclosure data should be set out in a single, continuous table or spreadsheet, each separate column containing exclusively one of the following types of disclosure data –\n(a) disclosure list number (sequential)\n(b) date\n(c) document type\n(d) author/sender\n(e) recipient\n(f) disclosure list number of any parent or covering document;\n(2) other than for disclosure list numbers, blank entries are permissible and preferred if there is no relevant disclosure data (that is, the field should be left blank rather than state ‘Undated’);\n(3) dates should be set out in the alphanumeric form ‘01 Jan 2010’; and\n(4) Disclosure data should be set out in a consistent manner.",
+   "name": "PD 31B para 31",
+   "page": 7
   },
   {
    "ref": "PD 31B para 32",
    "label": "32",
    "heading": "Provision of electronic copies of disclosed documents",
    "anchor": "32.1",
-   "words": "Provision of electronic copies of disclosed documents\n32 The parties should co-operate at an early stage about the format in which Electronic Documents are to be provided on inspection. In the case of difficulty or disagreement, the matter should be referred to the court for directions at the earliest practical date, if possible at the first case management conference."
+   "words": "Provision of electronic copies of disclosed documents\n32 The parties should co-operate at an early stage about the format in which Electronic Documents are to be provided on inspection. In the case of difficulty or disagreement, the matter should be referred to the court for directions at the earliest practical date, if possible at the first case management conference.",
+   "name": "PD 31B para 32",
+   "page": 8
   },
   {
    "ref": "PD 31B para 33",
    "label": "33",
    "heading": "Provision of electronic copies of disclosed documents",
    "anchor": "",
-   "words": "33 Save where otherwise agreed or ordered, electronic copies of disclosed documents should be provided in their Native Format, in a manner which preserves Metadata relating to the date of creation of each document."
+   "words": "33 Save where otherwise agreed or ordered, electronic copies of disclosed documents should be provided in their Native Format, in a manner which preserves Metadata relating to the date of creation of each document.",
+   "name": "PD 31B para 33",
+   "page": 8
   },
   {
    "ref": "PD 31B para 34",
    "label": "34",
    "heading": "Provision of electronic copies of disclosed documents",
    "anchor": "",
-   "words": "34 A party should provide any available searchable OCR versions of Electronic Documents with the original. A party may however choose not to provide OCR versions of documents which have been redacted. If OCR versions are provided, they are provided on an ‘as is’ basis, with no assurance to the other party that the OCR versions are complete or accurate."
+   "words": "34 A party should provide any available searchable OCR versions of Electronic Documents with the original. A party may however choose not to provide OCR versions of documents which have been redacted. If OCR versions are provided, they are provided on an ‘as is’ basis, with no assurance to the other party that the OCR versions are complete or accurate.",
+   "name": "PD 31B para 34",
+   "page": 8
   },
   {
    "ref": "PD 31B para 35",
    "label": "35",
    "heading": "Provision of electronic copies of disclosed documents",
    "anchor": "",
-   "words": "35\n(1) Subject to sub-paragraph (2) below, if a party is providing in electronic form copies of disclosed documents and wishes to redact or otherwise make alterations to a document or documents, then –\n(a) the party redacting or altering the document must inform the other party in accordance with rule 31.19 that redacted or altered versions are being supplied; and\n(b) the party redacting or altering the document must ensure that the original unredacted and unaltered version is preserved, so that it remains available to be inspected if required.\n(2) Sub-paragraph (1) above does not apply where the only alteration made to the document is an alteration to the Metadata as a result of the ordinary process of copying and/or accessing the document. Sub-paragraph (1) does apply to the alteration or suppression of Metadata in other situations."
+   "words": "35\n(1) Subject to sub-paragraph (2) below, if a party is providing in electronic form copies of disclosed documents and wishes to redact or otherwise make alterations to a document or documents, then –\n(a) the party redacting or altering the document must inform the other party in accordance with rule 31.19 that redacted or altered versions are being supplied; and\n(b) the party redacting or altering the document must ensure that the original unredacted and unaltered version is preserved, so that it remains available to be inspected if required.\n(2) Sub-paragraph (1) above does not apply where the only alteration made to the document is an alteration to the Metadata as a result of the ordinary process of copying and/or accessing the document. Sub-paragraph (1) does apply to the alteration or suppression of Metadata in other situations.",
+   "name": "PD 31B para 35",
+   "page": 8
   },
   {
    "ref": "PD 31B para 36",
    "label": "36",
    "heading": "Specialised technology",
    "anchor": "36.1",
-   "words": "Specialised technology\n36 If Electronic Documents are best accessed using technology which is not readily available to the party entitled to disclosure, and that party reasonably requires additional inspection facilities, the party making disclosure shall co-operate in making available to the other party such reasonable additional inspection facilities as may be appropriate in order to afford inspection in accordance with rule 31.3."
+   "words": "Specialised technology\n36 If Electronic Documents are best accessed using technology which is not readily available to the party entitled to disclosure, and that party reasonably requires additional inspection facilities, the party making disclosure shall co-operate in making available to the other party such reasonable additional inspection facilities as may be appropriate in order to afford inspection in accordance with rule 31.3.",
+   "name": "PD 31B para 36",
+   "page": 8
   },
   {
    "ref": "PD 31B, SCHEDULE",
    "label": "",
    "heading": "SCHEDULE",
    "anchor": "Schedule",
-   "words": "SCHEDULE"
+   "words": "SCHEDULE",
+   "name": "PD 31B, SCHEDULE",
+   "page": 8
   },
   {
    "ref": "PD 31B, Electronic Documents Questionnaire",
    "label": "",
    "heading": "Electronic Documents Questionnaire",
    "anchor": "",
-   "words": "Electronic Documents Questionnaire\nPart 1 – Your disclosure"
+   "words": "Electronic Documents Questionnaire\nPart 1 – Your disclosure",
+   "name": "PD 31B, Electronic Documents Questionnaire",
+   "page": 8
   },
   {
    "ref": "PD 31B, Extent of a reasonable search",
    "label": "",
    "heading": "Extent of a reasonable search",
    "anchor": "",
-   "words": "Extent of a reasonable search\nDate range and custodians"
+   "words": "Extent of a reasonable search\nDate range and custodians",
+   "name": "PD 31B, Extent of a reasonable search",
+   "page": 8
   },
   {
-   "ref": "PD 31B para 1 [2]",
+   "ref": "PD 31B para 1 (under Extent of a reasonable search)",
    "label": "1",
    "heading": "Extent of a reasonable search",
    "anchor": "",
-   "words": "1. What date range do you consider that your searches for Electronic Documents should cover (‘the date range’)?"
+   "words": "1. What date range do you consider that your searches for Electronic Documents should cover (‘the date range’)?",
+   "name": "PD 31B para 1",
+   "page": 8
   },
   {
-   "ref": "PD 31B para 2 [2]",
+   "ref": "PD 31B para 2 (under Extent of a reasonable search)",
    "label": "2",
    "heading": "Extent of a reasonable search",
    "anchor": "text1",
-   "words": "2. Identify the custodians or creators of your Electronic Documents whose repositories of documents you consider should be searched1.\nCommunications"
+   "words": "2. Identify the custodians or creators of your Electronic Documents whose repositories of documents you consider should be searched1.\nCommunications",
+   "name": "PD 31B para 2",
+   "page": 8
   },
   {
-   "ref": "PD 31B para 3 [2]",
+   "ref": "PD 31B para 3 (under Extent of a reasonable search)",
    "label": "3",
    "heading": "Extent of a reasonable search",
    "anchor": "",
-   "words": "3. Which forms of electronic communication were in use during the date range (so far as is relevant to these proceedings)?\n(a)>\nA B C D E\nCommunication In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media is this communication stored 2 ?\ni) Email 3\nii) Other (provide details for each type 4 ) .\nElectronic Documents"
+   "words": "3. Which forms of electronic communication were in use during the date range (so far as is relevant to these proceedings)?\n(a)>\nA B C D E\nCommunication In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media is this communication stored 2 ?\ni) Email 3\nii) Other (provide details for each type 4 ) .\nElectronic Documents",
+   "name": "PD 31B para 3",
+   "page": 9
   },
   {
-   "ref": "PD 31B para 4 [2]",
+   "ref": "PD 31B para 4 (under Extent of a reasonable search)",
    "label": "4",
    "heading": "Extent of a reasonable search",
    "anchor": "",
-   "words": "4. Apart from attachments to emails, which forms of Electronic Documents were created or stored by you during the date range?\nA B C D E\nDocument Type In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media are these documents 5 ? (a) Are back-ups or archives of these documents available, and (b) if so, are you searching the back-ups or archives?\ni) Word (or equivalent – state which)\nii) Excel (or equivalent – state which)\niii) Electronic Images 6 #fn6\niv) Other 7 (state which)\nDatabases of Electronic Documents"
+   "words": "4. Apart from attachments to emails, which forms of Electronic Documents were created or stored by you during the date range?\nA B C D E\nDocument Type In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media are these documents 5 ? (a) Are back-ups or archives of these documents available, and (b) if so, are you searching the back-ups or archives?\ni) Word (or equivalent – state which)\nii) Excel (or equivalent – state which)\niii) Electronic Images 6 #fn6\niv) Other 7 (state which)\nDatabases of Electronic Documents",
+   "name": "PD 31B para 4",
+   "page": 9
   },
   {
-   "ref": "PD 31B para 5 [2]",
+   "ref": "PD 31B para 5 (under Extent of a reasonable search)",
    "label": "5",
    "heading": "Extent of a reasonable search",
    "anchor": "",
-   "words": "5. In the following table identify database systems, including document management systems, used by you during the date range and which may contain disclosable Electronic Documents.\nA B C D E\nName Brief description Nature of data held Are you disclosing documents held in this database? (yes/no) Proposals for provision of relevant documents to or access by other parties to this litigation\n1.\n2. (etc)"
+   "words": "5. In the following table identify database systems, including document management systems, used by you during the date range and which may contain disclosable Electronic Documents.\nA B C D E\nName Brief description Nature of data held Are you disclosing documents held in this database? (yes/no) Proposals for provision of relevant documents to or access by other parties to this litigation\n1.\n2. (etc)",
+   "name": "PD 31B para 5",
+   "page": 10
   },
   {
    "ref": "PD 31B, Method of search",
    "label": "",
    "heading": "Method of search",
    "anchor": "",
-   "words": "Method of search\nKey words"
+   "words": "Method of search\nKey words",
+   "name": "PD 31B, Method of search",
+   "page": 10
   },
   {
-   "ref": "PD 31B para 6 [2]",
+   "ref": "PD 31B para 6 (under Method of search)",
    "label": "6",
    "heading": "Method of search",
    "anchor": "",
-   "words": "6. Do you consider that Keyword Searches should be used as part of the process of determining which Electronic Documents you should disclose?\nIf yes, provide details of –\n(1) the keywords used or to be used (by reference, if applicable, to individual custodians, creators, repositories, file types and/or date ranges)8; and\n(2) the extent to which the Keyword Searches have been or will be supplemented by a review of individual documents.\nOther types of automated searches"
+   "words": "6. Do you consider that Keyword Searches should be used as part of the process of determining which Electronic Documents you should disclose?\nIf yes, provide details of –\n(1) the keywords used or to be used (by reference, if applicable, to individual custodians, creators, repositories, file types and/or date ranges)8; and\n(2) the extent to which the Keyword Searches have been or will be supplemented by a review of individual documents.\nOther types of automated searches",
+   "name": "PD 31B para 6",
+   "page": 10
   },
   {
-   "ref": "PD 31B para 7 [2]",
+   "ref": "PD 31B para 7 (under SCHEDULE)",
    "label": "7",
    "heading": "Method of search",
    "anchor": "",
-   "words": "7. Do you consider that automated searches or automated techniques other than Keyword Searches (for example, concept searches or clustering) should be used as part of the process of determining which Electronic Documents you should disclose? If yes, provide details of –\n(1) the process(es) used or to be used (by reference, if applicable, to individual custodians, creators, repositories, file types and/or date ranges);\n(2) the extent to which the processes have been or will be supplemented by a review of individual documents; and\n(3) how the methodology of automated searches will be made available for consideration by other parties."
+   "words": "7. Do you consider that automated searches or automated techniques other than Keyword Searches (for example, concept searches or clustering) should be used as part of the process of determining which Electronic Documents you should disclose? If yes, provide details of –\n(1) the process(es) used or to be used (by reference, if applicable, to individual custodians, creators, repositories, file types and/or date ranges);\n(2) the extent to which the processes have been or will be supplemented by a review of individual documents; and\n(3) how the methodology of automated searches will be made available for consideration by other parties.",
+   "name": "PD 31B para 7",
+   "page": 10
   },
   {
-   "ref": "PD 31B para 8 [2]",
+   "ref": "PD 31B para 8 (under SCHEDULE)",
    "label": "8",
    "heading": "Method of search",
    "anchor": "",
-   "words": "8. If the answer to Question 6 or 7 is yes, state whether attachments to (a) emails (b) compressed files (c) embedded files and (d) imaged text will respond to your Keyword Searches or other automated search."
+   "words": "8. If the answer to Question 6 or 7 is yes, state whether attachments to (a) emails (b) compressed files (c) embedded files and (d) imaged text will respond to your Keyword Searches or other automated search.",
+   "name": "PD 31B para 8",
+   "page": 10
   },
   {
-   "ref": "PD 31B para 9 [2]",
+   "ref": "PD 31B para 9 (under SCHEDULE)",
    "label": "9",
    "heading": "Method of search",
    "anchor": "",
-   "words": "9. Are you using or intending to use computer software for other purposes in relation to disclosure? If so, provide details of the software, processes and methods to be used."
+   "words": "9. Are you using or intending to use computer software for other purposes in relation to disclosure? If so, provide details of the software, processes and methods to be used.",
+   "name": "PD 31B para 9",
+   "page": 10
   },
   {
-   "ref": "PD 31B para 10 [2]",
+   "ref": "PD 31B para 10 (under SCHEDULE)",
    "label": "10",
    "heading": "Potential problems with the extent of search and accessibility of Electronic Documents",
    "anchor": "text9",
-   "words": "Potential problems with the extent of search and accessibility of Electronic Documents\n10. Do any of the sources and/or documents identified in this Electronic Documents Questionnaire raise questions about the reasonableness of the search which ought to be taken into account9? If so, give details."
+   "words": "Potential problems with the extent of search and accessibility of Electronic Documents\n10. Do any of the sources and/or documents identified in this Electronic Documents Questionnaire raise questions about the reasonableness of the search which ought to be taken into account9? If so, give details.",
+   "name": "PD 31B para 10",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 11 [2]",
+   "ref": "PD 31B para 11 (under SCHEDULE)",
    "label": "11",
    "heading": "Potential problems with the extent of search and accessibility of Electronic Documents",
    "anchor": "text10",
-   "words": "11. Are any documents which may be disclosable encrypted, password-protected or for other reasons difficult to access, or do you have any reason to believe that they may be10? If so, state which of the categories identified at Questions 3, 4 and 5 above are affected, and your proposals for making them accessible."
+   "words": "11. Are any documents which may be disclosable encrypted, password-protected or for other reasons difficult to access, or do you have any reason to believe that they may be10? If so, state which of the categories identified at Questions 3, 4 and 5 above are affected, and your proposals for making them accessible.",
+   "name": "PD 31B para 11",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 12 [2]",
+   "ref": "PD 31B para 12 (under SCHEDULE)",
    "label": "12",
    "heading": "Potential problems with the extent of search and accessibility of Electronic Documents",
    "anchor": "",
-   "words": "12. Are you aware of any other points in relation to disclosure of your Electronic Documents which require discussion between the parties? If so, give details."
+   "words": "12. Are you aware of any other points in relation to disclosure of your Electronic Documents which require discussion between the parties? If so, give details.",
+   "name": "PD 31B para 12",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 13 [2]",
+   "ref": "PD 31B para 13 (under SCHEDULE)",
    "label": "13",
    "heading": "Preservation of Electronic Documents",
    "anchor": "",
-   "words": "Preservation of Electronic Documents\n13. Do you have a document retention policy?"
+   "words": "Preservation of Electronic Documents\n13. Do you have a document retention policy?",
+   "name": "PD 31B para 13",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 14 [2]",
+   "ref": "PD 31B para 14 (under SCHEDULE)",
    "label": "14",
    "heading": "Preservation of Electronic Documents",
    "anchor": "",
-   "words": "14. Have you given an instruction to preserve Electronic Documents, and if so, when?"
+   "words": "14. Have you given an instruction to preserve Electronic Documents, and if so, when?",
+   "name": "PD 31B para 14",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 15 [2]",
+   "ref": "PD 31B para 15 (under SCHEDULE)",
    "label": "15",
    "heading": "Inspection",
    "anchor": "",
-   "words": "Inspection\n15. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, (a) in what format and (b) on what media do you intend to provide to other parties copies of disclosed documents which are or will be available in electronic form?"
+   "words": "Inspection\n15. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, (a) in what format and (b) on what media do you intend to provide to other parties copies of disclosed documents which are or will be available in electronic form?",
+   "name": "PD 31B para 15",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 16 [2]",
+   "ref": "PD 31B para 16 (under SCHEDULE)",
    "label": "16",
    "heading": "Inspection",
    "anchor": "",
-   "words": "16. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, do you intend to provide other parties with Disclosure Data electronically, and if so, (a) in what format and (b) on what media?"
+   "words": "16. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, do you intend to provide other parties with Disclosure Data electronically, and if so, (a) in what format and (b) on what media?",
+   "name": "PD 31B para 16",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 17 [2]",
+   "ref": "PD 31B para 17 (under SCHEDULE)",
    "label": "17",
    "heading": "Inspection",
    "anchor": "text11",
-   "words": "17. Insofar as you have available or will have available searchable OCR versions of Electronic Documents, do you intend to provide the searchable OCR version to other parties11? If not, why not?\nPart 2 – The disclosure of other parties"
+   "words": "17. Insofar as you have available or will have available searchable OCR versions of Electronic Documents, do you intend to provide the searchable OCR version to other parties11? If not, why not?\nPart 2 – The disclosure of other parties",
+   "name": "PD 31B para 17",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 18 [2]",
+   "ref": "PD 31B para 18 (under SCHEDULE)",
    "label": "18",
    "heading": "The extent and content of their search",
    "anchor": "",
-   "words": "The extent and content of their search\n18. Do you at this stage have any proposals about the date ranges which should be searched by other parties to the proceedings? If so, provide details."
+   "words": "The extent and content of their search\n18. Do you at this stage have any proposals about the date ranges which should be searched by other parties to the proceedings? If so, provide details.",
+   "name": "PD 31B para 18",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 19 [2]",
+   "ref": "PD 31B para 19 (under SCHEDULE)",
    "label": "19",
    "heading": "The extent and content of their search",
    "anchor": "text12",
-   "words": "19. Do you at this stage have any proposals about the custodians or creators whose repositories of documents should be searched for disclosable documents by other parties to the proceedings? If so, provide details12."
+   "words": "19. Do you at this stage have any proposals about the custodians or creators whose repositories of documents should be searched for disclosable documents by other parties to the proceedings? If so, provide details12.",
+   "name": "PD 31B para 19",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 20 [2]",
+   "ref": "PD 31B para 20 (under SCHEDULE)",
    "label": "20",
    "heading": "The extent and content of their search",
    "anchor": "text13",
-   "words": "20. Do you consider that the other party(ies) should disclose all available metadata13 attaching to any documents? If yes, provide details of the documents or categories of documents."
+   "words": "20. Do you consider that the other party(ies) should disclose all available metadata13 attaching to any documents? If yes, provide details of the documents or categories of documents.",
+   "name": "PD 31B para 20",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 21 [2]",
+   "ref": "PD 31B para 21 (under SCHEDULE)",
    "label": "21",
    "heading": "Proposals for the method to be adopted for their searches",
    "anchor": "",
-   "words": "Proposals for the method to be adopted for their searches\n21. Do you at this stage have any proposals about the Keyword Searches, or other automated searches, which should be applied by other parties to their document sets? If so, provide details."
+   "words": "Proposals for the method to be adopted for their searches\n21. Do you at this stage have any proposals about the Keyword Searches, or other automated searches, which should be applied by other parties to their document sets? If so, provide details.",
+   "name": "PD 31B para 21",
+   "page": 11
   },
   {
-   "ref": "PD 31B para 22 [2]",
+   "ref": "PD 31B para 22 (under SCHEDULE)",
    "label": "22",
    "heading": "Inspection",
    "anchor": "",
-   "words": "Inspection\n22. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, (a) in what format and (b) on what media do you wish to receive copies of disclosed documents which are or will be available in electronic form?"
+   "words": "Inspection\n22. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, (a) in what format and (b) on what media do you wish to receive copies of disclosed documents which are or will be available in electronic form?",
+   "name": "PD 31B para 22",
+   "page": 12
   },
   {
-   "ref": "PD 31B para 23 [2]",
+   "ref": "PD 31B para 23 (under SCHEDULE)",
    "label": "23",
    "heading": "Inspection",
    "anchor": "",
-   "words": "23. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, do you wish to receive Disclosure Data electronically, and if so, (a) in what format and (b) on what media?"
+   "words": "23. Subject to re-consideration after receiving the responses of other parties to this Electronic Documents Questionnaire, do you wish to receive Disclosure Data electronically, and if so, (a) in what format and (b) on what media?",
+   "name": "PD 31B para 23",
+   "page": 12
   },
   {
    "ref": "PD 31B, STATEMENT OF TRUTH",
    "label": "",
    "heading": "STATEMENT OF TRUTH",
    "anchor": "",
-   "words": "STATEMENT OF TRUTH\n*[I believe][The [claimant][defendant] believes] that the facts stated in the answers to this Electronic Documents Questionnaire are true.\n“[I understand] [The [claimant] [defendant] understands] that proceedings for contempt of court may be brought against anyone who makes, or causes to be made, a false statement in a document verified by a statement of truth without an honest belief in its truth.\n*I am duly authorised by the [claimant][defendant] to sign this statement.\nFull name____________________________________\nName of legal representative’s firm_______________\nSigned ______________________________________\nPosition or office held (if signing on behalf of firm or company) _______________\nDate ________________\n* delete as appropriate\nWARNING: Unless the court makes some other order, the answers given in this document may only be used for the purposes of the proceedings in which the document is produced unless it has been read to or by the court or referred to at a hearing which has been held in public or the Court gives permission or the party who has completed this questionnaire agrees."
+   "words": "STATEMENT OF TRUTH\n*[I believe][The [claimant][defendant] believes] that the facts stated in the answers to this Electronic Documents Questionnaire are true.\n“[I understand] [The [claimant] [defendant] understands] that proceedings for contempt of court may be brought against anyone who makes, or causes to be made, a false statement in a document verified by a statement of truth without an honest belief in its truth.\n*I am duly authorised by the [claimant][defendant] to sign this statement.\nFull name____________________________________\nName of legal representative’s firm_______________\nSigned ______________________________________\nPosition or office held (if signing on behalf of firm or company) _______________\nDate ________________\n* delete as appropriate\nWARNING: Unless the court makes some other order, the answers given in this document may only be used for the purposes of the proceedings in which the document is produced unless it has been read to or by the court or referred to at a hearing which has been held in public or the Court gives permission or the party who has completed this questionnaire agrees.",
+   "name": "PD 31B, STATEMENT OF TRUTH",
+   "page": 12
   },
   {
-   "ref": "PD 31B para 1 [3]",
+   "ref": "PD 31B para 1 (under Guidance Notes:)",
    "label": "1",
    "heading": "Guidance Notes:",
    "anchor": "",
-   "words": "Guidance Notes:\n1. Technical expressions are defined in Practice Direction 31B."
+   "words": "Guidance Notes:\n1. Technical expressions are defined in Practice Direction 31B.",
+   "name": "PD 31B para 1",
+   "page": 12
   },
   {
-   "ref": "PD 31B para 2 [3]",
+   "ref": "PD 31B para 2 (under Guidance Notes:)",
    "label": "2",
    "heading": "Guidance Notes:",
    "anchor": "",
-   "words": "2. The questions in the Electronic Documents Questionnaire are not intended to give rise to any implication about how disclosure should or should not be carried out. They are intended only to provide information to other parties and to the court."
+   "words": "2. The questions in the Electronic Documents Questionnaire are not intended to give rise to any implication about how disclosure should or should not be carried out. They are intended only to provide information to other parties and to the court.",
+   "name": "PD 31B para 2",
+   "page": 12
   },
   {
-   "ref": "PD 31B para 3 [3]",
+   "ref": "PD 31B para 3 (under Guidance Notes:)",
    "label": "3",
    "heading": "Guidance Notes:",
    "anchor": "",
-   "words": "3. Further facts and matters may come to parties’ attention over the course of the proceedings which affect the answers to the Electronic Documents Questionnaire. Where detailed information is not yet available at the time the Electronic Documents Questionnaire is first answered, parties should give such information as they can, and supplement or amend their answers when further information is available. Answers should be updated by notifying other parties and the court without undue delay, and in any event before each case management conference at which disclosure is likely to be considered."
+   "words": "3. Further facts and matters may come to parties’ attention over the course of the proceedings which affect the answers to the Electronic Documents Questionnaire. Where detailed information is not yet available at the time the Electronic Documents Questionnaire is first answered, parties should give such information as they can, and supplement or amend their answers when further information is available. Answers should be updated by notifying other parties and the court without undue delay, and in any event before each case management conference at which disclosure is likely to be considered.",
+   "name": "PD 31B para 3",
+   "page": 12
   },
   {
-   "ref": "PD 31B para 4 [3]",
+   "ref": "PD 31B para 4 (under Guidance Notes:)",
    "label": "4",
    "heading": "Guidance Notes:",
    "anchor": "",
-   "words": "4. Some of the questions in the Electronic Documents Questionnaire require only a brief answer which may need to be elaborated after Electronic Documents Questionnaires have been exchanged. The purpose of such questions is to assist the parties in identifying the points which may require elaboration in order for meaningful discussions to take place between them."
+   "words": "4. Some of the questions in the Electronic Documents Questionnaire require only a brief answer which may need to be elaborated after Electronic Documents Questionnaires have been exchanged. The purpose of such questions is to assist the parties in identifying the points which may require elaboration in order for meaningful discussions to take place between them.",
+   "name": "PD 31B para 4",
+   "page": 12
   },
   {
-   "ref": "PD 31B para 5 [3]",
+   "ref": "PD 31B para 5 (under Guidance Notes:)",
    "label": "5",
    "heading": "Guidance Notes:",
    "anchor": "",
-   "words": "5. Questions which refer to sources of Electronic Documents that are not considered to be relevant may be answered with a statement to that effect."
+   "words": "5. Questions which refer to sources of Electronic Documents that are not considered to be relevant may be answered with a statement to that effect.",
+   "name": "PD 31B para 5",
+   "page": 13
   },
   {
-   "ref": "PD 31B para 6 [3]",
+   "ref": "PD 31B para 6 (under Guidance Notes:)",
    "label": "6",
    "heading": "Guidance Notes:",
    "anchor": "",
-   "words": "6. Questions about ‘your’ documents and about software, hardware or systems used by ‘you’ are directed, in the case of solicitors, to the solicitor’s lay client’s documents or to documents prepared on the lay client’s behalf."
+   "words": "6. Questions about ‘your’ documents and about software, hardware or systems used by ‘you’ are directed, in the case of solicitors, to the solicitor’s lay client’s documents or to documents prepared on the lay client’s behalf.",
+   "name": "PD 31B para 6",
+   "page": 13
   },
   {
    "ref": "PD 31B, Footnotes",
    "label": "",
    "heading": "Footnotes",
    "anchor": "",
-   "words": "Footnotes\nInclude names of all those who may have or have had custody of disclosable documents, including secretaries, personal assistants, former employees and/or former participants. It may be helpful to identify different dates for particular custodians. Back to text\nState the geographical location (if known). Consider (at least) servers, desktop PCs, laptops, notebooks, handheld devices, PDA devices, off-site storage, removable storage media (for example, CD-ROMs, DVDs, USB drives, memory sticks) and databases. Back to text\nConsider all types of e-mail system (for example, Outlook, Lotus Notes, web-based accounts), whether stored on personal computers, portable devices or in web-based accounts (for example, Yahoo, Hotmail, Gmail). Back to text\nFor example, instant messaging, voicemail, VOIP (Voice Over Internet Protocol), recorded telephone lines, text messaging, audio files, video files. Back to text\nState the geographical location (if known). Consider (at least) servers, desktops and laptops. Back to text\nFor example, .pdf. .tif, .jpg. Back to text\nFor example, PowerPoint or equivalent, specialist documents (such as CAD Drawings). Back to text\nWhere Keyword Searches are used in order to identify irrelevant documents which are to be excluded from disclosure (for example a confidential name of a client or customer), a general description of the type of search may be given. Back to text\nSee Practice Direction 31B, which refers to the following matters which may be relevant: (a) the number of documents involved; (b) the nature and complexity of the proceedings; (c) the ease and expense of retrieval of any particular document; (d) the availability of documents or contents of documents from other sources; and (e) the significance of any document which is likely to be located during the search. Back to text\nFor example, back-ups, archives, off-site or outsourced document storage, documents created by former employees, documents stored in other jurisdictions, documents in foreign languages. Back to text\nThere is no requirement that you should obtain OCR versions of documents, and this question is directed only to OCR versions which you have available or expect to have available to you. If you do provide OCR versions to another party, they will be provided by you on an ‘as is’ basis, with no assurance to the other party that the OCR versions are complete or accurate. You may wish to exclude provision of OCR versions of documents which have been redacted. Back to text\nInclude names of all those who may have or have had custody of disclosable documents, including secretaries, personal assistants, former employees and/or former participants. It may be helpful to identify different dates for particular custodians. Back to text\n‘Metadata’ is information about the document or file which is recorded in the computer, such as the date and time of creation or modification of a word-processing file, or the author and the date and time of sending of an e-mail. The question is directed to the more extensive Metadata which may be relevant where for example authenticity is disputed. Back to text"
+   "words": "Footnotes\nInclude names of all those who may have or have had custody of disclosable documents, including secretaries, personal assistants, former employees and/or former participants. It may be helpful to identify different dates for particular custodians. Back to text\nState the geographical location (if known). Consider (at least) servers, desktop PCs, laptops, notebooks, handheld devices, PDA devices, off-site storage, removable storage media (for example, CD-ROMs, DVDs, USB drives, memory sticks) and databases. Back to text\nConsider all types of e-mail system (for example, Outlook, Lotus Notes, web-based accounts), whether stored on personal computers, portable devices or in web-based accounts (for example, Yahoo, Hotmail, Gmail). Back to text\nFor example, instant messaging, voicemail, VOIP (Voice Over Internet Protocol), recorded telephone lines, text messaging, audio files, video files. Back to text\nState the geographical location (if known). Consider (at least) servers, desktops and laptops. Back to text\nFor example, .pdf. .tif, .jpg. Back to text\nFor example, PowerPoint or equivalent, specialist documents (such as CAD Drawings). Back to text\nWhere Keyword Searches are used in order to identify irrelevant documents which are to be excluded from disclosure (for example a confidential name of a client or customer), a general description of the type of search may be given. Back to text\nSee Practice Direction 31B, which refers to the following matters which may be relevant: (a) the number of documents involved; (b) the nature and complexity of the proceedings; (c) the ease and expense of retrieval of any particular document; (d) the availability of documents or contents of documents from other sources; and (e) the significance of any document which is likely to be located during the search. Back to text\nFor example, back-ups, archives, off-site or outsourced document storage, documents created by former employees, documents stored in other jurisdictions, documents in foreign languages. Back to text\nThere is no requirement that you should obtain OCR versions of documents, and this question is directed only to OCR versions which you have available or expect to have available to you. If you do provide OCR versions to another party, they will be provided by you on an ‘as is’ basis, with no assurance to the other party that the OCR versions are complete or accurate. You may wish to exclude provision of OCR versions of documents which have been redacted. Back to text\nInclude names of all those who may have or have had custody of disclosable documents, including secretaries, personal assistants, former employees and/or former participants. It may be helpful to identify different dates for particular custodians. Back to text\n‘Metadata’ is information about the document or file which is recorded in the computer, such as the date and time of creation or modification of a word-processing file, or the author and the date and time of sending of an e-mail. The question is directed to the more extensive Metadata which may be relevant where for example authenticity is disputed. Back to text",
+   "name": "PD 31B, Footnotes",
+   "page": 13
   }
  ],
- "sha": "de52cfd1720f20faa5ef5f85d8c7d1339dd292c04dabb13f82f4382849044f59",
- "captured": "26 November 2026"
+ "sha": "fbb389245811c3b4926447d36eb1b78c901068af32fe7c10c67db0e06248a0bb",
+ "captured": "29 December 2026",
+ "pages": 14,
+ "pdf_sha": "0de61dfbd723408b6704cee35a1df5dbd0177c1660d8a4a6b7f60af92c1a5db6"
 }

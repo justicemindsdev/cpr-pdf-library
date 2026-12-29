@@ -10,282 +10,364 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nI APPLICATION OF THIS PART\nScope and interpretation Rule 76.1\nModification to the overriding objective Rule 76.2\nII APPLICATION TO THE HIGH COURT RELATING TO DEROGATING CONTROL ORDERS\nScope of this section Rule 76.3\nApplications for the making of a derogating control order Rule 76.4\nDirections for a full hearing on notice Rule 76.5\nApplications on notice Rule 76.6\nIII PERMISSION APPLICATIONS, REFERENCES AND APPEALS TO THE HIGH COURT RELATING TO NON-DEROGATING CONTROL ORDERS\nScope of this section Rule 76.7\nApplication for permission to make non-derogating control order Rule 76.8\nReferences under section 3(3) of the Act Rule 76.9\nDirections for hearing on application for permission or on a reference Rule 76.10\nAppeals under section 10 of the Act Rule 76.11\nModification of Part 52 (appeals) Rule 76.12\nNotice of appeal Rule 76.13\nTime limit for appealing Rule 76.14\nSecretary of State’s reply Rule 76.15\nIV APPEALS TO THE COURT OF APPEAL\nModification of Part 52 (appeals) Rule 76.16\nV GENERAL PROVISIONS\nScope of this section Rule 76.17\nAddress for issuing proceedings in the High Court Rule 76.18\nApplications for anonymity Rule 76.19\nNotification of hearing Rule 76.20\nHearings Rule 76.21\nHearings in private Rule 76.22\nAppointment of a special advocate Rule 76.23\nFunctions of special advocate Rule 76.24\nSpecial advocate: communicating about proceedings Rule 76.25\nModification of the general rules of evidence and disclosure Rule 76.26\nFiling and service of relevant material Rule 76.27\nClosed material Rule 76.28\nConsideration of Secretary of State’s objection Rule 76.29\nOrder of filing and serving material and written submissions Rule 76.30\nFailure to comply with directions Rule 76.31\nJudgments Rule 76.32\nApplication by Secretary of State for reconsideration of decision Rule 76.33\nSupply of court documents Rule 76.34"
+   "words": "Contents of this Part\nTitle Number\nI APPLICATION OF THIS PART\nScope and interpretation Rule 76.1\nModification to the overriding objective Rule 76.2\nII APPLICATION TO THE HIGH COURT RELATING TO DEROGATING CONTROL ORDERS\nScope of this section Rule 76.3\nApplications for the making of a derogating control order Rule 76.4\nDirections for a full hearing on notice Rule 76.5\nApplications on notice Rule 76.6\nIII PERMISSION APPLICATIONS, REFERENCES AND APPEALS TO THE HIGH COURT RELATING TO NON-DEROGATING CONTROL ORDERS\nScope of this section Rule 76.7\nApplication for permission to make non-derogating control order Rule 76.8\nReferences under section 3(3) of the Act Rule 76.9\nDirections for hearing on application for permission or on a reference Rule 76.10\nAppeals under section 10 of the Act Rule 76.11\nModification of Part 52 (appeals) Rule 76.12\nNotice of appeal Rule 76.13\nTime limit for appealing Rule 76.14\nSecretary of State’s reply Rule 76.15\nIV APPEALS TO THE COURT OF APPEAL\nModification of Part 52 (appeals) Rule 76.16\nV GENERAL PROVISIONS\nScope of this section Rule 76.17\nAddress for issuing proceedings in the High Court Rule 76.18\nApplications for anonymity Rule 76.19\nNotification of hearing Rule 76.20\nHearings Rule 76.21\nHearings in private Rule 76.22\nAppointment of a special advocate Rule 76.23\nFunctions of special advocate Rule 76.24\nSpecial advocate: communicating about proceedings Rule 76.25\nModification of the general rules of evidence and disclosure Rule 76.26\nFiling and service of relevant material Rule 76.27\nClosed material Rule 76.28\nConsideration of Secretary of State’s objection Rule 76.29\nOrder of filing and serving material and written submissions Rule 76.30\nFailure to comply with directions Rule 76.31\nJudgments Rule 76.32\nApplication by Secretary of State for reconsideration of decision Rule 76.33\nSupply of court documents Rule 76.34",
+   "name": "CPR Part 76, opening text",
+   "page": 1
   },
   {
    "ref": "CPR Part 76, I APPLICATION OF THIS PART",
    "label": "",
    "heading": "I APPLICATION OF THIS PART",
    "anchor": "",
-   "words": "I APPLICATION OF THIS PART"
+   "words": "I APPLICATION OF THIS PART",
+   "name": "CPR Part 76, I APPLICATION OF THIS PART",
+   "page": 1
   },
   {
    "ref": "CPR 76.1",
    "label": "76.1",
    "heading": "Scope and interpretation",
    "anchor": "",
-   "words": "Scope and interpretation\n76.1\n(1) This Part contains rules about–\n(a) control order proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings.\n(2) In the case of proceedings brought by virtue of section 11(2) of the Act, the rules in this Part shall apply with any modification which the court considers necessary.\n(3) In this Part –\n(a) ‘the Act’ means the Prevention of Terrorism Act 2005;\n(b) ‘closed material’ means any relevant material that the Secretary of State objects to disclosing to a relevant party;\n(c) ‘control order proceedings’ has the same meaning as in section 11(6) of the Act;\n(d) ‘controlled person’, has the same meaning as in section 15(1) of the Act;\n(e) ‘legal representative’ is to be construed in accordance with paragraph 11 of the Schedule to the Act;\n(f) ‘open material’ means any relevant material that the Secretary of State does not object to disclosing to a relevant party;\n(h) ‘relevant material’ has the same meaning as in paragraph 4(5) of the Schedule to the Act;\n(i) ‘relevant party’ has the same meaning as in paragraph 11 of the Schedule to the Act;\n(j) ‘special advocate’ means a person appointed under paragraph 7 of the Schedule to the Act.\n(4) For the purposes of this Part, disclosure is contrary to the public interest if it is made contrary to the interests of national security, the international relations of the United Kingdom, the detection and prevention of crime, or in any other circumstances where disclosure is likely to harm the public interest."
+   "words": "Scope and interpretation\n76.1\n(1) This Part contains rules about–\n(a) control order proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings.\n(2) In the case of proceedings brought by virtue of section 11(2) of the Act, the rules in this Part shall apply with any modification which the court considers necessary.\n(3) In this Part –\n(a) ‘the Act’ means the Prevention of Terrorism Act 2005;\n(b) ‘closed material’ means any relevant material that the Secretary of State objects to disclosing to a relevant party;\n(c) ‘control order proceedings’ has the same meaning as in section 11(6) of the Act;\n(d) ‘controlled person’, has the same meaning as in section 15(1) of the Act;\n(e) ‘legal representative’ is to be construed in accordance with paragraph 11 of the Schedule to the Act;\n(f) ‘open material’ means any relevant material that the Secretary of State does not object to disclosing to a relevant party;\n(h) ‘relevant material’ has the same meaning as in paragraph 4(5) of the Schedule to the Act;\n(i) ‘relevant party’ has the same meaning as in paragraph 11 of the Schedule to the Act;\n(j) ‘special advocate’ means a person appointed under paragraph 7 of the Schedule to the Act.\n(4) For the purposes of this Part, disclosure is contrary to the public interest if it is made contrary to the interests of national security, the international relations of the United Kingdom, the detection and prevention of crime, or in any other circumstances where disclosure is likely to harm the public interest.",
+   "name": "CPR 76.1",
+   "page": 3
   },
   {
    "ref": "CPR 76.2",
    "label": "76.2",
    "heading": "Modification to the overriding objective",
    "anchor": "",
-   "words": "Modification to the overriding objective\n76.2\n(1) Where this Part applies, the overriding objective in Part 1, and so far as relevant any other rule, must be read and given effect in a way which is compatible with the duty set out in paragraph (2).\n(2) The court must ensure that information is not disclosed contrary to the public interest.\n(3) Subject to paragraph (2), the court must satisfy itself that the material available to it enables it properly to determine proceedings."
+   "words": "Modification to the overriding objective\n76.2\n(1) Where this Part applies, the overriding objective in Part 1, and so far as relevant any other rule, must be read and given effect in a way which is compatible with the duty set out in paragraph (2).\n(2) The court must ensure that information is not disclosed contrary to the public interest.\n(3) Subject to paragraph (2), the court must satisfy itself that the material available to it enables it properly to determine proceedings.",
+   "name": "CPR 76.2",
+   "page": 4
   },
   {
    "ref": "CPR Part 76, II APPLICATION TO THE HIGH COURT RELATING TO DEROGATING CONTROL ORDERS",
    "label": "",
    "heading": "II APPLICATION TO THE HIGH COURT RELATING TO DEROGATING CONTROL ORDERS",
    "anchor": "",
-   "words": "II APPLICATION TO THE HIGH COURT RELATING TO DEROGATING CONTROL ORDERS"
+   "words": "II APPLICATION TO THE HIGH COURT RELATING TO DEROGATING CONTROL ORDERS",
+   "name": "CPR Part 76, II APPLICATION TO THE HIGH COURT RELATING TO DEROGATING CONTROL ORDERS",
+   "page": 4
   },
   {
    "ref": "CPR 76.3",
    "label": "76.3",
    "heading": "Scope of this section",
    "anchor": "",
-   "words": "Scope of this section\n76.3\n(1) This section of this Part contains rules about applications relating to derogating control orders.\n(2) Part 23 does not apply to an application made under this section of this Part."
+   "words": "Scope of this section\n76.3\n(1) This section of this Part contains rules about applications relating to derogating control orders.\n(2) Part 23 does not apply to an application made under this section of this Part.",
+   "name": "CPR 76.3",
+   "page": 4
   },
   {
    "ref": "CPR 76.4",
    "label": "76.4",
    "heading": "Applications for the making of a derogating control order",
    "anchor": "",
-   "words": "Applications for the making of a derogating control order\n76.4\nAn application for the making of a derogating control order under section 4(1) of the Act must be made by the Secretary of State by filing with the court –\n(a) a statement of reasons to support the application for –\n(i) making such an order, and\n(ii) imposing each of the obligations to be imposed by that order;\n(b) all relevant material;\n(c) any written submissions; and\n(d) a draft of the order sought."
+   "words": "Applications for the making of a derogating control order\n76.4\nAn application for the making of a derogating control order under section 4(1) of the Act must be made by the Secretary of State by filing with the court –\n(a) a statement of reasons to support the application for –\n(i) making such an order, and\n(ii) imposing each of the obligations to be imposed by that order;\n(b) all relevant material;\n(c) any written submissions; and\n(d) a draft of the order sought.",
+   "name": "CPR 76.4",
+   "page": 4
   },
   {
    "ref": "CPR 76.5",
    "label": "76.5",
    "heading": "Directions for a full hearing on notice",
    "anchor": "",
-   "words": "Directions for a full hearing on notice\n76.5\n(1) When the court makes a derogating control order under section 4(3) of the Act it must –\n(a) immediately fix a date, time and place for a further hearing at which the controlled person, his legal representative and a special advocate (if one has been appointed) can be present; and\n(b) unless the court otherwise directs, that date must be no later than 7 days from the date that the order is made.\n(2) At the hearing referred to in paragraph (1)(a) the court must give directions –\n(a) for the holding of a full hearing under section 4(1)(b) of the Act to determine whether to confirm the control order (with or without modifications) or to revoke it; and\n(b) specifying the date and time by which the parties and special advocate must file and serve any written evidence or written submissions in accordance with rule 76.30.\n(3) When giving directions under paragraph (2), the court must have regard to the need to expedite the full hearing."
+   "words": "Directions for a full hearing on notice\n76.5\n(1) When the court makes a derogating control order under section 4(3) of the Act it must –\n(a) immediately fix a date, time and place for a further hearing at which the controlled person, his legal representative and a special advocate (if one has been appointed) can be present; and\n(b) unless the court otherwise directs, that date must be no later than 7 days from the date that the order is made.\n(2) At the hearing referred to in paragraph (1)(a) the court must give directions –\n(a) for the holding of a full hearing under section 4(1)(b) of the Act to determine whether to confirm the control order (with or without modifications) or to revoke it; and\n(b) specifying the date and time by which the parties and special advocate must file and serve any written evidence or written submissions in accordance with rule 76.30.\n(3) When giving directions under paragraph (2), the court must have regard to the need to expedite the full hearing.",
+   "name": "CPR 76.5",
+   "page": 4
   },
   {
    "ref": "CPR 76.6",
    "label": "76.6",
    "heading": "Applications on notice",
    "anchor": "",
-   "words": "Applications on notice\n76.6\n(1) An application under section 4(9) for the renewal, or under section 7(4) of the Act, for the revocation of a control order or for the modification of obligations imposed by such an order, must be made in accordance with this rule.\n(2) An application by the Secretary of State must be made by –\n(a) filing with the court–\n(i) a statement of reasons to support the application,\n(ii) all relevant material,\n(iii) any written submissions, and\n(iv) a draft of the order sought; and\n(b) serving on the controlled person or his legal representative any open material.\n(3) An application by the controlled person must be made by filing with the court and serving on the Secretary of State –\n(a) a statement of reasons to support the application;\n(b) any written evidence upon which he relies;\n(c) any written submissions; and\n(d) where appropriate, a draft of the order sought.\n(4) If the controlled person wishes to oppose an application made under this rule, he must as soon as practicable file with the court, and serve on the Secretary of State, any written evidence and any written submissions upon which he relies.\n(5) If the Secretary of State wishes to oppose an application made under this rule, he must as soon as practicable–\n(a) file with the court–\n(i) all relevant material, and\n(ii) any written submissions; and\n(b) serve on the controlled person any open material.\n(Attention is drawn to rule 76.18 relating to the address for issuing proceedings in the High Court. Rules 76.28 and 76.29 will apply where any closed material is filed by the Secretary of State)."
+   "words": "Applications on notice\n76.6\n(1) An application under section 4(9) for the renewal, or under section 7(4) of the Act, for the revocation of a control order or for the modification of obligations imposed by such an order, must be made in accordance with this rule.\n(2) An application by the Secretary of State must be made by –\n(a) filing with the court–\n(i) a statement of reasons to support the application,\n(ii) all relevant material,\n(iii) any written submissions, and\n(iv) a draft of the order sought; and\n(b) serving on the controlled person or his legal representative any open material.\n(3) An application by the controlled person must be made by filing with the court and serving on the Secretary of State –\n(a) a statement of reasons to support the application;\n(b) any written evidence upon which he relies;\n(c) any written submissions; and\n(d) where appropriate, a draft of the order sought.\n(4) If the controlled person wishes to oppose an application made under this rule, he must as soon as practicable file with the court, and serve on the Secretary of State, any written evidence and any written submissions upon which he relies.\n(5) If the Secretary of State wishes to oppose an application made under this rule, he must as soon as practicable–\n(a) file with the court–\n(i) all relevant material, and\n(ii) any written submissions; and\n(b) serve on the controlled person any open material.\n(Attention is drawn to rule 76.18 relating to the address for issuing proceedings in the High Court. Rules 76.28 and 76.29 will apply where any closed material is filed by the Secretary of State).",
+   "name": "CPR 76.6",
+   "page": 5
   },
   {
    "ref": "CPR Part 76, III PERMISSION APPLICATIONS, REFERENCES AND APPEALS TO THE HIGH COURT RELATING TO NON-DEROGATING CONTROL ORDERS",
    "label": "",
    "heading": "III PERMISSION APPLICATIONS, REFERENCES AND APPEALS TO THE HIGH COURT RELATING TO NON-DEROGATING CONTROL ORDERS",
    "anchor": "",
-   "words": "III PERMISSION APPLICATIONS, REFERENCES AND APPEALS TO THE HIGH COURT RELATING TO NON-DEROGATING CONTROL ORDERS"
+   "words": "III PERMISSION APPLICATIONS, REFERENCES AND APPEALS TO THE HIGH COURT RELATING TO NON-DEROGATING CONTROL ORDERS",
+   "name": "CPR Part 76, III PERMISSION APPLICATIONS, REFERENCES AND APPEALS TO THE HIGH COURT RELATING TO NON-DEROGATING CONTROL ORDERS",
+   "page": 6
   },
   {
    "ref": "CPR 76.7",
    "label": "76.7",
    "heading": "Scope of this section",
    "anchor": "",
-   "words": "Scope of this section\n76.7\nThis section of this Part contains rules about –\n(a) applications under section 3(1)(a) of the Act (application for permission to make a non-derogating control order);\n(b) references under section 3(3) of the Act (reference of a non-derogating control order made without permission); and\n(c) appeals to the High Court under section 10 of the Act (appeals relating to non-derogating control orders)."
+   "words": "Scope of this section\n76.7\nThis section of this Part contains rules about –\n(a) applications under section 3(1)(a) of the Act (application for permission to make a non-derogating control order);\n(b) references under section 3(3) of the Act (reference of a non-derogating control order made without permission); and\n(c) appeals to the High Court under section 10 of the Act (appeals relating to non-derogating control orders).",
+   "name": "CPR 76.7",
+   "page": 6
   },
   {
    "ref": "CPR 76.8",
    "label": "76.8",
    "heading": "Application for permission to make non-derogating control order",
    "anchor": "",
-   "words": "Application for permission to make non-derogating control order\n76.8\nAn application under section 3(1)(a) for permission to make a non-derogating control order must be made by the Secretary of State by filing with the court –\n(a) a statement of reasons to support the application;\n(b) all relevant material;\n(c) any written submissions; and\n(d) the proposed control order."
+   "words": "Application for permission to make non-derogating control order\n76.8\nAn application under section 3(1)(a) for permission to make a non-derogating control order must be made by the Secretary of State by filing with the court –\n(a) a statement of reasons to support the application;\n(b) all relevant material;\n(c) any written submissions; and\n(d) the proposed control order.",
+   "name": "CPR 76.8",
+   "page": 6
   },
   {
    "ref": "CPR 76.9",
    "label": "76.9",
    "heading": "References under section 3(3) of the Act",
    "anchor": "",
-   "words": "References under section 3(3) of the Act\n76.9\n(1) This rule applies where the Secretary of State makes a reference under section 3(3) of the Act (reference of a non-derogating control order).\n(2) The Secretary of State must promptly file with the court –\n(a) a statement of the reasons for –\n(i) making the control order,\n(ii) imposing the obligations imposed by that order;\n(b) all relevant material; and\n(c) any written submissions."
+   "words": "References under section 3(3) of the Act\n76.9\n(1) This rule applies where the Secretary of State makes a reference under section 3(3) of the Act (reference of a non-derogating control order).\n(2) The Secretary of State must promptly file with the court –\n(a) a statement of the reasons for –\n(i) making the control order,\n(ii) imposing the obligations imposed by that order;\n(b) all relevant material; and\n(c) any written submissions.",
+   "name": "CPR 76.9",
+   "page": 6
   },
   {
    "ref": "CPR 76.10",
    "label": "76.10",
    "heading": "Directions for hearing on application for permission or on a reference",
    "anchor": "",
-   "words": "Directions for hearing on application for permission or on a reference\n76.10\n(1) This rule applies where the court gives directions under section 3(2)(c) or (6)(b) or (c) of the Act.\n(2) The court must immediately–\n(a) fix a date, time and place for a further hearing at which the controlled person, his legal representative and a special advocate (if one has been appointed) can be present; and\n(b) unless the court otherwise directs –\n(i) in the case of directions given under section 3(2)(c), that date must be no later than 7 days from the date on which the notice of the terms of the control order is delivered to the controlled person in accordance with section 7(8) of the Act; or\n(ii) in the case of directions given under section 3(6)(b) or (c), that date must be 7 days from the date on which the court’s determination on the reference is made.\n(3) At the hearing referred to in paragraph (2), the court must give directions –\n(a) for a hearing under section 3(10); and\n(b) specifying the date and time by which the parties and special advocate must file and serve any written evidence or written submissions in accordance with rule 76.30.\n(4) When giving directions under paragraph (3), the court must have regard to the need to expedite that hearing.\n(Rules 76.28 and 76.29 will apply where any closed material is filed by the Secretary of State)."
+   "words": "Directions for hearing on application for permission or on a reference\n76.10\n(1) This rule applies where the court gives directions under section 3(2)(c) or (6)(b) or (c) of the Act.\n(2) The court must immediately–\n(a) fix a date, time and place for a further hearing at which the controlled person, his legal representative and a special advocate (if one has been appointed) can be present; and\n(b) unless the court otherwise directs –\n(i) in the case of directions given under section 3(2)(c), that date must be no later than 7 days from the date on which the notice of the terms of the control order is delivered to the controlled person in accordance with section 7(8) of the Act; or\n(ii) in the case of directions given under section 3(6)(b) or (c), that date must be 7 days from the date on which the court’s determination on the reference is made.\n(3) At the hearing referred to in paragraph (2), the court must give directions –\n(a) for a hearing under section 3(10); and\n(b) specifying the date and time by which the parties and special advocate must file and serve any written evidence or written submissions in accordance with rule 76.30.\n(4) When giving directions under paragraph (3), the court must have regard to the need to expedite that hearing.\n(Rules 76.28 and 76.29 will apply where any closed material is filed by the Secretary of State).",
+   "name": "CPR 76.10",
+   "page": 7
   },
   {
    "ref": "CPR 76.11",
    "label": "76.11",
    "heading": "Appeals under section 10 of the Act",
    "anchor": "",
-   "words": "Appeals under section 10 of the Act\n76.11\nThis rule and rules 76.12 to 76.15 apply to an appeal under section 10 of the Act (appeals relating to a non-derogating control order)."
+   "words": "Appeals under section 10 of the Act\n76.11\nThis rule and rules 76.12 to 76.15 apply to an appeal under section 10 of the Act (appeals relating to a non-derogating control order).",
+   "name": "CPR 76.11",
+   "page": 7
   },
   {
    "ref": "CPR 76.12",
    "label": "76.12",
    "heading": "Modification of Part 52 (appeals)",
    "anchor": "",
-   "words": "Modification of Part 52 (appeals)\n76.12\n(1) Part 52 (appeals) applies to an appeal under section 10 of the Act, subject to –\n(a) rule 76.2;\n(b) the rules in section 5 of this Part; and\n(c) the modifications set out in paragraphs (2) and (3) of this rule.\n(2) The following rules do not apply to appeals under section 10 of the Act –\n(a) rule 52.12 (permission);\n(b) rule 52.12 (appellant’s notice);\n(c) rule 52.13 (respondent’s notice); and\n(d) rule 52.21 (hearing of appeals).\n(3) Rule 52.2 (all parties to comply with Practice Directions 52A to 52E apply, but the parties shall not be required to comply with paragraphs 5.1 to 5.3 of Practice Direction 52A and paragraphs 6.3 to 6.6 of Practice Direction 52B."
+   "words": "Modification of Part 52 (appeals)\n76.12\n(1) Part 52 (appeals) applies to an appeal under section 10 of the Act, subject to –\n(a) rule 76.2;\n(b) the rules in section 5 of this Part; and\n(c) the modifications set out in paragraphs (2) and (3) of this rule.\n(2) The following rules do not apply to appeals under section 10 of the Act –\n(a) rule 52.12 (permission);\n(b) rule 52.12 (appellant’s notice);\n(c) rule 52.13 (respondent’s notice); and\n(d) rule 52.21 (hearing of appeals).\n(3) Rule 52.2 (all parties to comply with Practice Directions 52A to 52E apply, but the parties shall not be required to comply with paragraphs 5.1 to 5.3 of Practice Direction 52A and paragraphs 6.3 to 6.6 of Practice Direction 52B.",
+   "name": "CPR 76.12",
+   "page": 7
   },
   {
    "ref": "CPR 76.13",
    "label": "76.13",
    "heading": "Notice of appeal",
    "anchor": "",
-   "words": "Notice of appeal\n76.13\n(1) The controlled person must give notice of appeal by –\n(a) filing it with the court; and\n(b) serving a copy of the notice and any accompanying documents on the Secretary of State.\n(2) The notice of appeal must–\n(a) set out the grounds of the appeal; and\n(b) state the name and address of–\n(i) the controlled person, and\n(ii) any legal representative of that person.\n(3) A notice of appeal may include an application for an order under rule 76.19 requiring anonymity.\n(4) The notice of appeal must be filed with –\n(a) a copy of the order that is the subject of the appeal;\n(b) a copy of the Secretary of State’s decision on an application for the revocation of the control order, or for the modification of an obligation imposed by such an order.\n(Attention is drawn to rule 76.18 relating to the address for issuing proceedings in the High Court)."
+   "words": "Notice of appeal\n76.13\n(1) The controlled person must give notice of appeal by –\n(a) filing it with the court; and\n(b) serving a copy of the notice and any accompanying documents on the Secretary of State.\n(2) The notice of appeal must–\n(a) set out the grounds of the appeal; and\n(b) state the name and address of–\n(i) the controlled person, and\n(ii) any legal representative of that person.\n(3) A notice of appeal may include an application for an order under rule 76.19 requiring anonymity.\n(4) The notice of appeal must be filed with –\n(a) a copy of the order that is the subject of the appeal;\n(b) a copy of the Secretary of State’s decision on an application for the revocation of the control order, or for the modification of an obligation imposed by such an order.\n(Attention is drawn to rule 76.18 relating to the address for issuing proceedings in the High Court).",
+   "name": "CPR 76.13",
+   "page": 8
   },
   {
    "ref": "CPR 76.14",
    "label": "76.14",
    "heading": "Time limit for appealing",
    "anchor": "",
-   "words": "Time limit for appealing\n76.14\n(1) Subject to paragraph (2), the controlled person must give notice of appeal no later than 28 days after receiving –\n(a) the notice setting out the terms of the order, renewal or modification that is the subject of the appeal; or\n(b) notice of the decision by the Secretary of State on an application for the revocation of the control order, or for the modification of an obligation imposed by such an order.\n(2) In a case where the Secretary of State has failed to determine an application for the revocation of the control order, or for the modification of an obligation imposed by such an order, the controlled person must file the notice of appeal –\n(a) no earlier than 28 days; and\n(b) no later than 42 days;\nafter the date the application was made."
+   "words": "Time limit for appealing\n76.14\n(1) Subject to paragraph (2), the controlled person must give notice of appeal no later than 28 days after receiving –\n(a) the notice setting out the terms of the order, renewal or modification that is the subject of the appeal; or\n(b) notice of the decision by the Secretary of State on an application for the revocation of the control order, or for the modification of an obligation imposed by such an order.\n(2) In a case where the Secretary of State has failed to determine an application for the revocation of the control order, or for the modification of an obligation imposed by such an order, the controlled person must file the notice of appeal –\n(a) no earlier than 28 days; and\n(b) no later than 42 days;\nafter the date the application was made.",
+   "name": "CPR 76.14",
+   "page": 8
   },
   {
    "ref": "CPR 76.15",
    "label": "76.15",
    "heading": "Secretary of State’s reply",
    "anchor": "",
-   "words": "Secretary of State’s reply\n76.15\n(1) If the Secretary of State wishes to oppose an appeal made under section 10 of the Act, he must no later than 14 days after he is served with the notice of appeal –\n(a) file with the court–\n(i) all relevant material, and\n(ii) any written submissions; and\n(b) serve on the controlled person any open material."
+   "words": "Secretary of State’s reply\n76.15\n(1) If the Secretary of State wishes to oppose an appeal made under section 10 of the Act, he must no later than 14 days after he is served with the notice of appeal –\n(a) file with the court–\n(i) all relevant material, and\n(ii) any written submissions; and\n(b) serve on the controlled person any open material.",
+   "name": "CPR 76.15",
+   "page": 9
   },
   {
    "ref": "CPR Part 76, IV APPEALS TO THE COURT OF APPEAL",
    "label": "",
    "heading": "IV APPEALS TO THE COURT OF APPEAL",
    "anchor": "",
-   "words": "IV APPEALS TO THE COURT OF APPEAL"
+   "words": "IV APPEALS TO THE COURT OF APPEAL",
+   "name": "CPR Part 76, IV APPEALS TO THE COURT OF APPEAL",
+   "page": 9
   },
   {
    "ref": "CPR 76.16",
    "label": "76.16",
    "heading": "Modification of Part 52 (appeals)",
    "anchor": "",
-   "words": "Modification of Part 52 (appeals)\n76.16\n(1) Part 52 (appeals) applies to an appeal to the Court of Appeal against an order of the High Court in control order proceedings, subject to –\n(a) rule 76.2;\n(b) the rules in section 5 of this Part; and\n(c) paragraphs (2) and (3) of this rule.\n(2) The following rules do not apply to appeals to the Court of Appeal –\n(a) rule 52.12 (appellant’s notice); and\n(b) rule 52.13 (respondent’s notice); but\nthe provisions of rules 76.13 and 76.15 shall apply with appropriate modifications.\n(3) Rule 52.2 (all parties to comply with Practice Directions 52A to 52E apply, but the parties shall not be required to comply with paragraphs 6.3 to 6.6 of Practice Direction 52B and paragraph 28 of Practice Direction 52C."
+   "words": "Modification of Part 52 (appeals)\n76.16\n(1) Part 52 (appeals) applies to an appeal to the Court of Appeal against an order of the High Court in control order proceedings, subject to –\n(a) rule 76.2;\n(b) the rules in section 5 of this Part; and\n(c) paragraphs (2) and (3) of this rule.\n(2) The following rules do not apply to appeals to the Court of Appeal –\n(a) rule 52.12 (appellant’s notice); and\n(b) rule 52.13 (respondent’s notice); but\nthe provisions of rules 76.13 and 76.15 shall apply with appropriate modifications.\n(3) Rule 52.2 (all parties to comply with Practice Directions 52A to 52E apply, but the parties shall not be required to comply with paragraphs 6.3 to 6.6 of Practice Direction 52B and paragraph 28 of Practice Direction 52C.",
+   "name": "CPR 76.16",
+   "page": 9
   },
   {
    "ref": "CPR Part 76, V GENERAL PROVISIONS",
    "label": "",
    "heading": "V GENERAL PROVISIONS",
    "anchor": "",
-   "words": "V GENERAL PROVISIONS"
+   "words": "V GENERAL PROVISIONS",
+   "name": "CPR Part 76, V GENERAL PROVISIONS",
+   "page": 10
   },
   {
    "ref": "CPR 76.17",
    "label": "76.17",
    "heading": "Scope of this section",
    "anchor": "",
-   "words": "Scope of this section\n76.17\nThis section of this Part applies to –\n(a) control order proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings."
+   "words": "Scope of this section\n76.17\nThis section of this Part applies to –\n(a) control order proceedings in the High Court; and\n(b) appeals to the Court of Appeal against an order of the High Court in such proceedings.",
+   "name": "CPR 76.17",
+   "page": 10
   },
   {
    "ref": "CPR 76.18",
    "label": "76.18",
    "heading": "Address for issuing proceedings in the High Court",
    "anchor": "",
-   "words": "Address for issuing proceedings in the High Court\n76.18\nAny control order proceedings must be issued at the Administrative Court Office, Room C315, Royal Courts of Justice, Strand, London, WC2A 2LL."
+   "words": "Address for issuing proceedings in the High Court\n76.18\nAny control order proceedings must be issued at the Administrative Court Office, Room C315, Royal Courts of Justice, Strand, London, WC2A 2LL.",
+   "name": "CPR 76.18",
+   "page": 10
   },
   {
    "ref": "CPR 76.19",
    "label": "76.19",
    "heading": "Applications for anonymity",
    "anchor": "",
-   "words": "Applications for anonymity\n76.19\n(1) The controlled person or the Secretary of State may apply for an order requiring the anonymity of the controlled person.\n(2) An application under paragraph (1) may be made at any time, irrespective of whether any control order proceedings have been commenced.\n(3) An application may be made without notice to the other party.\n(4) References in this rule –\n(a) to an order requiring anonymity for the controlled person are to be construed in accordance with paragraph 5(3) of the Schedule to the Act; and\n(b) to the controlled person, in relation to a time before the control order has been made, are to be construed in accordance with paragraph 5(4) of the Schedule to the Act."
+   "words": "Applications for anonymity\n76.19\n(1) The controlled person or the Secretary of State may apply for an order requiring the anonymity of the controlled person.\n(2) An application under paragraph (1) may be made at any time, irrespective of whether any control order proceedings have been commenced.\n(3) An application may be made without notice to the other party.\n(4) References in this rule –\n(a) to an order requiring anonymity for the controlled person are to be construed in accordance with paragraph 5(3) of the Schedule to the Act; and\n(b) to the controlled person, in relation to a time before the control order has been made, are to be construed in accordance with paragraph 5(4) of the Schedule to the Act.",
+   "name": "CPR 76.19",
+   "page": 10
   },
   {
    "ref": "CPR 76.20",
    "label": "76.20",
    "heading": "Notification of hearing",
    "anchor": "",
-   "words": "Notification of hearing\n76.20\nUnless the court orders otherwise, it must serve notice of the date, time and place fixed for any hearing on–\n(a) every party, whether or not entitled to attend that hearing; and\n(b) if one has been appointed for the purposes of the hearing, the special advocate or those instructing him."
+   "words": "Notification of hearing\n76.20\nUnless the court orders otherwise, it must serve notice of the date, time and place fixed for any hearing on–\n(a) every party, whether or not entitled to attend that hearing; and\n(b) if one has been appointed for the purposes of the hearing, the special advocate or those instructing him.",
+   "name": "CPR 76.20",
+   "page": 10
   },
   {
    "ref": "CPR 76.21",
    "label": "76.21",
    "heading": "Hearings",
    "anchor": "",
-   "words": "Hearings\n76.21\n(1) The following proceedings must be determined at a hearing –\n(a) a hearing pursuant to directions given under section 4(1)(b) of the Act (derogating control orders);\n(b) a hearing pursuant to directions given under sections 3(2)(c) or (6)(b) or (c) of the Act (non-derogating control orders);\n(c) an appeal under section 10 of the Act (appeal relating to a non-derogating control order);\n(d) an appeal to the Court of Appeal from an order of the High Court made in any of the above proceedings; and\n(e) a hearing under rule 76.29(2) (consideration of Secretary of State’s objection).\n(2) Paragraph (1)(c) and (d) do not apply where –\n(a) the appeal is withdrawn by the controlled person;\n(b) the Secretary of State consents to the appeal being allowed; or\n(c) the controlled person is outside the United Kingdom or it is impracticable to give him notice of a hearing and, in either case, he is unrepresented."
+   "words": "Hearings\n76.21\n(1) The following proceedings must be determined at a hearing –\n(a) a hearing pursuant to directions given under section 4(1)(b) of the Act (derogating control orders);\n(b) a hearing pursuant to directions given under sections 3(2)(c) or (6)(b) or (c) of the Act (non-derogating control orders);\n(c) an appeal under section 10 of the Act (appeal relating to a non-derogating control order);\n(d) an appeal to the Court of Appeal from an order of the High Court made in any of the above proceedings; and\n(e) a hearing under rule 76.29(2) (consideration of Secretary of State’s objection).\n(2) Paragraph (1)(c) and (d) do not apply where –\n(a) the appeal is withdrawn by the controlled person;\n(b) the Secretary of State consents to the appeal being allowed; or\n(c) the controlled person is outside the United Kingdom or it is impracticable to give him notice of a hearing and, in either case, he is unrepresented.",
+   "name": "CPR 76.21",
+   "page": 10
   },
   {
    "ref": "CPR 76.22",
    "label": "76.22",
    "heading": "Hearings in private",
    "anchor": "",
-   "words": "Hearings in private\n76.22\n(1) If the court considers it necessary for any relevant party and his legal representative to be excluded from a hearing or part of a hearing in order to secure that information is not disclosed contrary to the public interest, it must –\n(a) direct accordingly; and\n(b) conduct the hearing, or that part of it from which the relevant party and his legal representative are excluded, in private.\n(2) The court may conduct a hearing or part of a hearing in private for any other good reason."
+   "words": "Hearings in private\n76.22\n(1) If the court considers it necessary for any relevant party and his legal representative to be excluded from a hearing or part of a hearing in order to secure that information is not disclosed contrary to the public interest, it must –\n(a) direct accordingly; and\n(b) conduct the hearing, or that part of it from which the relevant party and his legal representative are excluded, in private.\n(2) The court may conduct a hearing or part of a hearing in private for any other good reason.",
+   "name": "CPR 76.22",
+   "page": 11
   },
   {
    "ref": "CPR 76.23",
    "label": "76.23",
    "heading": "Appointment of a special advocate",
    "anchor": "",
-   "words": "Appointment of a special advocate\n76.23\n(1) Subject to paragraph (2), the Secretary of State must immediately give notice of the proceedings to the Attorney General upon –\n(a) making an application under section 4(1) of the Act (relating to a derogating control order);\n(b) making an application under section 3(1)(a) of the Act (application for permission to make a non-derogating control order);\n(c) making a reference under section 3(3) of the Act (reference of a non-derogating control order made without permission); or\n(d) being served with a copy of any application, claim, or notice of appeal in proceedings to which this Part applies.\n(2) Paragraph (1) applies unless–\n(a) the Secretary of State does not intend to –\n(i) oppose the appeal or application; or\n(ii) withhold closed material from a relevant party; or\n(b) a special advocate has already been appointed to represent the interests of the relevant party in the proceedings and that special advocate is not prevented from communicating with that party by virtue of rule 76.25.\n(3) Where notice is given to the Attorney General under paragraph (1), the Attorney General may appoint a special advocate to represent the interests of the relevant party in the proceedings.\n(4) Where any proceedings to which this Part apply are pending but no special advocate has been appointed, a relevant party or the Secretary of State may request the Attorney General to appoint a special advocate."
+   "words": "Appointment of a special advocate\n76.23\n(1) Subject to paragraph (2), the Secretary of State must immediately give notice of the proceedings to the Attorney General upon –\n(a) making an application under section 4(1) of the Act (relating to a derogating control order);\n(b) making an application under section 3(1)(a) of the Act (application for permission to make a non-derogating control order);\n(c) making a reference under section 3(3) of the Act (reference of a non-derogating control order made without permission); or\n(d) being served with a copy of any application, claim, or notice of appeal in proceedings to which this Part applies.\n(2) Paragraph (1) applies unless–\n(a) the Secretary of State does not intend to –\n(i) oppose the appeal or application; or\n(ii) withhold closed material from a relevant party; or\n(b) a special advocate has already been appointed to represent the interests of the relevant party in the proceedings and that special advocate is not prevented from communicating with that party by virtue of rule 76.25.\n(3) Where notice is given to the Attorney General under paragraph (1), the Attorney General may appoint a special advocate to represent the interests of the relevant party in the proceedings.\n(4) Where any proceedings to which this Part apply are pending but no special advocate has been appointed, a relevant party or the Secretary of State may request the Attorney General to appoint a special advocate.",
+   "name": "CPR 76.23",
+   "page": 11
   },
   {
    "ref": "CPR 76.24",
    "label": "76.24",
    "heading": "Functions of special advocate",
    "anchor": "",
-   "words": "Functions of special advocate\n76.24\nThe functions of a special advocate are to represent the interests of a relevant party by –\n(a) making submissions to the court at any hearings from which the relevant party and his legal representatives are excluded;\n(b) adducing evidence and cross-examining witnesses at any such hearings; and\n(c) making written submissions to the court."
+   "words": "Functions of special advocate\n76.24\nThe functions of a special advocate are to represent the interests of a relevant party by –\n(a) making submissions to the court at any hearings from which the relevant party and his legal representatives are excluded;\n(b) adducing evidence and cross-examining witnesses at any such hearings; and\n(c) making written submissions to the court.",
+   "name": "CPR 76.24",
+   "page": 12
   },
   {
    "ref": "CPR 76.25",
    "label": "76.25",
    "heading": "Special advocate: communicating about proceedings",
    "anchor": "",
-   "words": "Special advocate: communicating about proceedings\n76.25\n(1) The special advocate may communicate with the relevant party or his legal representative at any time before the Secretary of State serves closed material on him.\n(2) After the Secretary of State serves closed material on the special advocate, the special advocate must not communicate with any person about any matter connected with the proceedings, except in accordance with paragraph (3) or a direction of the court pursuant to a request under paragraph (4).\n(3) The special advocate may, without directions from the court, communicate about the proceedings with –\n(a) the court;\n(b) the Secretary of State, or any person acting for him;\n(c) the Attorney General, or any person acting for him; or\n(d) any other person, except for the relevant party or his legal representative, with whom it is necessary for administrative purposes for him to communicate about matters not connected with the substance of the proceedings.\n(4) The special advocate may request directions from the court authorising him to communicate with the relevant party or his legal representative or with any other person.\n(5) Where the special advocate makes a request for directions under paragraph (4) –\n(a) the court must notify the Secretary of State of the request; and\n(b) the Secretary of State must, within a period specified by the court, file with the court and serve on the special advocate notice of any objection which he has to the proposed communication, or to the form in which it is proposed to be made.\n(6) Paragraph (2) does not prohibit the relevant party from communicating with the special advocate after the Secretary of State has served material on him as mentioned in paragraph (1), but–\n(a) the relevant party may only communicate with the special advocate through a legal representative in writing; and\n(b) the special advocate must not reply to the communication other than in accordance with directions of the court, except that he may without such directions send a written acknowledgment of receipt to the legal representative of the relevant party."
+   "words": "Special advocate: communicating about proceedings\n76.25\n(1) The special advocate may communicate with the relevant party or his legal representative at any time before the Secretary of State serves closed material on him.\n(2) After the Secretary of State serves closed material on the special advocate, the special advocate must not communicate with any person about any matter connected with the proceedings, except in accordance with paragraph (3) or a direction of the court pursuant to a request under paragraph (4).\n(3) The special advocate may, without directions from the court, communicate about the proceedings with –\n(a) the court;\n(b) the Secretary of State, or any person acting for him;\n(c) the Attorney General, or any person acting for him; or\n(d) any other person, except for the relevant party or his legal representative, with whom it is necessary for administrative purposes for him to communicate about matters not connected with the substance of the proceedings.\n(4) The special advocate may request directions from the court authorising him to communicate with the relevant party or his legal representative or with any other person.\n(5) Where the special advocate makes a request for directions under paragraph (4) –\n(a) the court must notify the Secretary of State of the request; and\n(b) the Secretary of State must, within a period specified by the court, file with the court and serve on the special advocate notice of any objection which he has to the proposed communication, or to the form in which it is proposed to be made.\n(6) Paragraph (2) does not prohibit the relevant party from communicating with the special advocate after the Secretary of State has served material on him as mentioned in paragraph (1), but–\n(a) the relevant party may only communicate with the special advocate through a legal representative in writing; and\n(b) the special advocate must not reply to the communication other than in accordance with directions of the court, except that he may without such directions send a written acknowledgment of receipt to the legal representative of the relevant party.",
+   "name": "CPR 76.25",
+   "page": 12
   },
   {
    "ref": "CPR 76.26",
    "label": "76.26",
    "heading": "Modification of the general rules of evidence and disclosure",
    "anchor": "",
-   "words": "Modification of the general rules of evidence and disclosure\n76.26\n(1) Part 31 (disclosure and inspection of documents), Part 32 (evidence) and Part 33 (miscellaneous rules about evidence) do not apply to any proceedings to which this Part applies.\n(2) Subject to the other rules in this Part, the evidence of a witness may be given either –\n(a) orally, before the court; or\n(b) in writing, in which case it shall be given in such manner and at such time as the court directs.\n(3) The court may also receive evidence in documentary or any other form.\n(4) The court may receive evidence that would not, but for this rule, be admissible in a court of law.\n(5) Every party shall be entitled to adduce evidence and to cross-examine witnesses during any part of a hearing from which he and his legal representative are not excluded.\n(5A) A special advocate shall be entitled to adduce evidence and to cross-examine witnesses.\n(6) The court may require a witness to give evidence on oath."
+   "words": "Modification of the general rules of evidence and disclosure\n76.26\n(1) Part 31 (disclosure and inspection of documents), Part 32 (evidence) and Part 33 (miscellaneous rules about evidence) do not apply to any proceedings to which this Part applies.\n(2) Subject to the other rules in this Part, the evidence of a witness may be given either –\n(a) orally, before the court; or\n(b) in writing, in which case it shall be given in such manner and at such time as the court directs.\n(3) The court may also receive evidence in documentary or any other form.\n(4) The court may receive evidence that would not, but for this rule, be admissible in a court of law.\n(5) Every party shall be entitled to adduce evidence and to cross-examine witnesses during any part of a hearing from which he and his legal representative are not excluded.\n(5A) A special advocate shall be entitled to adduce evidence and to cross-examine witnesses.\n(6) The court may require a witness to give evidence on oath.",
+   "name": "CPR 76.26",
+   "page": 13
   },
   {
    "ref": "CPR 76.27",
    "label": "76.27",
    "heading": "Filing and service of relevant material",
    "anchor": "",
-   "words": "Filing and service of relevant material\n76.27\nThe Secretary of State is required to make a reasonable search for relevant material and to file and serve that material in accordance with the rules in this Part."
+   "words": "Filing and service of relevant material\n76.27\nThe Secretary of State is required to make a reasonable search for relevant material and to file and serve that material in accordance with the rules in this Part.",
+   "name": "CPR 76.27",
+   "page": 13
   },
   {
    "ref": "CPR 76.28",
    "label": "76.28",
    "heading": "Closed material",
    "anchor": "",
-   "words": "Closed material\n76.28\n(1) The Secretary of State –\n(a) must apply to the court for permission to withhold closed material from a relevant party or his legal representative in accordance with this rule; and\n(b) may not rely on closed material at a hearing on notice unless a special advocate has been appointed to represent the interests of the relevant party.\n(2) The Secretary of State must file with the court and serve, at such time as the court directs, on the special advocate –\n(a) the closed material;\n(b) a statement of his reasons for withholding that material from the relevant party; and\n(c) if he considers it possible to summarise that material without disclosing information contrary to the public interest, a summary of that material in a form which can be served on the relevant party.\n(3) The Secretary of State may at any time amend or supplement material filed under this rule, but only with–\n(a) the agreement of the special advocate; or\n(b) the permission of the court."
+   "words": "Closed material\n76.28\n(1) The Secretary of State –\n(a) must apply to the court for permission to withhold closed material from a relevant party or his legal representative in accordance with this rule; and\n(b) may not rely on closed material at a hearing on notice unless a special advocate has been appointed to represent the interests of the relevant party.\n(2) The Secretary of State must file with the court and serve, at such time as the court directs, on the special advocate –\n(a) the closed material;\n(b) a statement of his reasons for withholding that material from the relevant party; and\n(c) if he considers it possible to summarise that material without disclosing information contrary to the public interest, a summary of that material in a form which can be served on the relevant party.\n(3) The Secretary of State may at any time amend or supplement material filed under this rule, but only with–\n(a) the agreement of the special advocate; or\n(b) the permission of the court.",
+   "name": "CPR 76.28",
+   "page": 13
   },
   {
    "ref": "CPR 76.29",
    "label": "76.29",
    "heading": "Consideration of Secretary of State’s objection",
    "anchor": "",
-   "words": "Consideration of Secretary of State’s objection\n76.29\n(1) This rule applies where the Secretary of State has –\n(a) objected under rule 76.25(5)(b) to a proposed communication by the special advocate or to the form in which it is proposed to be made; or\n(b) applied under rule 76.28 for permission to withhold closed material.\n(2) The court must fix a hearing for the Secretary of State and the special advocate to make oral representations, unless –\n(a) the special advocate gives notice to the court that he does not challenge the objection or application;\n(b) the court has previously considered –\n(i) an objection under rule 76.25(5)(b) to the same or substantially the same communication, or\n(ii) an application under rule 76.28(1) for permission to withhold the same or substantially the same material, and\nis satisfied that it would be just to uphold that objection or to give permission without a hearing; or\n(c) the Secretary of State and the special advocate consent to the court deciding the issue without a hearing.\n(3) If the special advocate does not challenge the objection or the application, he must give notice of that fact to the court and the Secretary of State within 14 days, or such other period as the court may direct, after the Secretary of State serves on him a notice under rule 76.25(5)(b) or material under rule 76.28(2).\n(4) Where the court fixes a hearing under this rule, the Secretary of State and the special advocate must before the hearing file with the court a schedule identifying the issues which cannot be agreed between them, which must –\n(a) list the items or issues in dispute;\n(b) give brief reasons for their contentions on each; and\n(c) set out any proposals for the court to resolve the issues in contention.\n(5) A hearing under this rule shall take place in the absence of the relevant party and his legal representative.\n(6) Where the court gives permission to the Secretary of State to withhold closed material, the court must –\n(a) consider whether to direct the Secretary of State to serve a summary of that material on the relevant party or his legal representative; but\n(b) ensure that no such summary contains information or other material the disclosure of which would be contrary to the public interest.\n(7) Where the court has not given permission to the Secretary of State to withhold closed material from, or has directed the Secretary of State to serve a summary of that material on, a relevant party or his legal representative –\n(a) the Secretary of State shall not be required to serve that material or summary; but\n(b) if he does not do so, at a hearing on notice the court may –\n(i) if it considers that the material or anything that is required to be summarised might be of assistance to the relevant party in relation to a matter under consideration by the court, direct that the matter be withdrawn from its consideration, and\n(ii) in any other case, direct that the Secretary of State shall not rely in the proceedings on that material or (as the case may be) on what is required to be summarised.\n(8) The court must give permission to the Secretary of State to withhold closed material where it considers that the disclosure of that material would be contrary to the public interest."
+   "words": "Consideration of Secretary of State’s objection\n76.29\n(1) This rule applies where the Secretary of State has –\n(a) objected under rule 76.25(5)(b) to a proposed communication by the special advocate or to the form in which it is proposed to be made; or\n(b) applied under rule 76.28 for permission to withhold closed material.\n(2) The court must fix a hearing for the Secretary of State and the special advocate to make oral representations, unless –\n(a) the special advocate gives notice to the court that he does not challenge the objection or application;\n(b) the court has previously considered –\n(i) an objection under rule 76.25(5)(b) to the same or substantially the same communication, or\n(ii) an application under rule 76.28(1) for permission to withhold the same or substantially the same material, and\nis satisfied that it would be just to uphold that objection or to give permission without a hearing; or\n(c) the Secretary of State and the special advocate consent to the court deciding the issue without a hearing.\n(3) If the special advocate does not challenge the objection or the application, he must give notice of that fact to the court and the Secretary of State within 14 days, or such other period as the court may direct, after the Secretary of State serves on him a notice under rule 76.25(5)(b) or material under rule 76.28(2).\n(4) Where the court fixes a hearing under this rule, the Secretary of State and the special advocate must before the hearing file with the court a schedule identifying the issues which cannot be agreed between them, which must –\n(a) list the items or issues in dispute;\n(b) give brief reasons for their contentions on each; and\n(c) set out any proposals for the court to resolve the issues in contention.\n(5) A hearing under this rule shall take place in the absence of the relevant party and his legal representative.\n(6) Where the court gives permission to the Secretary of State to withhold closed material, the court must –\n(a) consider whether to direct the Secretary of State to serve a summary of that material on the relevant party or his legal representative; but\n(b) ensure that no such summary contains information or other material the disclosure of which would be contrary to the public interest.\n(7) Where the court has not given permission to the Secretary of State to withhold closed material from, or has directed the Secretary of State to serve a summary of that material on, a relevant party or his legal representative –\n(a) the Secretary of State shall not be required to serve that material or summary; but\n(b) if he does not do so, at a hearing on notice the court may –\n(i) if it considers that the material or anything that is required to be summarised might be of assistance to the relevant party in relation to a matter under consideration by the court, direct that the matter be withdrawn from its consideration, and\n(ii) in any other case, direct that the Secretary of State shall not rely in the proceedings on that material or (as the case may be) on what is required to be summarised.\n(8) The court must give permission to the Secretary of State to withhold closed material where it considers that the disclosure of that material would be contrary to the public interest.",
+   "name": "CPR 76.29",
+   "page": 14
   },
   {
    "ref": "CPR 76.30",
    "label": "76.30",
    "heading": "Order of filing and serving material and written submissions",
    "anchor": "",
-   "words": "Order of filing and serving material and written submissions\n76.30\nSubject to any directions given by the court, the parties must file and serve any material and written submissions, and the special advocate must file and serve any written submissions, in the following order –\n(a) the Secretary of State must file with the court all relevant material;\n(b) the Secretary of State must serve on\n(i) the relevant party or his legal representative; and\n(ii) the special advocate (as soon as one is appointed) or those instructing him,\nany open material;\n(c) the relevant party must file with the court and serve on the Secretary of State and special advocate (if one is appointed) or those instructing him any written evidence which he wishes the court to take into account at the hearing;\n(d) the Secretary of State must file with the court any further relevant material;\n(e) the Secretary of State must serve on –\n(i) the relevant party or his legal representative, and\n(ii) the special advocate (as soon as one is appointed) or those instructing him,\nany open material filed with the court under paragraph (d);\n(f) the Secretary of State must serve on the special advocate (if one has been appointed) any closed material;\n(g) the parties and the special advocate (if one has been appointed) must file and serve any written submissions as directed by the court.\n(Rules 76.28 and 76.29 will apply where any closed material is filed by the Secretary of State)."
+   "words": "Order of filing and serving material and written submissions\n76.30\nSubject to any directions given by the court, the parties must file and serve any material and written submissions, and the special advocate must file and serve any written submissions, in the following order –\n(a) the Secretary of State must file with the court all relevant material;\n(b) the Secretary of State must serve on\n(i) the relevant party or his legal representative; and\n(ii) the special advocate (as soon as one is appointed) or those instructing him,\nany open material;\n(c) the relevant party must file with the court and serve on the Secretary of State and special advocate (if one is appointed) or those instructing him any written evidence which he wishes the court to take into account at the hearing;\n(d) the Secretary of State must file with the court any further relevant material;\n(e) the Secretary of State must serve on –\n(i) the relevant party or his legal representative, and\n(ii) the special advocate (as soon as one is appointed) or those instructing him,\nany open material filed with the court under paragraph (d);\n(f) the Secretary of State must serve on the special advocate (if one has been appointed) any closed material;\n(g) the parties and the special advocate (if one has been appointed) must file and serve any written submissions as directed by the court.\n(Rules 76.28 and 76.29 will apply where any closed material is filed by the Secretary of State).",
+   "name": "CPR 76.30",
+   "page": 15
   },
   {
    "ref": "CPR 76.31",
    "label": "76.31",
    "heading": "Failure to comply with directions",
    "anchor": "",
-   "words": "Failure to comply with directions\n76.31\n(1) Where a party or the special advocate fails to comply with a direction of the court, the court may serve on him a notice which states –\n(a) the respect in which he has failed to comply with the direction;\n(b) a time limit for complying with the direction; and\n(c) that the court may proceed to determine the proceedings before it, on the material available to it, if the party or the special advocate fails to comply with the relevant direction within the time specified.\n(2) Where a party or special advocate fails to comply with such a notice, the court may proceed in accordance with paragraph (1)(c)."
+   "words": "Failure to comply with directions\n76.31\n(1) Where a party or the special advocate fails to comply with a direction of the court, the court may serve on him a notice which states –\n(a) the respect in which he has failed to comply with the direction;\n(b) a time limit for complying with the direction; and\n(c) that the court may proceed to determine the proceedings before it, on the material available to it, if the party or the special advocate fails to comply with the relevant direction within the time specified.\n(2) Where a party or special advocate fails to comply with such a notice, the court may proceed in accordance with paragraph (1)(c).",
+   "name": "CPR 76.31",
+   "page": 16
   },
   {
    "ref": "CPR 76.32",
    "label": "76.32",
    "heading": "Judgments",
    "anchor": "",
-   "words": "Judgments\n76.32\n(1) When the court gives judgment in any proceedings to which this Part applies, it may withhold any or part of its reasons if and to the extent that it is not possible to give reasons without disclosing information contrary to the public interest.\n(2) Where the judgment of the court does not include the full reasons for its decision, the court must serve on the Secretary of State and the special advocate a separate written judgment including those reasons."
+   "words": "Judgments\n76.32\n(1) When the court gives judgment in any proceedings to which this Part applies, it may withhold any or part of its reasons if and to the extent that it is not possible to give reasons without disclosing information contrary to the public interest.\n(2) Where the judgment of the court does not include the full reasons for its decision, the court must serve on the Secretary of State and the special advocate a separate written judgment including those reasons.",
+   "name": "CPR 76.32",
+   "page": 16
   },
   {
    "ref": "CPR 76.33",
    "label": "76.33",
    "heading": "Application by Secretary of State for reconsideration of decision",
    "anchor": "",
-   "words": "Application by Secretary of State for reconsideration of decision\n76.33\n(1) This rule applies where the court proposes, in any proceedings to which this Part applies, to serve notice on a relevant party of any –\n(a) order or direction made or given in the absence of the Secretary of State; or\n(b) any judgment.\n(2) Before the court serves any such notice on the relevant party, it must first serve notice on the Secretary of State of its intention to do so.\n(3) The Secretary of State may, within 5 days of being served with notice under paragraph (2), apply to the court to reconsider the terms of the order or direction or to review the terms of the proposed judgment if he considers that –\n(a) his compliance with the order or direction; or\n(b) the notification to the relevant party of any matter contained in the judgment, order or direction;\nwould cause information to be disclosed contrary to the public interest.\n(4) Where the Secretary of State makes an application under paragraph (3), he must at the same time serve on the special advocate, if one has been appointed –\n(a) a copy of the application; and\n(b) a copy of the notice served on the Secretary of State pursuant to paragraph (2).\n(5) Rule 76.29 (except for paragraphs (6) and (7)) shall, if a special advocate has been appointed, apply with any necessary modifications to the consideration of an application under paragraph (3) of this rule.\n(6) The court must not serve notice on the relevant party as mentioned in paragraph (1) before the time for the Secretary of State to make an application under paragraph (3) has expired."
+   "words": "Application by Secretary of State for reconsideration of decision\n76.33\n(1) This rule applies where the court proposes, in any proceedings to which this Part applies, to serve notice on a relevant party of any –\n(a) order or direction made or given in the absence of the Secretary of State; or\n(b) any judgment.\n(2) Before the court serves any such notice on the relevant party, it must first serve notice on the Secretary of State of its intention to do so.\n(3) The Secretary of State may, within 5 days of being served with notice under paragraph (2), apply to the court to reconsider the terms of the order or direction or to review the terms of the proposed judgment if he considers that –\n(a) his compliance with the order or direction; or\n(b) the notification to the relevant party of any matter contained in the judgment, order or direction;\nwould cause information to be disclosed contrary to the public interest.\n(4) Where the Secretary of State makes an application under paragraph (3), he must at the same time serve on the special advocate, if one has been appointed –\n(a) a copy of the application; and\n(b) a copy of the notice served on the Secretary of State pursuant to paragraph (2).\n(5) Rule 76.29 (except for paragraphs (6) and (7)) shall, if a special advocate has been appointed, apply with any necessary modifications to the consideration of an application under paragraph (3) of this rule.\n(6) The court must not serve notice on the relevant party as mentioned in paragraph (1) before the time for the Secretary of State to make an application under paragraph (3) has expired.",
+   "name": "CPR 76.33",
+   "page": 16
   },
   {
    "ref": "CPR 76.34",
    "label": "76.34",
    "heading": "Supply of court documents",
    "anchor": "",
-   "words": "Supply of court documents\n76.34\nUnless the court otherwise directs, rule 5.4 (Register of Claims), rule 5.4B (Supply of documents from court records – a party) and rule 5.4C (Supply of documents from court records – a non-party) do not apply to any proceedings to which this Part applies."
+   "words": "Supply of court documents\n76.34\nUnless the court otherwise directs, rule 5.4 (Register of Claims), rule 5.4B (Supply of documents from court records – a party) and rule 5.4C (Supply of documents from court records – a non-party) do not apply to any proceedings to which this Part applies.",
+   "name": "CPR 76.34",
+   "page": 17
   }
  ],
  "sha": "6c33307d215a6791b99d0d9ec2858712fb81427fa193a81f2c863462d3de2271",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 17,
+ "pdf_sha": "5c5c0c7bcafbe34083f344651a5fbde8f8bbe392537086c43164ff0020628162"
 }

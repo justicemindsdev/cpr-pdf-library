@@ -10,310 +10,400 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nI JUDICIAL REVIEW\nScope and interpretation Rule 54.1\nWho may exercise the powers of the High Court Rule 54.1A\nWhen this Section must be used Rule 54.2\nWhen this Section may be used Rule 54.3\nPermission required Rule 54.4\nTime limit for filing claim form Rule 54.5\nClaim form Rule 54.6\nService of claim form Rule 54.7\nJudicial review of decisions of the Upper Tribunal Rule 54.7A\nAcknowledgment of service Rule 54.8\nReply to acknowledgment of service Rule 54.8A\nFailure to file acknowledgment of service Rule 54.9\nPermission given Rule 54.10\nService of order giving or refusing permission Rule 54.11\nPermission decision where court requires a hearing Rule 54.11A\nPermission decision without a hearing Rule 54.12\nDefendant etc. may not apply to set aside Rule 54.13\nResponse Rule 54.14\nWhere claimant seeks to rely on additional grounds Rule 54.15\nEvidence Rule 54.16\nCourt’s powers to hear any person Rule 54.17\nJudicial review may be decided without a hearing Rule 54.18\nCourt’s powers in respect of quashing orders Rule 54.19\nTransfer Rule Rule 54.20\nII PLANNING COURT\nGeneral Rule 54.21\nSpecialist list Rule 54.22\nApplication of the Civil Procedure Rules Rule 54.23\nFurther provision about Planning Court claims Rule 54.24\nIII ENVIRONMENTAL REVIEW UNDER THE ENVIRONMENT ACT 2021\nScope and interpretation Rule 54.25\nWho may exercise the powers of the High Court Rule 54.26\nWhen this Section must be used Rule 54.27\nTime limit for filing claim form Rule 54.28\nClaim form Rule 54.29\nService of claim form Rule 54.30\nAcknowledgment of service Rule 54.31\nDetailed grounds and evidence Rule 54.32\nFailure to file acknowledgment of service Rule 54.33\nWhere claimant seeks to rely on additional grounds Rule 54.34\nOther procedural rules Rule 54.35"
+   "words": "Contents of this Part\nTitle Number\nI JUDICIAL REVIEW\nScope and interpretation Rule 54.1\nWho may exercise the powers of the High Court Rule 54.1A\nWhen this Section must be used Rule 54.2\nWhen this Section may be used Rule 54.3\nPermission required Rule 54.4\nTime limit for filing claim form Rule 54.5\nClaim form Rule 54.6\nService of claim form Rule 54.7\nJudicial review of decisions of the Upper Tribunal Rule 54.7A\nAcknowledgment of service Rule 54.8\nReply to acknowledgment of service Rule 54.8A\nFailure to file acknowledgment of service Rule 54.9\nPermission given Rule 54.10\nService of order giving or refusing permission Rule 54.11\nPermission decision where court requires a hearing Rule 54.11A\nPermission decision without a hearing Rule 54.12\nDefendant etc. may not apply to set aside Rule 54.13\nResponse Rule 54.14\nWhere claimant seeks to rely on additional grounds Rule 54.15\nEvidence Rule 54.16\nCourt’s powers to hear any person Rule 54.17\nJudicial review may be decided without a hearing Rule 54.18\nCourt’s powers in respect of quashing orders Rule 54.19\nTransfer Rule Rule 54.20\nII PLANNING COURT\nGeneral Rule 54.21\nSpecialist list Rule 54.22\nApplication of the Civil Procedure Rules Rule 54.23\nFurther provision about Planning Court claims Rule 54.24\nIII ENVIRONMENTAL REVIEW UNDER THE ENVIRONMENT ACT 2021\nScope and interpretation Rule 54.25\nWho may exercise the powers of the High Court Rule 54.26\nWhen this Section must be used Rule 54.27\nTime limit for filing claim form Rule 54.28\nClaim form Rule 54.29\nService of claim form Rule 54.30\nAcknowledgment of service Rule 54.31\nDetailed grounds and evidence Rule 54.32\nFailure to file acknowledgment of service Rule 54.33\nWhere claimant seeks to rely on additional grounds Rule 54.34\nOther procedural rules Rule 54.35",
+   "name": "CPR Part 54, opening text",
+   "page": 1
   },
   {
    "ref": "CPR Part 54, I JUDICIAL REVIEW",
    "label": "",
    "heading": "I JUDICIAL REVIEW",
    "anchor": "I",
-   "words": "I JUDICIAL REVIEW"
+   "words": "I JUDICIAL REVIEW",
+   "name": "CPR Part 54, I JUDICIAL REVIEW",
+   "page": 1
   },
   {
    "ref": "CPR 54.1",
    "label": "54.1",
    "heading": "Scope and interpretation",
    "anchor": "54.1",
-   "words": "Scope and interpretation\n54.1\n(1) This Section of this Part contains rules about judicial review.\n(2) In this Section –\n(a) a ‘claim for judicial review’ means a claim to review the lawfulness of –\n(i) an enactment; or\n(ii) a decision, action or failure to act in relation to the exercise of a public function.\n(b) revoked\n(c) revoked\n(d) revoked\n(e) ‘the judicial review procedure’ means the Part 8 procedure as modified by this Section;\n(f) ‘interested party’ means any person (other than the claimant and defendant) who is directly affected by the claim; and\n(g) ‘court’ means the High Court, unless otherwise stated.\n(Rule 8.1(6)(b) provides that a rule or practice direction may, in relation to a specified type of proceedings, disapply or modify any of the rules set out in Part 8 as they apply to those proceedings)"
+   "words": "Scope and interpretation\n54.1\n(1) This Section of this Part contains rules about judicial review.\n(2) In this Section –\n(a) a ‘claim for judicial review’ means a claim to review the lawfulness of –\n(i) an enactment; or\n(ii) a decision, action or failure to act in relation to the exercise of a public function.\n(b) revoked\n(c) revoked\n(d) revoked\n(e) ‘the judicial review procedure’ means the Part 8 procedure as modified by this Section;\n(f) ‘interested party’ means any person (other than the claimant and defendant) who is directly affected by the claim; and\n(g) ‘court’ means the High Court, unless otherwise stated.\n(Rule 8.1(6)(b) provides that a rule or practice direction may, in relation to a specified type of proceedings, disapply or modify any of the rules set out in Part 8 as they apply to those proceedings)",
+   "name": "CPR 54.1",
+   "page": 2
   },
   {
    "ref": "CPR 54.1A",
    "label": "54.1A",
    "heading": "Who may exercise the powers of the High Court",
    "anchor": "54.1A",
-   "words": "Who may exercise the powers of the High Court\n54.1A\n(1) A court officer assigned to the Administrative Court office who is –\n(a) a barrister,\n(b) a solicitor; or\n(c)a Fellow of the Chartered Institute of Legal Executives or a CILEX lawyer,\nmay exercise the jurisdiction of the High Court with regard to the matters set out in paragraph (2) with the consent of the President of the King’s Bench Division.\n(2) The matters referred to in paragraph (1) are –\n(a) any matter incidental to any proceedings in the High Court;\n(b) any other matter where there is no substantial dispute between the parties; and\n(c) the dismissal of an appeal or application where a party has failed to comply with any order, rule or practice direction.\n(3) A court officer may not decide an application for –\n(a) permission to bring judicial review proceedings;\n(b) an injunction;\n(c) a stay of any proceedings, other than a temporary stay of any order or decision of the lower court over a period when the High Court is not sitting or cannot conveniently be convened, unless the parties seek a stay by consent.\n(4) Decisions of a court officer may be made without a hearing.\n(5) A party may request any decision of a court officer to be reviewed by a judge of the High Court.\n(6) At the request of a party, a hearing will be held to reconsider a decision of a court officer, made without a hearing.\n(7) A request under paragraph (5) or (6) must be filed within 7 days after the party is served with notice of the decision."
+   "words": "Who may exercise the powers of the High Court\n54.1A\n(1) A court officer assigned to the Administrative Court office who is –\n(a) a barrister,\n(b) a solicitor; or\n(c)a Fellow of the Chartered Institute of Legal Executives or a CILEX lawyer,\nmay exercise the jurisdiction of the High Court with regard to the matters set out in paragraph (2) with the consent of the President of the King’s Bench Division.\n(2) The matters referred to in paragraph (1) are –\n(a) any matter incidental to any proceedings in the High Court;\n(b) any other matter where there is no substantial dispute between the parties; and\n(c) the dismissal of an appeal or application where a party has failed to comply with any order, rule or practice direction.\n(3) A court officer may not decide an application for –\n(a) permission to bring judicial review proceedings;\n(b) an injunction;\n(c) a stay of any proceedings, other than a temporary stay of any order or decision of the lower court over a period when the High Court is not sitting or cannot conveniently be convened, unless the parties seek a stay by consent.\n(4) Decisions of a court officer may be made without a hearing.\n(5) A party may request any decision of a court officer to be reviewed by a judge of the High Court.\n(6) At the request of a party, a hearing will be held to reconsider a decision of a court officer, made without a hearing.\n(7) A request under paragraph (5) or (6) must be filed within 7 days after the party is served with notice of the decision.",
+   "name": "CPR 54.1A",
+   "page": 3
   },
   {
    "ref": "CPR 54.2",
    "label": "54.2",
    "heading": "When this Section must be used",
    "anchor": "54.2",
-   "words": "When this Section must be used\n54.2 The judicial review procedure must be used in a claim for judicial review where the claimant is seeking –\n(a) a mandatory order;\n(b) a prohibiting order;\n(c) a quashing order; or\n(d) an injunction under section 30 of the Supreme Court Act 19811 (restraining a person from acting in any office in which he is not entitled to act)."
+   "words": "When this Section must be used\n54.2 The judicial review procedure must be used in a claim for judicial review where the claimant is seeking –\n(a) a mandatory order;\n(b) a prohibiting order;\n(c) a quashing order; or\n(d) an injunction under section 30 of the Supreme Court Act 19811 (restraining a person from acting in any office in which he is not entitled to act).",
+   "name": "CPR 54.2",
+   "page": 4
   },
   {
    "ref": "CPR 54.3",
    "label": "54.3",
    "heading": "When this Section may be used",
    "anchor": "54.3",
-   "words": "When this Section may be used\n54.3\n(1) The judicial review procedure may be used in a claim for judicial review where the claimant is seeking –\n(a) a declaration; or\n(b) an injunction(GL).\n(Section 31(2) of the Supreme Court Act 1981 sets out the circumstances in which the court may grant a declaration or injunction in a claim for judicial review)\n(Where the claimant is seeking a declaration or injunction in addition to one of the remedies listed in rule 54.2, the judicial review procedure must be used)\n(2) A claim for judicial review may include a claim for damages, restitution or the recovery of a sum due but may not seek such a remedy alone.\n(Section 31(4) of the Supreme Court Act sets out the circumstances in which the court may award damages, restitution or the recovery of a sum due on a claim for judicial review)"
+   "words": "When this Section may be used\n54.3\n(1) The judicial review procedure may be used in a claim for judicial review where the claimant is seeking –\n(a) a declaration; or\n(b) an injunction(GL).\n(Section 31(2) of the Supreme Court Act 1981 sets out the circumstances in which the court may grant a declaration or injunction in a claim for judicial review)\n(Where the claimant is seeking a declaration or injunction in addition to one of the remedies listed in rule 54.2, the judicial review procedure must be used)\n(2) A claim for judicial review may include a claim for damages, restitution or the recovery of a sum due but may not seek such a remedy alone.\n(Section 31(4) of the Supreme Court Act sets out the circumstances in which the court may award damages, restitution or the recovery of a sum due on a claim for judicial review)",
+   "name": "CPR 54.3",
+   "page": 4
   },
   {
    "ref": "CPR 54.4",
    "label": "54.4",
    "heading": "Permission required",
    "anchor": "54.4",
-   "words": "Permission required\n54.4 The court’s permission to proceed is required in a claim for judicial review whether started under this Section or transferred to the Administrative Court."
+   "words": "Permission required\n54.4 The court’s permission to proceed is required in a claim for judicial review whether started under this Section or transferred to the Administrative Court.",
+   "name": "CPR 54.4",
+   "page": 4
   },
   {
    "ref": "CPR 54.5",
    "label": "54.5",
    "heading": "Time limit for filing claim form",
    "anchor": "54.5",
-   "words": "Time limit for filing claim form\n54.5\n(A1) In this rule —\n‘the planning acts’ has the same meaning as in section 336 of the Town and Country Planning Act 19902;\n‘decision governed by the Public Contracts Regulations 2015’ means any decision the legality of which is or may be affected by a duty owed to an economic operator by virtue of regulations 89 or 90 of those Regulations (and for this purpose it does not matter that the claimant is not an economic operator); and\n‘economic operator’ has the same meaning as in regulation 2(1) of the Public Contracts Regulations 2015.\n(1) The claim form must be filed –\n(a) promptly; and\n(b) in any event not later than 3 months after the grounds to make the claim first arose.\n(2) The time limits in this rule may not be extended by agreement between the parties.\n(3) This rule does not apply when any other enactment specifies a shorter time limit for making the claim for judicial review.\n(4) Paragraph (1) does not apply in the cases specified in paragraphs (5), (6), (6A) and (7).\n(5) Where the application for judicial review relates to a decision made by the Secretary of State or local planning authority under the planning acts, the claim form must be filed not later than six weeks after the grounds to make the claim first arose.\n(6) Where the application for judicial review relates to a decision governed by the Public Contracts Regulations 2015, the claim form must be filed within the time within which an economic operator would have been required by regulation 92(2) of those Regulations (and disregarding the rest of that regulation) to start any proceedings under those Regulations in respect of that decision.\n(6A) Where the application for judicial review relates to a decision to which the Procurement Act 2023(1 (opens in a new tab)) applies, the claim form must be filed within the time within which a supplier would have been required by section 106(1) and (2) of that Act (and disregarding the rest of that section) to start any proceedings in respect of that decision (and for this purpose it does not matter that the claimant is not a supplier).\n(7) Where the application for judicial review is in respect of a failure by a competent authority to comply with the Public Service Obligations in Transport Regulations 2023(1) in deciding to enter into a public services contract or make a general rule, the claim form must be filed within the applicable time period specified in regulation 24(1) of those Regulations."
+   "words": "Time limit for filing claim form\n54.5\n(A1) In this rule —\n‘the planning acts’ has the same meaning as in section 336 of the Town and Country Planning Act 19902;\n‘decision governed by the Public Contracts Regulations 2015’ means any decision the legality of which is or may be affected by a duty owed to an economic operator by virtue of regulations 89 or 90 of those Regulations (and for this purpose it does not matter that the claimant is not an economic operator); and\n‘economic operator’ has the same meaning as in regulation 2(1) of the Public Contracts Regulations 2015.\n(1) The claim form must be filed –\n(a) promptly; and\n(b) in any event not later than 3 months after the grounds to make the claim first arose.\n(2) The time limits in this rule may not be extended by agreement between the parties.\n(3) This rule does not apply when any other enactment specifies a shorter time limit for making the claim for judicial review.\n(4) Paragraph (1) does not apply in the cases specified in paragraphs (5), (6), (6A) and (7).\n(5) Where the application for judicial review relates to a decision made by the Secretary of State or local planning authority under the planning acts, the claim form must be filed not later than six weeks after the grounds to make the claim first arose.\n(6) Where the application for judicial review relates to a decision governed by the Public Contracts Regulations 2015, the claim form must be filed within the time within which an economic operator would have been required by regulation 92(2) of those Regulations (and disregarding the rest of that regulation) to start any proceedings under those Regulations in respect of that decision.\n(6A) Where the application for judicial review relates to a decision to which the Procurement Act 2023(1 (opens in a new tab)) applies, the claim form must be filed within the time within which a supplier would have been required by section 106(1) and (2) of that Act (and disregarding the rest of that section) to start any proceedings in respect of that decision (and for this purpose it does not matter that the claimant is not a supplier).\n(7) Where the application for judicial review is in respect of a failure by a competent authority to comply with the Public Service Obligations in Transport Regulations 2023(1) in deciding to enter into a public services contract or make a general rule, the claim form must be filed within the applicable time period specified in regulation 24(1) of those Regulations.",
+   "name": "CPR 54.5",
+   "page": 4
   },
   {
    "ref": "CPR 54.6",
    "label": "54.6",
    "heading": "Claim form",
    "anchor": "54.6",
-   "words": "Claim form\n54.6\n(1) In addition to the matters set out in rule 8.2 (contents of the claim form) the claimant must also state –\n(a) the name and address of any person he considers to be an interested party;\n(b) that he is requesting permission to proceed with a claim for judicial review; and\n(c) any remedy (including any interim remedy) he is claiming; and\n(d) where appropriate, the grounds on which it is contended that the claim is an Aarhus Convention claim.\n(Rules 46.24 to 46.27 make provision about costs in Aarhus Convention claims.)\n(Part 25 sets out how to apply for an interim remedy)\n(2) The claim form must be accompanied by the documents required by Practice Direction 54A."
+   "words": "Claim form\n54.6\n(1) In addition to the matters set out in rule 8.2 (contents of the claim form) the claimant must also state –\n(a) the name and address of any person he considers to be an interested party;\n(b) that he is requesting permission to proceed with a claim for judicial review; and\n(c) any remedy (including any interim remedy) he is claiming; and\n(d) where appropriate, the grounds on which it is contended that the claim is an Aarhus Convention claim.\n(Rules 46.24 to 46.27 make provision about costs in Aarhus Convention claims.)\n(Part 25 sets out how to apply for an interim remedy)\n(2) The claim form must be accompanied by the documents required by Practice Direction 54A.",
+   "name": "CPR 54.6",
+   "page": 5
   },
   {
    "ref": "CPR 54.7",
    "label": "54.7",
    "heading": "Service of claim form",
    "anchor": "54.7",
-   "words": "Service of claim form\n54.7\nThe claim form must be served on –\n(a) the defendant; and\n(b) unless the court otherwise directs, any person the claimant considers to be an interested party,\nwithin 7 days after the date of issue."
+   "words": "Service of claim form\n54.7\nThe claim form must be served on –\n(a) the defendant; and\n(b) unless the court otherwise directs, any person the claimant considers to be an interested party,\nwithin 7 days after the date of issue.",
+   "name": "CPR 54.7",
+   "page": 6
   },
   {
    "ref": "CPR 54.7A",
    "label": "54.7A",
    "heading": "Judicial review of decisions of the Upper Tribunal",
    "anchor": "54.7A",
-   "words": "Judicial review of decisions of the Upper Tribunal\n54.7A\n(1) Where the Upper Tribunal has refused permission to appeal against a decision of the First-tier Tribunal, no application for judicial review of the Upper Tribunal’s decision, or which relates to the First-tier Tribunal’s decision, may be made except where the question in the judicial review application is—\n(a) whether the application for permission to appeal was validly made to the Upper Tribunal;\n(b) whether the Upper Tribunal when refusing permission to appeal was properly constituted; or\n(c) whether the Upper Tribunal is acting or has acted in bad faith or in such a procedurally defective way as amounts to a fundamental breach of the principles of natural justice.\n(2) The claim form and the supporting documents must be filed no later than 16 days after the date on which notice of the Upper Tribunal’s decision was sent to the applicant."
+   "words": "Judicial review of decisions of the Upper Tribunal\n54.7A\n(1) Where the Upper Tribunal has refused permission to appeal against a decision of the First-tier Tribunal, no application for judicial review of the Upper Tribunal’s decision, or which relates to the First-tier Tribunal’s decision, may be made except where the question in the judicial review application is—\n(a) whether the application for permission to appeal was validly made to the Upper Tribunal;\n(b) whether the Upper Tribunal when refusing permission to appeal was properly constituted; or\n(c) whether the Upper Tribunal is acting or has acted in bad faith or in such a procedurally defective way as amounts to a fundamental breach of the principles of natural justice.\n(2) The claim form and the supporting documents must be filed no later than 16 days after the date on which notice of the Upper Tribunal’s decision was sent to the applicant.",
+   "name": "CPR 54.7A",
+   "page": 6
   },
   {
    "ref": "CPR 54.8",
    "label": "54.8",
    "heading": "Acknowledgment of service",
    "anchor": "54.8",
-   "words": "Acknowledgment of service\n54.8\n(1) Any person served with the claim form who wishes to take part in the judicial review must file an acknowledgment of service in the approved form in accordance with the following provisions of this rule.\n(2) Any acknowledgment of service must be –\n(a) filed not more than 21 days after service of the claim form; and\n(b) served on –\n(i) the claimant; and\n(ii) subject to any direction under rule 54.7(b), any other person named in the claim form,\nas soon as practicable and, in any event, not later than 7 days after it is filed.\n(3) The time limits under this rule may not be extended by agreement between the parties.\n(4) The acknowledgment of service –\n(a) must –\n(i) where the person filing it intends to contest the claim, set out a summary of his grounds for doing so; and\n(ii) where the person filing it intends to contest the application for permission on the basis that it is highly likely that the outcome for the claimant would not have been substantially different if the conduct complained of had not occurred, set out a summary of the grounds for doing so; and\n(iii) state the name and address of any person the person filing it considers to be an interested party; and\n(b) may include or be accompanied by an application for directions.\n(5) Rule 10.3(2) does not apply.\n(Section 31(3C) of the Senior Courts Act 1981(1) requires the court, where it is asked to do so by the defendant, to consider whether the outcome for the claimant would have been substantially different if the conduct complained of had not occurred.)\nReply to acknowledgment of service"
+   "words": "Acknowledgment of service\n54.8\n(1) Any person served with the claim form who wishes to take part in the judicial review must file an acknowledgment of service in the approved form in accordance with the following provisions of this rule.\n(2) Any acknowledgment of service must be –\n(a) filed not more than 21 days after service of the claim form; and\n(b) served on –\n(i) the claimant; and\n(ii) subject to any direction under rule 54.7(b), any other person named in the claim form,\nas soon as practicable and, in any event, not later than 7 days after it is filed.\n(3) The time limits under this rule may not be extended by agreement between the parties.\n(4) The acknowledgment of service –\n(a) must –\n(i) where the person filing it intends to contest the claim, set out a summary of his grounds for doing so; and\n(ii) where the person filing it intends to contest the application for permission on the basis that it is highly likely that the outcome for the claimant would not have been substantially different if the conduct complained of had not occurred, set out a summary of the grounds for doing so; and\n(iii) state the name and address of any person the person filing it considers to be an interested party; and\n(b) may include or be accompanied by an application for directions.\n(5) Rule 10.3(2) does not apply.\n(Section 31(3C) of the Senior Courts Act 1981(1) requires the court, where it is asked to do so by the defendant, to consider whether the outcome for the claimant would have been substantially different if the conduct complained of had not occurred.)\nReply to acknowledgment of service",
+   "name": "CPR 54.8",
+   "page": 6
   },
   {
    "ref": "CPR 54.8A",
    "label": "54.8A",
    "heading": "Acknowledgment of service",
    "anchor": "",
-   "words": "54.8A.—(1) A claimant who has been served with any acknowledgment of service in accordance with rule 54.8(2)(b)(i) may file a reply.\n(2) Any reply must be—\n(a)filed not more than 7 days after service of the acknowledgment of service; and\n(b)served on—\n(i)the defendant; and\n(ii)any person served with the claim form,\nas soon as practicable and in any event not later than 7 days after it is filed.\n(3) The time limits under this rule may not be extended by agreement between the parties.\n(4) Practice Direction 54A makes provision as to the content and length of any reply."
+   "words": "54.8A.—(1) A claimant who has been served with any acknowledgment of service in accordance with rule 54.8(2)(b)(i) may file a reply.\n(2) Any reply must be—\n(a)filed not more than 7 days after service of the acknowledgment of service; and\n(b)served on—\n(i)the defendant; and\n(ii)any person served with the claim form,\nas soon as practicable and in any event not later than 7 days after it is filed.\n(3) The time limits under this rule may not be extended by agreement between the parties.\n(4) Practice Direction 54A makes provision as to the content and length of any reply.",
+   "name": "CPR 54.8A",
+   "page": 7
   },
   {
    "ref": "CPR 54.9",
    "label": "54.9",
    "heading": "Failure to file acknowledgment of service",
    "anchor": "54.9",
-   "words": "Failure to file acknowledgment of service\n54.9\n(1) Where a person served with the claim form has failed to file an acknowledgment of service in accordance with rule 54.8, he –\n(a) may not take part in a hearing to decide whether permission should be given unless the court allows him to do so; but\n(b) provided he complies with rule 54.14 or any other direction of the court regarding the filing and service of –\n(i) detailed grounds for contesting the claim or supporting it on additional grounds; and\n(ii) any written evidence,\nmay take part in the hearing of the judicial review.\n(2) Where that person takes part in the hearing of the judicial review, the court may take his failure to file an acknowledgment of service into account when deciding what order to make about costs.\n(3) Rule 8.4 does not apply."
+   "words": "Failure to file acknowledgment of service\n54.9\n(1) Where a person served with the claim form has failed to file an acknowledgment of service in accordance with rule 54.8, he –\n(a) may not take part in a hearing to decide whether permission should be given unless the court allows him to do so; but\n(b) provided he complies with rule 54.14 or any other direction of the court regarding the filing and service of –\n(i) detailed grounds for contesting the claim or supporting it on additional grounds; and\n(ii) any written evidence,\nmay take part in the hearing of the judicial review.\n(2) Where that person takes part in the hearing of the judicial review, the court may take his failure to file an acknowledgment of service into account when deciding what order to make about costs.\n(3) Rule 8.4 does not apply.",
+   "name": "CPR 54.9",
+   "page": 7
   },
   {
    "ref": "CPR 54.10",
    "label": "54.10",
    "heading": "Permission given",
    "anchor": "54.10",
-   "words": "Permission given\n54.10\n(1) Where permission to proceed is given the court may also give directions.\n(2) Directions under paragraph (1) may include –\n(a) a stay(GL) of proceedings to which the claim relates;\n(b) directions requiring the proceedings to be heard by a Divisional Court."
+   "words": "Permission given\n54.10\n(1) Where permission to proceed is given the court may also give directions.\n(2) Directions under paragraph (1) may include –\n(a) a stay(GL) of proceedings to which the claim relates;\n(b) directions requiring the proceedings to be heard by a Divisional Court.",
+   "name": "CPR 54.10",
+   "page": 8
   },
   {
    "ref": "CPR 54.11",
    "label": "54.11",
    "heading": "Service of order giving or refusing permission",
    "anchor": "54.11",
-   "words": "Service of order giving or refusing permission\n54.11\nThe court will serve –\n(a) the order giving or refusing permission; and\n(ai) any certificate (if not included in the order) that permission has been granted for reasons of exceptional public interest in accordance with section 31(3F) of the Senior Courts Act 1981; and\n(b) any directions,\non –\n(i) the claimant;\n(ii) the defendant; and\n(iii) any other person who filed an acknowledgment of service."
+   "words": "Service of order giving or refusing permission\n54.11\nThe court will serve –\n(a) the order giving or refusing permission; and\n(ai) any certificate (if not included in the order) that permission has been granted for reasons of exceptional public interest in accordance with section 31(3F) of the Senior Courts Act 1981; and\n(b) any directions,\non –\n(i) the claimant;\n(ii) the defendant; and\n(iii) any other person who filed an acknowledgment of service.",
+   "name": "CPR 54.11",
+   "page": 8
   },
   {
    "ref": "CPR 54.11A",
    "label": "54.11A",
    "heading": "Permission decision where court requires a hearing",
    "anchor": "54.11A",
-   "words": "Permission decision where court requires a hearing\n54.11A\n(1) This rule applies where the court wishes to hear submissions on—\n(a) whether it is highly likely that the outcome for the claimant would not have been substantially different if the conduct complained of had not occurred; and if so\n(b) whether there are reasons of exceptional public interest which make it nevertheless appropriate to give permission.\n(2) The court may direct a hearing to determine whether to give permission.\n(3) The claimant, defendant and any other person who has filed an acknowledgment of service must be given at least 2 days’ notice of the hearing date.\n(4) The court may give directions requiring the proceedings to be heard by a Divisional Court.\n(5) The court must give its reasons for giving or refusing permission."
+   "words": "Permission decision where court requires a hearing\n54.11A\n(1) This rule applies where the court wishes to hear submissions on—\n(a) whether it is highly likely that the outcome for the claimant would not have been substantially different if the conduct complained of had not occurred; and if so\n(b) whether there are reasons of exceptional public interest which make it nevertheless appropriate to give permission.\n(2) The court may direct a hearing to determine whether to give permission.\n(3) The claimant, defendant and any other person who has filed an acknowledgment of service must be given at least 2 days’ notice of the hearing date.\n(4) The court may give directions requiring the proceedings to be heard by a Divisional Court.\n(5) The court must give its reasons for giving or refusing permission.",
+   "name": "CPR 54.11A",
+   "page": 8
   },
   {
    "ref": "CPR 54.12",
    "label": "54.12",
    "heading": "Permission decision without a hearing",
    "anchor": "54.12",
-   "words": "Permission decision without a hearing\n54.12\n(1) This rule applies where the court, without a hearing –\n(a) refuses permission to proceed; or\n(b) gives permission to proceed –\n(i) subject to conditions; or\n(ii) on certain grounds only.\n(2) The court will serve its reasons for making the decision when it serves the order giving or refusing permission in accordance with rule 54.11.\n(3) Subject to paragraph (7), the claimant may not appeal but may request the decision to be reconsidered at a hearing.\n(4) A request under paragraph (3) must be filed within 7 days after service of the reasons under paragraph (2).\n(5) The claimant, defendant and any other person who has filed an acknowledgment of service will be given at least 2 days’ notice of the hearing date.\n(6) The court may give directions requiring the proceedings to be heard by a Divisional Court.\n(7) Where the court refuses permission to proceed and records the fact that the application is totally without merit in accordance with rule 23.12, the claimant may not request that decision to be reconsidered at a hearing."
+   "words": "Permission decision without a hearing\n54.12\n(1) This rule applies where the court, without a hearing –\n(a) refuses permission to proceed; or\n(b) gives permission to proceed –\n(i) subject to conditions; or\n(ii) on certain grounds only.\n(2) The court will serve its reasons for making the decision when it serves the order giving or refusing permission in accordance with rule 54.11.\n(3) Subject to paragraph (7), the claimant may not appeal but may request the decision to be reconsidered at a hearing.\n(4) A request under paragraph (3) must be filed within 7 days after service of the reasons under paragraph (2).\n(5) The claimant, defendant and any other person who has filed an acknowledgment of service will be given at least 2 days’ notice of the hearing date.\n(6) The court may give directions requiring the proceedings to be heard by a Divisional Court.\n(7) Where the court refuses permission to proceed and records the fact that the application is totally without merit in accordance with rule 23.12, the claimant may not request that decision to be reconsidered at a hearing.",
+   "name": "CPR 54.12",
+   "page": 8
   },
   {
    "ref": "CPR 54.13",
    "label": "54.13",
    "heading": "Defendant etc. may not apply to set aside(GL)",
    "anchor": "54.13",
-   "words": "Defendant etc. may not apply to set aside(GL)\n54.13 Neither the defendant nor any other person served with the claim form may apply to set aside(GL) an order giving permission to proceed."
+   "words": "Defendant etc. may not apply to set aside(GL)\n54.13 Neither the defendant nor any other person served with the claim form may apply to set aside(GL) an order giving permission to proceed.",
+   "name": "CPR 54.13",
+   "page": 9
   },
   {
    "ref": "CPR 54.14",
    "label": "54.14",
    "heading": "Response",
    "anchor": "54.14",
-   "words": "Response\n54.14\n(1) A defendant and any other person served with the claim form who wishes to contest the claim or support it on additional grounds must file and serve –\n(a) detailed grounds for contesting the claim or supporting it on additional grounds; and\n(b) any written evidence,\nwithin 35 days after service of the order giving permission.\n(2) The following rules do not apply –\n(a) rule 8.5 (3) and 8.5 (4)(defendant to file and serve written evidence at the same time as acknowledgment of service); and\n(b) rule 8.5 (5) and 8.5(6) (claimant to file and serve any reply within 14 days)."
+   "words": "Response\n54.14\n(1) A defendant and any other person served with the claim form who wishes to contest the claim or support it on additional grounds must file and serve –\n(a) detailed grounds for contesting the claim or supporting it on additional grounds; and\n(b) any written evidence,\nwithin 35 days after service of the order giving permission.\n(2) The following rules do not apply –\n(a) rule 8.5 (3) and 8.5 (4)(defendant to file and serve written evidence at the same time as acknowledgment of service); and\n(b) rule 8.5 (5) and 8.5(6) (claimant to file and serve any reply within 14 days).",
+   "name": "CPR 54.14",
+   "page": 9
   },
   {
    "ref": "CPR 54.15",
    "label": "54.15",
    "heading": "Where claimant seeks to rely on additional grounds",
    "anchor": "54.15",
-   "words": "Where claimant seeks to rely on additional grounds\n54.15 The court’s permission is required if a claimant seeks to rely on grounds other than those for which he has been given permission to proceed."
+   "words": "Where claimant seeks to rely on additional grounds\n54.15 The court’s permission is required if a claimant seeks to rely on grounds other than those for which he has been given permission to proceed.",
+   "name": "CPR 54.15",
+   "page": 9
   },
   {
    "ref": "CPR 54.16",
    "label": "54.16",
    "heading": "Evidence",
    "anchor": "54.16",
-   "words": "Evidence\n54.16\n(1) Rule 8.6 (1) does not apply.\n(2) No written evidence may be relied on unless –\n(a) it has been served in accordance with any –\n(i) rule under this Section; or\n(ii) direction of the court; or\n(b) the court gives permission."
+   "words": "Evidence\n54.16\n(1) Rule 8.6 (1) does not apply.\n(2) No written evidence may be relied on unless –\n(a) it has been served in accordance with any –\n(i) rule under this Section; or\n(ii) direction of the court; or\n(b) the court gives permission.",
+   "name": "CPR 54.16",
+   "page": 10
   },
   {
    "ref": "CPR 54.17",
    "label": "54.17",
    "heading": "Court’s powers to hear any person",
    "anchor": "54.17",
-   "words": "Court’s powers to hear any person\n54.17\n(1) Any person may apply for permission –\n(a) to file evidence; or\n(b) make representations at the hearing of the judicial review.\n(2) An application under paragraph (1) should be made promptly."
+   "words": "Court’s powers to hear any person\n54.17\n(1) Any person may apply for permission –\n(a) to file evidence; or\n(b) make representations at the hearing of the judicial review.\n(2) An application under paragraph (1) should be made promptly.",
+   "name": "CPR 54.17",
+   "page": 10
   },
   {
    "ref": "CPR 54.18",
    "label": "54.18",
    "heading": "Judicial review may be decided without a hearing",
    "anchor": "54.18",
-   "words": "Judicial review may be decided without a hearing\n54.18 The court may decide the claim for judicial review without a hearing where all the parties agree."
+   "words": "Judicial review may be decided without a hearing\n54.18 The court may decide the claim for judicial review without a hearing where all the parties agree.",
+   "name": "CPR 54.18",
+   "page": 10
   },
   {
    "ref": "CPR 54.19",
    "label": "54.19",
    "heading": "Court’s powers in respect of quashing orders",
    "anchor": "54.19",
-   "words": "Court’s powers in respect of quashing orders\n54.19\n(1) This rule applies where the court makes a quashing order in respect of the decision to which the claim relates.\n(2) The court may –\n(a)\n(i) remit the matter to the decision-maker; and\n(ii) direct it to reconsider the matter and reach a decision in accordance with the judgment of the court; or\n(b) in so far as any enactment permits, substitute its own decision for the decision to which the claim relates.\n(Section 31 of the Supreme Court Act 19814 enables the High Court, subject to certain conditions, to substitute its own decision for the decision in question.)"
+   "words": "Court’s powers in respect of quashing orders\n54.19\n(1) This rule applies where the court makes a quashing order in respect of the decision to which the claim relates.\n(2) The court may –\n(a)\n(i) remit the matter to the decision-maker; and\n(ii) direct it to reconsider the matter and reach a decision in accordance with the judgment of the court; or\n(b) in so far as any enactment permits, substitute its own decision for the decision to which the claim relates.\n(Section 31 of the Supreme Court Act 19814 enables the High Court, subject to certain conditions, to substitute its own decision for the decision in question.)",
+   "name": "CPR 54.19",
+   "page": 10
   },
   {
    "ref": "CPR 54.20",
    "label": "54.20",
    "heading": "Transfer",
    "anchor": "54.20",
-   "words": "Transfer\n54.20 The court may\n(a) order a claim to continue as if it had not been started under this Section; and\n(b) where it does so, give directions about the future management of the claim.\n(Part 30 (transfer) applies to transfers to and from the Administrative Court)"
+   "words": "Transfer\n54.20 The court may\n(a) order a claim to continue as if it had not been started under this Section; and\n(b) where it does so, give directions about the future management of the claim.\n(Part 30 (transfer) applies to transfers to and from the Administrative Court)",
+   "name": "CPR 54.20",
+   "page": 10
   },
   {
    "ref": "CPR Part 54, II PLANNING COURT",
    "label": "",
    "heading": "II PLANNING COURT",
    "anchor": "II",
-   "words": "II PLANNING COURT"
+   "words": "II PLANNING COURT",
+   "name": "CPR Part 54, II PLANNING COURT",
+   "page": 11
   },
   {
    "ref": "CPR 54.21",
    "label": "54.21",
    "heading": "General",
    "anchor": "54.21",
-   "words": "General\n54.21\n(1) This Section applies to Planning Court claims. (2) In this Section, ‘Planning Court claim’ means a judicial review or statutory challenge which —\n(a) involves any of the following matters —\n(i) planning permission, other development consents, the enforcement of planning control and the enforcement of other statutory schemes;\n(ii) applications under the Transport and Works Act 1992;\n(iii) wayleaves;\n(iv) highways and other rights of way;\n(v) compulsory purchase orders;\n(vi) village greens;\n(vii) European Union environmental legislation and domestic transpositions, including assessments for development consents, habitats, waste and pollution control;\n(viii) national, regional or other planning policy documents, statutory or otherwise; or\n(ix) any other matter the judge appointed under rule 54.22(2) considers appropriate; and\n(b) has been issued or transferred to the Planning Court.\n(Part 30 (Transfer) applies to transfers to and from the Planning Court.)"
+   "words": "General\n54.21\n(1) This Section applies to Planning Court claims. (2) In this Section, ‘Planning Court claim’ means a judicial review or statutory challenge which —\n(a) involves any of the following matters —\n(i) planning permission, other development consents, the enforcement of planning control and the enforcement of other statutory schemes;\n(ii) applications under the Transport and Works Act 1992;\n(iii) wayleaves;\n(iv) highways and other rights of way;\n(v) compulsory purchase orders;\n(vi) village greens;\n(vii) European Union environmental legislation and domestic transpositions, including assessments for development consents, habitats, waste and pollution control;\n(viii) national, regional or other planning policy documents, statutory or otherwise; or\n(ix) any other matter the judge appointed under rule 54.22(2) considers appropriate; and\n(b) has been issued or transferred to the Planning Court.\n(Part 30 (Transfer) applies to transfers to and from the Planning Court.)",
+   "name": "CPR 54.21",
+   "page": 11
   },
   {
    "ref": "CPR 54.22",
    "label": "54.22",
    "heading": "Specialist list",
    "anchor": "54.22",
-   "words": "Specialist list\n54.22\n(1) The Planning Court claims form a specialist list.\n(2) A judge nominated by the President of the King’s Bench Division will be in charge of the Planning Court specialist list and will be known as the Planning Liaison Judge.\n(3) The President of the King’s Bench Division will be responsible for the nomination of specialist planning judges to deal with Planning Court claims which are significant within the meaning of Practice Direction 54D, and of other judges to deal with other Planning Court claims."
+   "words": "Specialist list\n54.22\n(1) The Planning Court claims form a specialist list.\n(2) A judge nominated by the President of the King’s Bench Division will be in charge of the Planning Court specialist list and will be known as the Planning Liaison Judge.\n(3) The President of the King’s Bench Division will be responsible for the nomination of specialist planning judges to deal with Planning Court claims which are significant within the meaning of Practice Direction 54D, and of other judges to deal with other Planning Court claims.",
+   "name": "CPR 54.22",
+   "page": 11
   },
   {
    "ref": "CPR 54.23",
    "label": "54.23",
    "heading": "Application of the Civil Procedure Rules",
    "anchor": "54.23",
-   "words": "Application of the Civil Procedure Rules\n54.23 These Rules and their practice directions will apply to Planning Court claims unless this section or a practice direction provides otherwise."
+   "words": "Application of the Civil Procedure Rules\n54.23 These Rules and their practice directions will apply to Planning Court claims unless this section or a practice direction provides otherwise.",
+   "name": "CPR 54.23",
+   "page": 11
   },
   {
    "ref": "CPR 54.24",
    "label": "54.24",
    "heading": "Further provision about Planning Court claims",
    "anchor": "54.24",
-   "words": "Further provision about Planning Court claims\n54.24 Practice Direction 54D makes further provision about Planning Court claims, in particular about the timescales for determining such claims."
+   "words": "Further provision about Planning Court claims\n54.24 Practice Direction 54D makes further provision about Planning Court claims, in particular about the timescales for determining such claims.",
+   "name": "CPR 54.24",
+   "page": 12
   },
   {
    "ref": "CPR Part 54, SECTION III – ENVIRONMENTAL REVIEW UNDER THE ENVIRONMENT ACT 2021",
    "label": "",
    "heading": "SECTION III – ENVIRONMENTAL REVIEW UNDER THE ENVIRONMENT ACT 2021",
    "anchor": "iii",
-   "words": "SECTION III – ENVIRONMENTAL REVIEW UNDER THE ENVIRONMENT ACT 2021"
+   "words": "SECTION III – ENVIRONMENTAL REVIEW UNDER THE ENVIRONMENT ACT 2021",
+   "name": "CPR Part 54, SECTION III – ENVIRONMENTAL REVIEW UNDER THE ENVIRONMENT ACT 2021",
+   "page": 12
   },
   {
    "ref": "CPR 54.25",
    "label": "54.25",
    "heading": "Scope and interpretation",
    "anchor": "sco",
-   "words": "Scope and interpretation\n54.25\n(1) This Section contains rules about environmental review.\n(2) In this Section—\n(a)“claim for environmental review” means a claim made by the Office for Environmental Protection (“OEP”) under section 38 of the Environment Act 2021(1);\n(b)“the environmental review procedure” means the Part 8 procedure as modified by this Section;\n(c)“interested party” means any person (other than the claimant and defendant) who is directly affected by the claim; and\n(d)“court” means the High Court."
+   "words": "Scope and interpretation\n54.25\n(1) This Section contains rules about environmental review.\n(2) In this Section—\n(a)“claim for environmental review” means a claim made by the Office for Environmental Protection (“OEP”) under section 38 of the Environment Act 2021(1);\n(b)“the environmental review procedure” means the Part 8 procedure as modified by this Section;\n(c)“interested party” means any person (other than the claimant and defendant) who is directly affected by the claim; and\n(d)“court” means the High Court.",
+   "name": "CPR 54.25",
+   "page": 12
   },
   {
    "ref": "CPR 54.26",
    "label": "54.26",
    "heading": "Who may exercise the powers of the High Court",
    "anchor": "who",
-   "words": "Who may exercise the powers of the High Court\n54.26\n(1) Rule 54.1A (excluding paragraph (3)(a) of the rule) applies to a claim for environmental review.\n(2) A claim for environmental review shall be assigned to the Planning Court."
+   "words": "Who may exercise the powers of the High Court\n54.26\n(1) Rule 54.1A (excluding paragraph (3)(a) of the rule) applies to a claim for environmental review.\n(2) A claim for environmental review shall be assigned to the Planning Court.",
+   "name": "CPR 54.26",
+   "page": 12
   },
   {
    "ref": "CPR 54.27",
    "label": "54.27",
    "heading": "When this Section must be used",
    "anchor": "whe",
-   "words": "When this Section must be used\n54.27\n(1) The environmental review procedure must be used where a claim for environmental review is made.\n(2) Practice Direction 54E applies to the environmental review procedure."
+   "words": "When this Section must be used\n54.27\n(1) The environmental review procedure must be used where a claim for environmental review is made.\n(2) Practice Direction 54E applies to the environmental review procedure.",
+   "name": "CPR 54.27",
+   "page": 12
   },
   {
    "ref": "CPR 54.28",
    "label": "54.28",
    "heading": "Time limit for filing claim form",
    "anchor": "tmi",
-   "words": "Time limit for filing claim form\n54.28\n(1) The claim form must be filed not later than 6 months from the date by which a response to a decision notice was required under section 36(3) of the Environment Act 2021.\n(2) The time limit in paragraph (1) may be extended, but only upon application to the court by the claimant and if the court is satisfied that it is reasonable to do so."
+   "words": "Time limit for filing claim form\n54.28\n(1) The claim form must be filed not later than 6 months from the date by which a response to a decision notice was required under section 36(3) of the Environment Act 2021.\n(2) The time limit in paragraph (1) may be extended, but only upon application to the court by the claimant and if the court is satisfied that it is reasonable to do so.",
+   "name": "CPR 54.28",
+   "page": 12
   },
   {
    "ref": "CPR 54.29",
    "label": "54.29",
    "heading": "Claim form",
    "anchor": "cla",
-   "words": "Claim form\n54.29\n(1) In addition to the matters set out in rule 8.2 (contents of the claim form) the claimant must also state—\n(a)the name of the public authority, the defendant, against whom the claim for environmental review is brought;\n(b)the name and address of any person the claimant considers to be an interested party; and\n(c)any remedy (including any interim remedy) sought by the claimant.\n(2) The claim form must be accompanied by the documents required by Practice Direction 54E."
+   "words": "Claim form\n54.29\n(1) In addition to the matters set out in rule 8.2 (contents of the claim form) the claimant must also state—\n(a)the name of the public authority, the defendant, against whom the claim for environmental review is brought;\n(b)the name and address of any person the claimant considers to be an interested party; and\n(c)any remedy (including any interim remedy) sought by the claimant.\n(2) The claim form must be accompanied by the documents required by Practice Direction 54E.",
+   "name": "CPR 54.29",
+   "page": 12
   },
   {
    "ref": "CPR 54.30",
    "label": "54.30",
    "heading": "Service of claim form",
    "anchor": "ser",
-   "words": "Service of claim form\n54.30\nThe claim form must be served on—\n(a)the defendant; and\n(b)unless the court otherwise directs, any person the claimant considers to be an interested party,\nwithin 7 days after the date of issue."
+   "words": "Service of claim form\n54.30\nThe claim form must be served on—\n(a)the defendant; and\n(b)unless the court otherwise directs, any person the claimant considers to be an interested party,\nwithin 7 days after the date of issue.",
+   "name": "CPR 54.30",
+   "page": 13
   },
   {
    "ref": "CPR 54.31",
    "label": "54.31",
    "heading": "Acknowledgment of service",
    "anchor": "ack",
-   "words": "Acknowledgment of service\n54.31\n(1) Any person served with the claim form who wishes to take part in the environmental review must file an acknowledgment of service in the relevant practice form in accordance with the following provisions of this rule.\n(2) Any acknowledgment of service must be—\n(a)filed not more than 35 days after service of the claim form; and\n(b)served on—\n(i)the claimant; and\n(ii)subject to any direction under rule 54.30(b), any other person named in the claim form,\nas soon as practicable and, in any event, not later than 7 days after it is filed.\n(3) The time limits under this rule may not be extended by agreement between the parties.\n(4) The acknowledgment of service—\n(a)must state the name and address of any person the person filing it considers to be an interested party; and\n(b)may include or be accompanied by an application for directions.\n(5) Rule 10.3(2) does not apply."
+   "words": "Acknowledgment of service\n54.31\n(1) Any person served with the claim form who wishes to take part in the environmental review must file an acknowledgment of service in the relevant practice form in accordance with the following provisions of this rule.\n(2) Any acknowledgment of service must be—\n(a)filed not more than 35 days after service of the claim form; and\n(b)served on—\n(i)the claimant; and\n(ii)subject to any direction under rule 54.30(b), any other person named in the claim form,\nas soon as practicable and, in any event, not later than 7 days after it is filed.\n(3) The time limits under this rule may not be extended by agreement between the parties.\n(4) The acknowledgment of service—\n(a)must state the name and address of any person the person filing it considers to be an interested party; and\n(b)may include or be accompanied by an application for directions.\n(5) Rule 10.3(2) does not apply.",
+   "name": "CPR 54.31",
+   "page": 13
   },
   {
    "ref": "CPR 54.32",
    "label": "54.32",
    "heading": "Detailed grounds and evidence",
    "anchor": "det",
-   "words": "Detailed grounds and evidence\n54.32\n(1) A defendant and any other person served with the claim form who wishes to contest the claim or support it on additional grounds must file and serve with the acknowledgement of service—\n(a)detailed grounds for contesting the claim or supporting it on additional grounds; and\n(b)any written evidence."
+   "words": "Detailed grounds and evidence\n54.32\n(1) A defendant and any other person served with the claim form who wishes to contest the claim or support it on additional grounds must file and serve with the acknowledgement of service—\n(a)detailed grounds for contesting the claim or supporting it on additional grounds; and\n(b)any written evidence.",
+   "name": "CPR 54.32",
+   "page": 13
   },
   {
    "ref": "CPR 54.33",
    "label": "54.33",
    "heading": "Failure to file acknowledgment of service",
    "anchor": "fai",
-   "words": "Failure to file acknowledgment of service\n54.33\n(1) Where a person served with the claim form has failed to file an acknowledgment of service in accordance with rule 54.31 or to comply with 54.32, they may not take part in the hearing of the claim unless the court allows them to do so and they comply with rule 54.31 or any other direction of the court regarding the filing and service of—\n(a)detailed grounds for contesting the claim or supporting it on additional grounds; and\n(b)any written evidence.\n(2) Where that person takes part in the hearing of the environmental review, the court may take their failure to file an acknowledgment of service into account when deciding whether an order as to costs should be made.\n(3) Rule 8.4 does not apply."
+   "words": "Failure to file acknowledgment of service\n54.33\n(1) Where a person served with the claim form has failed to file an acknowledgment of service in accordance with rule 54.31 or to comply with 54.32, they may not take part in the hearing of the claim unless the court allows them to do so and they comply with rule 54.31 or any other direction of the court regarding the filing and service of—\n(a)detailed grounds for contesting the claim or supporting it on additional grounds; and\n(b)any written evidence.\n(2) Where that person takes part in the hearing of the environmental review, the court may take their failure to file an acknowledgment of service into account when deciding whether an order as to costs should be made.\n(3) Rule 8.4 does not apply.",
+   "name": "CPR 54.33",
+   "page": 14
   },
   {
    "ref": "CPR 54.34",
    "label": "54.34",
    "heading": "Where claimant seeks to rely on additional grounds",
    "anchor": "where",
-   "words": "Where claimant seeks to rely on additional grounds\n54.34\nThe court’s permission is required if the claimant seeks to rely on grounds other than those set out in the original claim."
+   "words": "Where claimant seeks to rely on additional grounds\n54.34\nThe court’s permission is required if the claimant seeks to rely on grounds other than those set out in the original claim.",
+   "name": "CPR 54.34",
+   "page": 14
   },
   {
    "ref": "CPR 54.35",
    "label": "54.35",
    "heading": "Other procedural rules",
    "anchor": "oth",
-   "words": "Other procedural rules\n54.35\nRules 54.10 and 54.16 – 54.20 shall apply to the environmental review procedure, except that—\n(a)references to “permission to proceed” shall be disregarded; and\n(b)the reference in rule 54.19 to “the decision to which the claim relates” shall be read as referring to “the matter to which the claim relates.”. (1)"
+   "words": "Other procedural rules\n54.35\nRules 54.10 and 54.16 – 54.20 shall apply to the environmental review procedure, except that—\n(a)references to “permission to proceed” shall be disregarded; and\n(b)the reference in rule 54.19 to “the decision to which the claim relates” shall be read as referring to “the matter to which the claim relates.”. (1)",
+   "name": "CPR 54.35",
+   "page": 14
   },
   {
    "ref": "CPR Part 54, Footnotes",
    "label": "",
    "heading": "Footnotes",
    "anchor": "",
-   "words": "Footnotes\n1981 c.54. Back to text\n1990 c. 8. Back to text\n1981 c.54. Section 31 is amended by section 141 of the Tribunals, Courts and Enforcement Act 2007 (c. 15). Back to text"
+   "words": "Footnotes\n1981 c.54. Back to text\n1990 c. 8. Back to text\n1981 c.54. Section 31 is amended by section 141 of the Tribunals, Courts and Enforcement Act 2007 (c. 15). Back to text",
+   "name": "CPR Part 54, Footnotes",
+   "page": 14
   }
  ],
  "sha": "7c01df0300a3bff5a3fc586e2e8aec4e71b574af55d2d45d7b6294377633d25e",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 14,
+ "pdf_sha": "a62a01cacd32dea9a2564a499b1e38db3908cceb88b4cd232a332bdf33afc295"
 }

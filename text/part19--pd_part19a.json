@@ -10,37 +10,49 @@
    "label": "",
    "heading": "This Practice Direction supplements CPR Part 19",
    "anchor": "",
-   "words": "This Practice Direction supplements CPR Part 19\nContents of this Practice Direction\nTitle Number\nApplication of this practice direction Para. 1\nEarly intervention by the company Para. 2\nHearing of applications etc. Para. 3\nDiscontinuance of derivative claim Para. 4"
+   "words": "This Practice Direction supplements CPR Part 19\nContents of this Practice Direction\nTitle Number\nApplication of this practice direction Para. 1\nEarly intervention by the company Para. 2\nHearing of applications etc. Para. 3\nDiscontinuance of derivative claim Para. 4",
+   "name": "PD 19A, This Practice Direction supplements CPR Part 19",
+   "page": 1
   },
   {
    "ref": "PD 19A para 1",
    "label": "1",
    "heading": "Application of this practice direction",
    "anchor": "1",
-   "words": "Application of this practice direction\n1 This practice direction applies to derivative claims and applications for permission to continue or take over such claims within the scope of rule 19.14(1)"
+   "words": "Application of this practice direction\n1 This practice direction applies to derivative claims and applications for permission to continue or take over such claims within the scope of rule 19.14(1)",
+   "name": "PD 19A para 1",
+   "page": 1
   },
   {
    "ref": "PD 19A para 2",
    "label": "2",
    "heading": "Early intervention by the company",
    "anchor": "2",
-   "words": "Early intervention by the company\n2 The decision whether the claimant’s evidence discloses a prima facie case will normally be made without submissions from or (in the case of an oral hearing to reconsider such a decision reached pursuant to rule 19.15(9)) attendance by the company. If without invitation from the court the company volunteers a submission or attendance, the company will not normally be allowed any costs of that submission or attendance.\n(Sections 261, 262 and 264 of the Companies Act 2006 contain provisions about disclosing a prima facie case in applications to continue a derivative claim.)"
+   "words": "Early intervention by the company\n2 The decision whether the claimant’s evidence discloses a prima facie case will normally be made without submissions from or (in the case of an oral hearing to reconsider such a decision reached pursuant to rule 19.15(9)) attendance by the company. If without invitation from the court the company volunteers a submission or attendance, the company will not normally be allowed any costs of that submission or attendance.\n(Sections 261, 262 and 264 of the Companies Act 2006 contain provisions about disclosing a prima facie case in applications to continue a derivative claim.)",
+   "name": "PD 19A para 2",
+   "page": 1
   },
   {
    "ref": "PD 19A para 3",
    "label": "3",
    "heading": "Hearing of applications etc.",
    "anchor": "3",
-   "words": "Hearing of applications etc.\n3 (1) Where a permission application to which this practice direction applies is made in the High Court it will be assigned to an insolvency and Companies List of the Business and Property Division and decided by a High Court judge.\n(2) Where such an application is made in a county court it will be decided by a circuit judge."
+   "words": "Hearing of applications etc.\n3 (1) Where a permission application to which this practice direction applies is made in the High Court it will be assigned to an insolvency and Companies List of the Business and Property Division and decided by a High Court judge.\n(2) Where such an application is made in a county court it will be decided by a circuit judge.",
+   "name": "PD 19A para 3",
+   "page": 1
   },
   {
    "ref": "PD 19A para 4",
    "label": "4",
    "heading": "Discontinuance of derivative claim",
    "anchor": "4",
-   "words": "Discontinuance of derivative claim\n4 The order under rule 19.20 may be appropriate where any future proposal to discontinue or settle might not come to the attention of members who might have an interest in taking over the claim."
+   "words": "Discontinuance of derivative claim\n4 The order under rule 19.20 may be appropriate where any future proposal to discontinue or settle might not come to the attention of members who might have an interest in taking over the claim.",
+   "name": "PD 19A para 4",
+   "page": 2
   }
  ],
  "sha": "8802932d200e2da7512ebd7edd9381c555741600a45a74c9f6a572df1a42b325",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 2,
+ "pdf_sha": "444d9a8c3a285a784f0d582e8578ded655e5913909ac3e1ddec66b2ce1670071"
 }

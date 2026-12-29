@@ -1,0 +1,967 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/sched_rsc/rscorder115",
+ "slug": "sched_rsc--rscorder115",
+ "title": "RSC ORDER 115 – CONFISCATION AND FORFEITURE IN CONNECTION WITH CRIMINAL PROCEEDINGS",
+ "short": "RSC ORDER 115",
+ "updated": "30 January 2017",
+ "sections": [
+  {
+   "ref": "RSC ORDER 115, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "See also Practice Direction RSC O.115",
+   "name": "RSC ORDER 115, opening text",
+   "page": 1
+  },
+  {
+   "ref": "RSC ORDER 115, RSC ORDER 115 CONFISCATION AND FORFEITURE IN CONNECTION WITH CRIMINAL PROCEEDINGS",
+   "label": "",
+   "heading": "RSC ORDER 115 CONFISCATION AND FORFEITURE IN CONNECTION WITH CRIMINAL PROCEEDINGS",
+   "anchor": "",
+   "words": "RSC ORDER 115 CONFISCATION AND FORFEITURE IN CONNECTION WITH CRIMINAL PROCEEDINGS\nContents of this Order\nTitle Number\nI. Drug Trafficking Act 1994 and Criminal Justice (International Co-operation) Act 1990\nInterpretation Rule 1\nAssignment of proceedings Rule 2\nTitle of proceedings Rule 2A\nApplication for confiscation order Rule 2B\nApplication for restraint order or charging order Rule 3\nRestraint order and charging order Rule 4\nDischarge or variation of order Rule 5\nFurther application by prosecutor Rule 6\nRealisation of property Rule 7\nReceivers Rule 8\nCertificate of inadequacy Rule 9\nCertificate under section 16 Rule 9A\nCompensation Rule 10\nDisclosure of information Rule 11\nCompensation for, discharge and variation of confiscation order Rule 11A\nExercise of powers under sections 37 and 40 Rule 12\nApplication for registration Rule 13\nEvidence in support of application under section 37 Rule 14\nEvidence in support of application under section 40(1) Rule 15\nRegister of orders Rule 16\nNotice of registration Rule 17\nApplication to vary or set aside registration Rule 18\nEnforcement of order Rule 19\nVariation, satisfaction and discharge of registered order Rule 20\nRules to have effect subject to Orders in Council Rule 21\nCriminal Justice (International Co-operation) Act 1990: external forfeiture orders Rule 21A\nII. Part VI of the Criminal Justice Act 1988\nInterpretation Rule 22\nApplication of Part I of Order 115 Rule 23\nIII: Terrorism Act 2000\nInterpretation Rule 24\nAssignment of proceedings Rule 25\nApplication for restraint order and domestic freezing order certificate Rule 26\nRestraint order Rule 27\nDischarge or variation of a restraint order and a domestic freezing order certificate Rule 28\nCompensation in relation to a restraint order, domestic freezing order certificate or forfeiture order Rule 29\nApplication for registration of a British Islands order Rule 30\nEvidence in support of an application for registration of a British Islands order Rule 31\nRegister of all orders registered under the Act Rule 32\nNotice of registration of a British Islands order Rule 33\nApplication to vary or cancel registration of a British Islands order Rule 34\nEnforcement of a British Islands order Rule 35\nVariation and cancellation of registration of a British Islands order Rule 36\nGiving effect to an overseas freezing order – consideration by the court Rule 36A\nGiving effect to an overseas freezing order – registration Rule 36B\nNotice of registration of an overseas freezing order Rule 36C\nApplication to cancel the registration of, or vary, an overseas freezing order Rule 36D\nIV. International Criminal Court Act 2001: fines, forfeitures and reparation orders\nInterpretation Rule 37\nRegistration of ICC orders for enforcement Rule 38",
+   "name": "RSC ORDER 115, RSC ORDER 115 CONFISCATION AND FORFEITURE IN CONNECTION WITH CRIMINAL PROCEEDINGS",
+   "page": 1
+  },
+  {
+   "ref": "RSC ORDER 115, I. Drug Trafficking Act 19941 and Criminal Justice (International Co-operation) Act 19902",
+   "label": "",
+   "heading": "I. Drug Trafficking Act 19941 and Criminal Justice (International Co-operation) Act 19902",
+   "anchor": "backf0491",
+   "words": "I. Drug Trafficking Act 19941 and Criminal Justice (International Co-operation) Act 19902",
+   "name": "RSC ORDER 115, I. Drug Trafficking Act 19941 and Criminal Justice (International Co-operation) Act 19902",
+   "page": 3
+  },
+  {
+   "ref": "RSC ORDER 115, Interpretation",
+   "label": "",
+   "heading": "Interpretation",
+   "anchor": "",
+   "words": "Interpretation",
+   "name": "RSC ORDER 115, Interpretation",
+   "page": 3
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 1",
+   "label": "",
+   "heading": "Rule 1",
+   "anchor": "",
+   "words": "Rule 1\n(1) In this Part of this order, ‘The Act’ means the Drug Trafficking Act 1994 and a section referred to by number means the section so numbered in the Act.\n(2) Expressions used in this Part of this order which are used in the Act have the same meanings in this Part of this order as in the Act and include any extended meaning given by the Criminal Justice (Confiscation) (Northern Ireland) Order 1990.",
+   "name": "RSC ORDER 115, Rule 1",
+   "page": 3
+  },
+  {
+   "ref": "RSC ORDER 115, Assignment of proceedings",
+   "label": "",
+   "heading": "Assignment of proceedings",
+   "anchor": "",
+   "words": "Assignment of proceedings",
+   "name": "RSC ORDER 115, Assignment of proceedings",
+   "page": 3
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 2",
+   "label": "",
+   "heading": "Rule 2",
+   "anchor": "",
+   "words": "Rule 2\nSubject to rule 12, the jurisdiction of the High Court under the Act shall be exercised by a judge of the Business and Property Division or of the Queen’s Bench Division.",
+   "name": "RSC ORDER 115, Rule 2",
+   "page": 3
+  },
+  {
+   "ref": "RSC ORDER 115, Title of proceedings",
+   "label": "",
+   "heading": "Title of proceedings",
+   "anchor": "",
+   "words": "Title of proceedings",
+   "name": "RSC ORDER 115, Title of proceedings",
+   "page": 3
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 2A",
+   "label": "",
+   "heading": "Rule 2A",
+   "anchor": "",
+   "words": "Rule 2A\nAn application made in accordance with CPR Part 23, or a claim form issued in relation to proceedings under this Part of this order shall be entitled in the matter of the defendant, naming him, and in the matter of the Act, and all subsequent documents in the matter shall be so entitled.",
+   "name": "RSC ORDER 115, Rule 2A",
+   "page": 3
+  },
+  {
+   "ref": "RSC ORDER 115, Application for confiscation order",
+   "label": "",
+   "heading": "Application for confiscation order",
+   "anchor": "",
+   "words": "Application for confiscation order",
+   "name": "RSC ORDER 115, Application for confiscation order",
+   "page": 4
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 2B",
+   "label": "",
+   "heading": "Rule 2B",
+   "anchor": "",
+   "words": "Rule 2B\n(1) An application by the prosecutor for a confiscation order under section 19 shall be made in accordance with CPR Part 23 where there have been proceedings against the defendant in the High Court, and shall otherwise be made by the issue of a claim form.\n(2) The application shall be supported by a witness statement or affidavit giving full particulars of the following matters –\n(a) the grounds for believing that the defendant has died or absconded;\n(b) the date or approximate date on which the defendant died or absconded;\n(c) where the application is made under section 19(2), the offence or offences of which the defendant was convicted, and the date and place of conviction;\n(d) where the application is made under section 19(4), the proceedings which have been initiated against the defendant (including particulars of the offence and the date and place of institution of those proceedings); and\n(e) where the defendant is alleged to have absconded, the steps taken to contact him.\n(3) The prosecutor’s statement under section 11 shall be exhibited to the witness statement or affidavit and shall include the following particulars –\n(a) the name of the defendant;\n(b) the name of the person by whom the statement is given;\n(c) such information known to the prosecutor as is relevant to the determination whether the defendant has benefited from drug trafficking and to the assessment of the value of his proceeds of drug trafficking.\n(4) Unless the court otherwise orders, a witness statement or affidavit under paragraph (2) may contain statements of information and belief, with their sources and grounds.\n(5) The application and the witness statement or affidavit in support shall be served not less than 7 days before the date fixed for the hearing of the application on –\n(a) the defendant (or on the personal representatives of a deceased defendant);\n(b) any person who the prosecutor reasonably believes is likely to be affected by the making of a confiscation order; and\n(c) the receiver, where one has been appointed in the matter.",
+   "name": "RSC ORDER 115, Rule 2B",
+   "page": 4
+  },
+  {
+   "ref": "RSC ORDER 115, Application for restraint order or charging order",
+   "label": "",
+   "heading": "Application for restraint order or charging order",
+   "anchor": "",
+   "words": "Application for restraint order or charging order",
+   "name": "RSC ORDER 115, Application for restraint order or charging order",
+   "page": 4
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 3",
+   "label": "",
+   "heading": "Rule 3",
+   "anchor": "",
+   "words": "Rule 3\n(1) An application for a restraint order under section 26 or for a charging order under section 27 (to either of which may be joined an application for the appointment of a receiver) may be made by the prosecutor by the issue of a claim form notice of which need not be served on any other party.\n(2) An application under paragraph (1) shall be supported by a witness statement or affidavit, which shall –\n(a) give the grounds for the application; and\n(b) to the best of the witness’s ability, give full particulars of the realisable property in respect of which the order is sought and specify the person or persons holding such property.\n(3) Unless the court otherwise directs, a witness statement or affidavit under paragraph (2) may contain statements of information or belief with the sources and grounds thereof.",
+   "name": "RSC ORDER 115, Rule 3",
+   "page": 4
+  },
+  {
+   "ref": "RSC ORDER 115, Restraint order and charging order",
+   "label": "",
+   "heading": "Restraint order and charging order",
+   "anchor": "",
+   "words": "Restraint order and charging order",
+   "name": "RSC ORDER 115, Restraint order and charging order",
+   "page": 5
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 4",
+   "label": "",
+   "heading": "Rule 4",
+   "anchor": "",
+   "words": "Rule 4\n(1) A restraint order may be made subject to conditions and exceptions, including but not limited to conditions relating to the indemnifying of third parties against expenses incurred in complying with the order, and exceptions relating to living expenses and legal expenses of the defendant, but the prosecutor shall not be required to give an undertaking to abide by any order as to damages sustained by the defendant as a result of the restraint order.\n(2) Unless the court otherwise directs, a restraint order made where notice of it has not been served on any person shall have effect until a day which shall be fixed for the hearing where all parties may attend on the application and a charging order shall be an order to show cause, imposing the charge until such day.\n(3) Where a restraint order is made the prosecutor shall serve copies of the order and of the witness statement or affidavit in support on the defendant and on all other named persons restrained by the order and shall notify all other persons or bodies affected by the order of its terms.\n(4) Where a charging order is made the prosecutor shall serve copies of the order and of the witness statement or affidavit in support on the defendant and, where the property to which the order relates is held by another person, on that person and shall serve a copy of the order on such of the persons or bodies specified in CPR rule 73.7(7)(e) to (g) as shall be appropriate.",
+   "name": "RSC ORDER 115, Rule 4",
+   "page": 5
+  },
+  {
+   "ref": "RSC ORDER 115, Discharge or variation of order",
+   "label": "",
+   "heading": "Discharge or variation of order",
+   "anchor": "",
+   "words": "Discharge or variation of order",
+   "name": "RSC ORDER 115, Discharge or variation of order",
+   "page": 5
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 5",
+   "label": "",
+   "heading": "Rule 5",
+   "anchor": "",
+   "words": "Rule 5\n(1) Any person or body on whom a restraint order or a charging order is served or who is notified of such an order may make an application in accordance with CPR Part 23 to discharge or vary the order.\n(2) The application notice and any witness statement or affidavit in support shall be lodged with the court and served on the prosecutor and, where he is not the applicant, on the defendant, not less than two clear days before the date fixed for the hearing of the application.\n(3) Upon the court being notified that proceedings for the offences have been concluded or that the amount, payment of which is secured by a charging order has been paid into court, any restraint order or charging order, as the case may be, shall be discharged.\n(4) The court may also discharge a restraint order or a charging order upon receiving notice from the prosecutor that it is no longer appropriate for the restraint order or the charging order to remain in place.",
+   "name": "RSC ORDER 115, Rule 5",
+   "page": 5
+  },
+  {
+   "ref": "RSC ORDER 115, Further application by prosecutor",
+   "label": "",
+   "heading": "Further application by prosecutor",
+   "anchor": "",
+   "words": "Further application by prosecutor",
+   "name": "RSC ORDER 115, Further application by prosecutor",
+   "page": 6
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 6",
+   "label": "",
+   "heading": "Rule 6",
+   "anchor": "",
+   "words": "Rule 6\n(1) Where a restraint order or a charging order has been made the prosecutor may apply by an application in accordance with CPR Part 23 with notice or, where the case is one of urgency or the giving of notice would cause a reasonable apprehension of dissipation of assets, without notice –\n(a) to vary such order; or\n(b) for a restraint order or a charging order in respect of other realisable property; or\n(c) for the appointment of a receiver.\n(2) An application under paragraph (1) shall be supported by a witness statement or affidavit which, where the application is for a restraint order or a charging order, shall to the best of the witness’s ability give full particulars of the realisable property in respect of which the order is sought and specify the person or persons holding such property.\n(3) The application and witness statement or affidavit in support shall be lodged with the court and served on the defendant and, where one has been appointed in the matter, on the receiver, not less than two clear days before the date fixed for the hearing of the application.\n(4) Rule 4(3) and (4) shall apply to the service of restraint orders and charging orders respectively made under this rule on persons other than the defendant.",
+   "name": "RSC ORDER 115, Rule 6",
+   "page": 6
+  },
+  {
+   "ref": "RSC ORDER 115, Realisation of property",
+   "label": "",
+   "heading": "Realisation of property",
+   "anchor": "",
+   "words": "Realisation of property",
+   "name": "RSC ORDER 115, Realisation of property",
+   "page": 6
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 7",
+   "label": "",
+   "heading": "Rule 7",
+   "anchor": "",
+   "words": "Rule 7\n(1) An application by the prosecutor under section 29 shall, where there have been proceedings against the defendant in the High Court, be made by an application in accordance with CPR Part 23 and shall otherwise be made by the issue of a claim form.\n(2) The application notice or claim form, as the case may be, shall be served with the evidence in support not less than 7 days before the date fixed for the hearing of the application or claim on –\n(a) the defendant;\n(b) any person holding any interest in the realisable property to which the application relates; and\n(c) the receiver, where one has been appointed in the matter.\n(3) The application shall be supported by a witness statement or affidavit, which shall, to the best of the witness’s ability, give full particulars of the realisable property to which it relates and specify the person or persons holding such property, and a copy of the confiscation order, of any certificate issued by the Crown Court under section 5(2) and of any charging order made in the matter shall be exhibited to such witness statement or affidavit.\n(4) The Court may, on an application under section 29 –\n(a) exercise the power conferred by section 30(2) to direct the making of payments by a receiver;\n(b) give directions in respect of the property interests to which the application relates; and\n(c) make declarations in respect of those interests.",
+   "name": "RSC ORDER 115, Rule 7",
+   "page": 6
+  },
+  {
+   "ref": "RSC ORDER 115, Receivers",
+   "label": "",
+   "heading": "Receivers",
+   "anchor": "",
+   "words": "Receivers",
+   "name": "RSC ORDER 115, Receivers",
+   "page": 7
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 8",
+   "label": "",
+   "heading": "Rule 8",
+   "anchor": "",
+   "words": "Rule 8\n(1) Subject to the provisions of this rule, the provisions of CPR Part 69 shall apply where a receiver is appointed in pursuance of a charging order or under sections 26 or 29.\n(2) Where the receiver proposed to be appointed has been appointed receiver in other proceedings under the Act, it shall not be necessary for a witness statement or affidavit of fitness to be sworn or for the receiver to give security, unless the court otherwise orders.\n(3) Where a receiver has fully paid the amount payable under the confiscation order and any sums remain in his hands, he shall make an application to the court for directions in accordance with CPR Part 23, as to the distribution of such sums.\n(4) An application under paragraph (3) shall be served with any evidence in support not less than 7 days before the date fixed for the hearing of the application on –\n(a) the defendant; and\n(b) any other person who held property realised by the receiver.\n(5) A receiver may apply for an order to discharge him from his office by making an application in accordance with CPR Part 23, which shall be served, together with any evidence in support, on all persons affected by his appointment not less than 7 days before the day fixed for the hearing of the application.",
+   "name": "RSC ORDER 115, Rule 8",
+   "page": 7
+  },
+  {
+   "ref": "RSC ORDER 115, Certificate of inadequacy",
+   "label": "",
+   "heading": "Certificate of inadequacy",
+   "anchor": "",
+   "words": "Certificate of inadequacy",
+   "name": "RSC ORDER 115, Certificate of inadequacy",
+   "page": 7
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 9",
+   "label": "",
+   "heading": "Rule 9",
+   "anchor": "",
+   "words": "Rule 9\n(1) The defendant or a receiver appointed under section 26 or 29 or in pursuance of a charging order may apply in accordance with CPR Part 23 for a certificate under section 17(1).\n(2) An application under paragraph (1) shall be served with any supporting evidence not less than 7 days before the date fixed for the hearing of the application on the prosecutor and, as the case may be, on either the defendant or the receiver (where one has been appointed).",
+   "name": "RSC ORDER 115, Rule 9",
+   "page": 7
+  },
+  {
+   "ref": "RSC ORDER 115, Certificate under section 16",
+   "label": "",
+   "heading": "Certificate under section 16",
+   "anchor": "",
+   "words": "Certificate under section 16",
+   "name": "RSC ORDER 115, Certificate under section 16",
+   "page": 7
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 9A",
+   "label": "",
+   "heading": "Rule 9A",
+   "anchor": "",
+   "words": "Rule 9A\nAn application under section 16(2) (increase in realisable property) shall be served with any supporting evidence not less than 7 days before the date fixed for the hearing of the application on the defendant and, as the case may be, on either the prosecutor or (where one has been appointed in the matter) on the receiver.",
+   "name": "RSC ORDER 115, Rule 9A",
+   "page": 7
+  },
+  {
+   "ref": "RSC ORDER 115, Compensation",
+   "label": "",
+   "heading": "Compensation",
+   "anchor": "",
+   "words": "Compensation",
+   "name": "RSC ORDER 115, Compensation",
+   "page": 7
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 10",
+   "label": "",
+   "heading": "Rule 10",
+   "anchor": "",
+   "words": "Rule 10\nAn application for an order under section 18 shall be made in accordance with CPR Part 23, which shall be served, with any supporting evidence, on the person alleged to be in default and on the relevant authority under section 18(5) not less than 7 days before the date fixed for the hearing of the application.",
+   "name": "RSC ORDER 115, Rule 10",
+   "page": 8
+  },
+  {
+   "ref": "RSC ORDER 115, Disclosure of information",
+   "label": "",
+   "heading": "Disclosure of information",
+   "anchor": "",
+   "words": "Disclosure of information",
+   "name": "RSC ORDER 115, Disclosure of information",
+   "page": 8
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 11",
+   "label": "",
+   "heading": "Rule 11",
+   "anchor": "",
+   "words": "Rule 11\n(1) An application by the prosecutor under section 59 shall be made in accordance with CPR Part 23 and the application notice shall state the nature of the order sought and whether material sought to be disclosed is to be disclosed to a receiver appointed under section 26 or 29 or in pursuance of a charging order or to a person mentioned in section 59(8).\n(2) The application notice and witness statement or affidavit in support shall be served on the authorised Government Department in accordance with Order 77, rule 4 not less than 7 days before the date fixed for the hearing of the application.\n(3) The witness statement or affidavit in support of an application under paragraph (1) shall state the grounds for believing that the conditions in section 59(4) and, if appropriate, section 59(7) are fulfilled.",
+   "name": "RSC ORDER 115, Rule 11",
+   "page": 8
+  },
+  {
+   "ref": "RSC ORDER 115, Compensation for, discharge and variation of confiscation order",
+   "label": "",
+   "heading": "Compensation for, discharge and variation of confiscation order",
+   "anchor": "",
+   "words": "Compensation for, discharge and variation of confiscation order",
+   "name": "RSC ORDER 115, Compensation for, discharge and variation of confiscation order",
+   "page": 8
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 11A",
+   "label": "",
+   "heading": "Rule 11A",
+   "anchor": "",
+   "words": "Rule 11A\n(1) An application under section 21, 22 or 23 shall be made in accordance with CPR Part 23 which, together with any evidence in support, shall be lodged with the court and served on the prosecutor not less than 7 days before the day fixed for the hearing of the application.\n(2) Notice shall also be served on any receiver appointed in pursuance of a charging order or under section 26 or 29.\n(3) An application for an order under section 22 shall be supported by a witness statement or affidavit giving details of –\n(a) the confiscation order made under section 19(4);\n(b) the acquittal of the defendant;\n(c) the realisable property held by the defendant; and\n(d) the loss suffered by the applicant as a result of the confiscation order.\n(4) An application for an order under section 23 shall be supported by a witness statement or affidavit giving details of –\n(a) the confiscation order made under section 19(4);\n(b) the date on which the defendant ceased to be an absconder;\n(c) the date on which proceedings against the defendant were instituted and a summary of the steps taken in the proceedings since then; and\n(d) any indication given by the prosecutor that he does not intend to proceed against the defendant.\n(5) An application made under section 21 shall be supported by a witness statement or affidavit giving details of –\n(a) the confiscation order made under section 19(4);\n(b) the circumstances in which the defendant ceased to be an absconder; and\n(c) the amounts referred to in section 21(2).\n(6) Where an application is made for an order under section 23(3) or 24(2)(b), the witness statement or affidavit shall also include –\n(a) details of the realisable property to which the application relates; and\n(b) details of the loss suffered by the applicant as a result of the confiscation order.\n(7) Unless the court otherwise orders, a witness statement or affidavit under paragraphs (3) to (6) may contain statements of information and belief, with the sources and grounds thereof.",
+   "name": "RSC ORDER 115, Rule 11A",
+   "page": 8
+  },
+  {
+   "ref": "RSC ORDER 115, Exercise of powers under sections 37 and 40",
+   "label": "",
+   "heading": "Exercise of powers under sections 37 and 40",
+   "anchor": "",
+   "words": "Exercise of powers under sections 37 and 40",
+   "name": "RSC ORDER 115, Exercise of powers under sections 37 and 40",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 12",
+   "label": "",
+   "heading": "Rule 12",
+   "anchor": "",
+   "words": "Rule 12\nThe powers conferred on the High Court by sections 37 and 40 may be exercised by a judge or a Master of the Queen’s Bench Division.",
+   "name": "RSC ORDER 115, Rule 12",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Application for registration",
+   "label": "",
+   "heading": "Application for registration",
+   "anchor": "",
+   "words": "Application for registration",
+   "name": "RSC ORDER 115, Application for registration",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 13",
+   "label": "",
+   "heading": "Rule 13",
+   "anchor": "",
+   "words": "Rule 13\nAn application for registration of an order specified in an Order in Council made under section 37 or of an external confiscation order under section 40(1) must be made in accordance with CPR Part 23, and may be made without notice.",
+   "name": "RSC ORDER 115, Rule 13",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Evidence in support of application under section 37",
+   "label": "",
+   "heading": "Evidence in support of application under section 37",
+   "anchor": "",
+   "words": "Evidence in support of application under section 37",
+   "name": "RSC ORDER 115, Evidence in support of application under section 37",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 14",
+   "label": "",
+   "heading": "Rule 14",
+   "anchor": "",
+   "words": "Rule 14\nAn application for registration of an order specified in an Order in Council made under section 37 must be made in accordance with CPR Part 23, and be supported by a witness statement or affidavit –\n(i) exhibiting the order or a certified copy thereof; and\n(ii) stating, to the best of the witness’s knowledge, particulars of what property the person against whom the order was made holds in England and Wales, giving the source of the witness’s knowledge.",
+   "name": "RSC ORDER 115, Rule 14",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Evidence in support of application under section 40(1)",
+   "label": "",
+   "heading": "Evidence in support of application under section 40(1)",
+   "anchor": "",
+   "words": "Evidence in support of application under section 40(1)",
+   "name": "RSC ORDER 115, Evidence in support of application under section 40(1)",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 15",
+   "label": "",
+   "heading": "Rule 15",
+   "anchor": "",
+   "words": "Rule 15\n(1) An application for registration of an external confiscation order must be made in accordance with CPR Part 23, and be supported by a witness statement or affidavit –\n(a) exhibiting the order or a verified or certified or otherwise duly authenticated copy thereof and, where the order is not in the English language, a translation thereof into English certified by a notary public or authenticated by witness statement or affidavit; and\n(b) stating –\n(i) that the order is in force and is not subject to appeal;\n(ii) where the person against whom the order was made did not appear in the proceedings, that he received notice thereof in sufficient time to enable him to defend them;\n(iii) in the case of money, either that at the date of the application the sum payable under the order has not been paid or the amount which remains unpaid, as may be appropriate, or, in the case of other property, the property which has not been recovered; and\n(iv) to the best of the witness’s knowledge, particulars of what property the person against whom the order was made holds in England and Wales, giving the source of the witness’s knowledge.\n(2) Unless the court otherwise directs, a witness statement or affidavit for the purposes of this rule may contain statements of information or belief with the sources and grounds thereof.",
+   "name": "RSC ORDER 115, Rule 15",
+   "page": 9
+  },
+  {
+   "ref": "RSC ORDER 115, Register of orders",
+   "label": "",
+   "heading": "Register of orders",
+   "anchor": "",
+   "words": "Register of orders",
+   "name": "RSC ORDER 115, Register of orders",
+   "page": 10
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 16",
+   "label": "",
+   "heading": "Rule 16",
+   "anchor": "",
+   "words": "Rule 16\n(1) There will be kept in the Central Office at the Royal Courts of Justice in London under the direction of the Master of the Administrative Court a register of the orders registered under the Act.\n(2) There shall be included in such register particulars of any variation or setting aside of a registration and of any execution issued on a registered order.",
+   "name": "RSC ORDER 115, Rule 16",
+   "page": 10
+  },
+  {
+   "ref": "RSC ORDER 115, Notice of registration",
+   "label": "",
+   "heading": "Notice of registration",
+   "anchor": "",
+   "words": "Notice of registration",
+   "name": "RSC ORDER 115, Notice of registration",
+   "page": 10
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 17",
+   "label": "",
+   "heading": "Rule 17",
+   "anchor": "",
+   "words": "Rule 17\n(1) Notice of the registration of an order must be served on the person against whom it was obtained by delivering it to that person personally or by sending it to that person’s usual or last known address or place of business or in such other manner as the court may direct.\n(2) Permission is not required to serve such a notice out of the jurisdiction and CPR rules 6.40, 6.42 and 6.46 apply in relation to such a notice as they apply in relation to a claim form.",
+   "name": "RSC ORDER 115, Rule 17",
+   "page": 10
+  },
+  {
+   "ref": "RSC ORDER 115, Application to vary or set aside registration",
+   "label": "",
+   "heading": "Application to vary or set aside registration",
+   "anchor": "",
+   "words": "Application to vary or set aside registration",
+   "name": "RSC ORDER 115, Application to vary or set aside registration",
+   "page": 10
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 18",
+   "label": "",
+   "heading": "Rule 18",
+   "anchor": "",
+   "words": "Rule 18\nAn application made in accordance with CPR Part 23 by the person against whom an order was made to vary or set aside the registration of an order must be made to a judge and be supported by witness statement or affidavit.",
+   "name": "RSC ORDER 115, Rule 18",
+   "page": 10
+  },
+  {
+   "ref": "RSC ORDER 115, Enforcement of order",
+   "label": "",
+   "heading": "Enforcement of order",
+   "anchor": "",
+   "words": "Enforcement of order",
+   "name": "RSC ORDER 115, Enforcement of order",
+   "page": 10
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 19",
+   "label": "",
+   "heading": "Rule 19",
+   "anchor": "",
+   "words": "Rule 19\n(2) If an application is made under rule 18, an order shall not be enforced until after such application is determined.",
+   "name": "RSC ORDER 115, Rule 19",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Variation, satisfaction and discharge of registered order",
+   "label": "",
+   "heading": "Variation, satisfaction and discharge of registered order",
+   "anchor": "",
+   "words": "Variation, satisfaction and discharge of registered order",
+   "name": "RSC ORDER 115, Variation, satisfaction and discharge of registered order",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 20",
+   "label": "",
+   "heading": "Rule 20",
+   "anchor": "",
+   "words": "Rule 20\nUpon the court being notified by the applicant for registration that an order which has been registered has been varied, satisfied or discharged, particulars of the variation, satisfaction or discharge, as the case may be, shall be entered in the register.",
+   "name": "RSC ORDER 115, Rule 20",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Rules to have effect subject to Orders in Council",
+   "label": "",
+   "heading": "Rules to have effect subject to Orders in Council",
+   "anchor": "",
+   "words": "Rules to have effect subject to Orders in Council",
+   "name": "RSC ORDER 115, Rules to have effect subject to Orders in Council",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 21",
+   "label": "",
+   "heading": "Rule 21",
+   "anchor": "",
+   "words": "Rule 21\nRules 12 to 20 shall have effect subject to the provisions of the Order in Council made under section 37 or, as the case may be, of the Order in Council made under section 39.",
+   "name": "RSC ORDER 115, Rule 21",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Criminal Justice (International Co-operation) Act 1990: external forfeiture orders",
+   "label": "",
+   "heading": "Criminal Justice (International Co-operation) Act 1990: external forfeiture orders",
+   "anchor": "",
+   "words": "Criminal Justice (International Co-operation) Act 1990: external forfeiture orders",
+   "name": "RSC ORDER 115, Criminal Justice (International Co-operation) Act 1990: external forfeiture orders",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 21A",
+   "label": "",
+   "heading": "Rule 21A",
+   "anchor": "",
+   "words": "Rule 21A\nThe provisions of this Part of this order shall, with such modifications as are necessary and subject to the provisions of any Order in Council made under section 9 of the Criminal Justice (International Co-operation) Act 19903, apply to proceedings for the registration and enforcement of external forfeiture orders as they apply to such proceedings in relation to external confiscation orders.\nFor the purposes of this rule, an external forfeiture order is an order made by a court in a country or territory outside the United Kingdom which is enforceable in the United Kingdom by virtue of any such Order in Council.",
+   "name": "RSC ORDER 115, Rule 21A",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, II. Part VI of the Criminal Justice Act 19884",
+   "label": "",
+   "heading": "II. Part VI of the Criminal Justice Act 19884",
+   "anchor": "backf0494",
+   "words": "II. Part VI of the Criminal Justice Act 19884",
+   "name": "RSC ORDER 115, II. Part VI of the Criminal Justice Act 19884",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Interpretation [2]",
+   "label": "",
+   "heading": "Interpretation",
+   "anchor": "",
+   "words": "Interpretation",
+   "name": "RSC ORDER 115, Interpretation",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 22",
+   "label": "",
+   "heading": "Rule 22",
+   "anchor": "",
+   "words": "Rule 22\n(1) In this Part of this order, ‘the 1988 Act’ means the Criminal Justice Act 1988 and a section referred to by number means the section so numbered in that Act.\n(2) Expressions which are used in this Part of this order which are used in the 1988 Act have the same meanings in this Part of this order as in the 1988 Act and include any extended meaning given by the Criminal Justice (Confiscation) (Northern Ireland) Order 1990.",
+   "name": "RSC ORDER 115, Rule 22",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Application of Part I of Order 115",
+   "label": "",
+   "heading": "Application of Part I of Order 115",
+   "anchor": "",
+   "words": "Application of Part I of Order 115",
+   "name": "RSC ORDER 115, Application of Part I of Order 115",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 23",
+   "label": "",
+   "heading": "Rule 23",
+   "anchor": "",
+   "words": "Rule 23\nPart I of Order 115 (except rule 11) shall apply for the purposes of proceedings under Part VI of the 1988 Act with the necessary modifications and, in particular –\n(a) references to drug trafficking offences and to drug trafficking shall be construed as references to offences to which Part VI of the 1988 Act applies and to committing such an offence;\n(b) references to the Drug Trafficking Act 1994 shall be construed as references to the 1988 Act and references to sections 5(2), 26, 27, 29, 30(2), 17(1), 18, 18(5), 39 and 40 of the 1994 Act shall be construed as references to sections 73(6), 77, 78, 80, 81, 81(1), 83(1), 89, 89(5), 96 and 97 of the 1988 Act respectively;\n(c) rule 3(2) shall have effect as if the following sub-paragraphs were substituted for sub-paragraphs (a) and (b) –\n(a) state, as the case may be, either that proceedings have been instituted against the defendant for an offence to which Part VI of the 1988 Act applies (giving particulars of the offence) and that they have not been concluded or that, whether by the laying of an information or otherwise, a person is to be charged with such an offence;\n(b) state, as the case may be, either that a confiscation order has been made or the grounds for believing that such an order may be made;\n(d) rule 7 (3) shall have effect as if the words ‘certificate issued by a magistrates’ court or the Crown Court’ were substituted for the words ‘certificate issued by the Crown Court’;\n(e) rule 8 shall have effect as if the following paragraph were added at the end –\n(6) Where a receiver applies in accordance with CPR Part 23 for the variation of a confiscation order, the application notice shall be served, with any supporting evidence, on the defendant and any other person who may be affected by the making of an order under section 83 of the 1988 Act, not less than 7 days before the date fixed for the hearing of the application.\n(f) rule 11 shall apply with the necessary modifications where an application is made under section 93J of the 1988 Act for disclosure of information held by government departments.",
+   "name": "RSC ORDER 115, Rule 23",
+   "page": 11
+  },
+  {
+   "ref": "RSC ORDER 115, III: Terrorism Act 20005",
+   "label": "",
+   "heading": "III: Terrorism Act 20005",
+   "anchor": "backf0495",
+   "words": "III: Terrorism Act 20005",
+   "name": "RSC ORDER 115, III: Terrorism Act 20005",
+   "page": 12
+  },
+  {
+   "ref": "RSC ORDER 115, Interpretation [3]",
+   "label": "",
+   "heading": "Interpretation",
+   "anchor": "",
+   "words": "Interpretation",
+   "name": "RSC ORDER 115, Interpretation",
+   "page": 12
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 24",
+   "label": "",
+   "heading": "Rule 24",
+   "anchor": "",
+   "words": "Rule 24\nIn this Part of this order –\n(a) ‘the Act’ means the Terrorism Act 2000;\n(b) ‘Schedule 4’ means Schedule 4 to the Act;\n(c) ‘the prosecutor’ means the person with conduct of proceedings which have been instituted in England and Wales for an offence under any of sections 15 to 18 of the Act, or the person who the High Court is satisfied will have the conduct of any proceedings for such an offence;\n(d) ‘domestic freezing order certificate’ means a certificate made by the High Court under paragraph 11B of Schedule 4 in relation to property in a country other than the United Kingdom;\n(e) ‘overseas freezing order’ means an order made in accordance with paragraph 11D of Schedule 4 in relation to property in the United Kingdom;\n(f) ‘British Islands order’ means a Scottish order, a Northern Ireland order or an Islands order as defined in paragraph 12 of Schedule 4; and\n(g) other expressions used have the same meanings as they have in Schedule 4 to the Act.",
+   "name": "RSC ORDER 115, Rule 24",
+   "page": 12
+  },
+  {
+   "ref": "RSC ORDER 115, Assignment of proceedings [2]",
+   "label": "",
+   "heading": "Assignment of proceedings",
+   "anchor": "",
+   "words": "Assignment of proceedings",
+   "name": "RSC ORDER 115, Assignment of proceedings",
+   "page": 13
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 25",
+   "label": "",
+   "heading": "Rule 25",
+   "anchor": "",
+   "words": "Rule 25\n(1) Subject to paragraph (2), the jurisdiction of the High Court under the Act shall be exercised by a judge of the Queen’s Bench Division or of the Business and Property Division.\n(2) The jurisdiction conferred on the High Court by paragraph 13 of Schedule 4 may also be exercised by a Master of the Queen’s Bench Division.",
+   "name": "RSC ORDER 115, Rule 25",
+   "page": 13
+  },
+  {
+   "ref": "RSC ORDER 115, Application for restraint order and domestic freezing order certificate",
+   "label": "",
+   "heading": "Application for restraint order and domestic freezing order certificate",
+   "anchor": "",
+   "words": "Application for restraint order and domestic freezing order certificate",
+   "name": "RSC ORDER 115, Application for restraint order and domestic freezing order certificate",
+   "page": 13
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 26",
+   "label": "",
+   "heading": "Rule 26",
+   "anchor": "",
+   "words": "Rule 26\n(1) An application for a restraint order and, where relevant, a domestic freezing order certificate under paragraphs 5 and 11B of Schedule 4 may be made by the prosecutor by a claim form, which need not be served on any person.\n(2) An application under paragraph (1) shall be supported by a witness statement or affidavit, which shall –\n(a) state, as the case may be, either –\n(i) that proceedings have been instituted against a person for an offence under any of sections 15 to 18 of the Act and that they have not been concluded; or\n(ii) that a criminal investigation has been started in England and Wales with regard to such an offence,\nand in either case give details of the alleged or suspected offence and of the defendant’s involvement;\n(b) where proceedings have been instituted, state, as the case may be, that a forfeiture order has been made in the proceedings or the grounds for believing that such an order may be made;\n(ba) where proceedings have not been instituted –\n(i) indicate the state of progress of the investigation and when it is anticipated that a decision will be taken on whether to institute proceedings against the defendant;\n(ii) state the grounds for believing that a forfeiture order may be made in any proceedings against the defendant; and\n(iii) verify that the prosecutor is to have the conduct of any such proceedings;\n(c) to the best of the witness’s ability, give full particulars of the property in respect of which the restraint order and, where relevant, the domestic freezing order certificate is sought and specify the person or persons holding such property and any other persons having an interest in it.\n(2A) An applicant who seeks a domestic freezing order certificate must –\n(a) prepare a draft of the certificate in accordance with paragraph 11B of Schedule 4; and\n(b) attach it to the application for the restraint order under paragraph (1).\n(3) A claim form under paragraph (1) shall be entitled in the matter of the defendant, naming him, and in the matter of the Act, and all subsequent documents in the matter shall be so entitled.\n(4) Unless the court otherwise directs, a witness statement or affidavit under paragraph (2) may contain statements of information or belief with the sources and grounds thereof.",
+   "name": "RSC ORDER 115, Rule 26",
+   "page": 13
+  },
+  {
+   "ref": "RSC ORDER 115, Restraint order",
+   "label": "",
+   "heading": "Restraint order",
+   "anchor": "",
+   "words": "Restraint order",
+   "name": "RSC ORDER 115, Restraint order",
+   "page": 13
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 27",
+   "label": "",
+   "heading": "Rule 27",
+   "anchor": "",
+   "words": "Rule 27\n(1) A restraint order may be made subject to conditions and exceptions, including but not limited to conditions relating to the indemnifying of third parties against expenses incurred in complying with the order, and exceptions relating to living expenses and legal expenses of the defendant, but the prosecutor shall not be required to give an undertaking to abide by any order as to damages sustained by the defendant as a result of the restraint order.\n(2) Unless the court otherwise directs, a restraint order made without notice of the application for it being served on any person shall have effect until a day which shall be fixed for the hearing where all parties may attend on the application.\n(3) Where a restraint order is made the prosecutor shall serve copies of the order and unless the court otherwise orders, of the witness statement or affidavit in support on the defendant and on all other persons affected by the order.\n(4) Where a domestic freezing order certificate is made it must be served with the copies of the restraint order as provided for in paragraph (3).",
+   "name": "RSC ORDER 115, Rule 27",
+   "page": 14
+  },
+  {
+   "ref": "RSC ORDER 115, Discharge or variation of a restraint order and a domestic freezing order certificate",
+   "label": "",
+   "heading": "Discharge or variation of a restraint order and a domestic freezing order certificate",
+   "anchor": "",
+   "words": "Discharge or variation of a restraint order and a domestic freezing order certificate",
+   "name": "RSC ORDER 115, Discharge or variation of a restraint order and a domestic freezing order certificate",
+   "page": 14
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 28",
+   "label": "",
+   "heading": "Rule 28",
+   "anchor": "",
+   "words": "Rule 28\n(1) Subject to paragraph (2), an application to discharge or vary a restraint order shall be made in accordance with CPR Part 23.\n(2) Where the case is one of urgency, an application under this rule by the prosecutor may be made without notice.\n(3) The application and any witness statement or affidavit in support shall be lodged with the court and, where the application is made in accordance with CPR Part 23 the application notice shall be served on the following persons (other than the applicant) –\n(a) the prosecutor;\n(b) the defendant; and\n(c) all other persons restrained or otherwise affected by the restraint order;\nnot less than two clear days before the date fixed for the hearing of the application.\n(4) Where a restraint order has been made and has not been discharged, the prosecutor shall notify the court when proceedings for the offence have been concluded, and the court shall thereupon discharge the restraint order.\n(5) Where an order is made discharging or varying a restraint order, the applicant shall serve copies of the order of discharge or variation on all persons restrained by the earlier order and shall notify all other persons affected of the terms of the order of discharge or variation.\n(6) A reference in this rule to a restraint order also applies, where relevant, to a domestic freezing order certificate.\n(7) Where an order is made under paragraph (5) which discharges or varies a domestic freezing order certificate the applicant must notify the court or authority in accordance with paragraph 11C of Schedule 4.",
+   "name": "RSC ORDER 115, Rule 28",
+   "page": 14
+  },
+  {
+   "ref": "RSC ORDER 115, Compensation in relation to a restraint order, domestic freezing order certificate or forfeiture order",
+   "label": "",
+   "heading": "Compensation in relation to a restraint order, domestic freezing order certificate or forfeiture order",
+   "anchor": "",
+   "words": "Compensation in relation to a restraint order, domestic freezing order certificate or forfeiture order",
+   "name": "RSC ORDER 115, Compensation in relation to a restraint order, domestic freezing order certificate or forfeiture order",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 29",
+   "label": "",
+   "heading": "Rule 29",
+   "anchor": "",
+   "words": "Rule 29\nAn application for an order under paragraph 9 or 10 of Schedule 4 shall be made in accordance with CPR Part 23, and the application notice, shall be served, with any supporting evidence, on the person alleged to be in default and on the person or body by whom compensation, if ordered, will be payable under paragraph 9(6) or 10(4) not less than 7 days before the date fixed for the hearing of the application.",
+   "name": "RSC ORDER 115, Rule 29",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Application for registration of a British Islands order",
+   "label": "",
+   "heading": "Application for registration of a British Islands order",
+   "anchor": "",
+   "words": "Application for registration of a British Islands order",
+   "name": "RSC ORDER 115, Application for registration of a British Islands order",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 30",
+   "label": "",
+   "heading": "Rule 30",
+   "anchor": "",
+   "words": "Rule 30\nAn application for registration of a British Islands order under paragraph 13(4) of Schedule 4 must be made in accordance with CPR Part 23 and may be made without notice.",
+   "name": "RSC ORDER 115, Rule 30",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Evidence in support of an application for registration of a British Islands order",
+   "label": "",
+   "heading": "Evidence in support of an application for registration of a British Islands order",
+   "anchor": "",
+   "words": "Evidence in support of an application for registration of a British Islands order",
+   "name": "RSC ORDER 115, Evidence in support of an application for registration of a British Islands order",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 31",
+   "label": "",
+   "heading": "Rule 31",
+   "anchor": "",
+   "words": "Rule 31\n(1) An application for registration of a British Islands order must be supported by a witness statement or affidavit –\n(a) exhibiting the order or a certified copy thereof; and\n(b) which shall, to the best of the witness’s ability, give particulars of such property in respect of which the order was made as is in England and Wales, and specify the person or persons holding such property.\n(2) Unless the court otherwise directs, a witness statement or affidavit for the purposes of this rule may contain statements of information or belief with the sources and grounds thereof.",
+   "name": "RSC ORDER 115, Rule 31",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Register of all orders registered under the Act",
+   "label": "",
+   "heading": "Register of all orders registered under the Act",
+   "anchor": "",
+   "words": "Register of all orders registered under the Act",
+   "name": "RSC ORDER 115, Register of all orders registered under the Act",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 32",
+   "label": "",
+   "heading": "Rule 32",
+   "anchor": "",
+   "words": "Rule 32\n(1) There will be kept in the Central Office at the Royal Courts of Justice in London under the direction of the Master of the Administrative Court a register of the orders registered under the Act.\n(2) There shall be included in such register particulars of any variation or setting aside of a registration, and of any execution issued on a registered order.",
+   "name": "RSC ORDER 115, Rule 32",
+   "page": 15
+  },
+  {
+   "ref": "RSC ORDER 115, Notice of registration of a British Islands order",
+   "label": "",
+   "heading": "Notice of registration of a British Islands order",
+   "anchor": "",
+   "words": "Notice of registration of a British Islands order",
+   "name": "RSC ORDER 115, Notice of registration of a British Islands order",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 33",
+   "label": "",
+   "heading": "Rule 33",
+   "anchor": "",
+   "words": "Rule 33\n(1) Notice of the registration of a British Islands order must be served on the person or persons holding the property referred to in rule 31(1)(b) and any other persons appearing to have an interest in that property.\n(2) Permission is not required to serve such a notice out of the jurisdiction and CPR rules 6.40, 6.42 and 6.46 apply in relation to such a notice as they apply in relation to a claim form.",
+   "name": "RSC ORDER 115, Rule 33",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Application to vary or cancel registration of a British Islands order",
+   "label": "",
+   "heading": "Application to vary or cancel registration of a British Islands order",
+   "anchor": "",
+   "words": "Application to vary or cancel registration of a British Islands order",
+   "name": "RSC ORDER 115, Application to vary or cancel registration of a British Islands order",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 34",
+   "label": "",
+   "heading": "Rule 34",
+   "anchor": "",
+   "words": "Rule 34\nAn application to vary or cancel the registration of a British Islands order must be made to a judge in accordance with CPR Part 23 and be supported by a witness statement or affidavit.\nThis rule does not apply to a variation or cancellation under rule 36.",
+   "name": "RSC ORDER 115, Rule 34",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Enforcement of a British Islands order",
+   "label": "",
+   "heading": "Enforcement of a British Islands order",
+   "anchor": "",
+   "words": "Enforcement of a British Islands order",
+   "name": "RSC ORDER 115, Enforcement of a British Islands order",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 35",
+   "label": "",
+   "heading": "Rule 35",
+   "anchor": "",
+   "words": "Rule 35\n(2) If an application is made under rule 34, an order shall not be enforced until after such application is determined.\n(3) This rule does not apply to the taking of steps under paragraph 7 or 8 of Schedule 4, as applied by paragraph 13(6) of that Schedule.",
+   "name": "RSC ORDER 115, Rule 35",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Variation and cancellation of registration of a British Islands order",
+   "label": "",
+   "heading": "Variation and cancellation of registration of a British Islands order",
+   "anchor": "",
+   "words": "Variation and cancellation of registration of a British Islands order",
+   "name": "RSC ORDER 115, Variation and cancellation of registration of a British Islands order",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 36",
+   "label": "",
+   "heading": "Rule 36",
+   "anchor": "",
+   "words": "Rule 36\nIf effect has been given (whether in England or Wales or elsewhere) to a British Islands order, or if the order has been varied or discharged by the court by which it was made, the applicant for registration shall inform the court and –\n(a) if such effect has been given in respect of all the money or other property to which the order applies, or if the order has been discharged by the court by which it was made, registration of the order shall be cancelled;\n(b) if such effect has been given in respect of only part of the money or other property, or if the order has been varied by the court by which it was made, registration of the order shall be varied accordingly.",
+   "name": "RSC ORDER 115, Rule 36",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Giving effect to an overseas freezing order – consideration by the court",
+   "label": "",
+   "heading": "Giving effect to an overseas freezing order – consideration by the court",
+   "anchor": "",
+   "words": "Giving effect to an overseas freezing order – consideration by the court",
+   "name": "RSC ORDER 115, Giving effect to an overseas freezing order – consideration by the court",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 36A",
+   "label": "",
+   "heading": "Rule 36A",
+   "anchor": "",
+   "words": "Rule 36A\n(1) Save in exceptional circumstances the court will consider an overseas freezing order the next business day after receipt of a copy of that order from the Secretary of State.\n(2) In any event the court will consider the order within 5 business days of receipt of it.\n(3) The court will not make an order giving effect to an overseas freezing order unless it is satisfied that the Director of Public Prosecutions has had the opportunity to make representations to the court in writing or at a hearing.\n(4) ‘Business day’ has the same meaning as in CPR rule 6.2.",
+   "name": "RSC ORDER 115, Rule 36A",
+   "page": 16
+  },
+  {
+   "ref": "RSC ORDER 115, Giving effect to an overseas freezing order – registration",
+   "label": "",
+   "heading": "Giving effect to an overseas freezing order – registration",
+   "anchor": "",
+   "words": "Giving effect to an overseas freezing order – registration",
+   "name": "RSC ORDER 115, Giving effect to an overseas freezing order – registration",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 36B",
+   "label": "",
+   "heading": "Rule 36B",
+   "anchor": "",
+   "words": "Rule 36B\nWhere the court makes an order to give effect to an overseas freezing order the court will register that order in accordance with rule 32.",
+   "name": "RSC ORDER 115, Rule 36B",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Notice of registration of an overseas freezing order",
+   "label": "",
+   "heading": "Notice of registration of an overseas freezing order",
+   "anchor": "",
+   "words": "Notice of registration of an overseas freezing order",
+   "name": "RSC ORDER 115, Notice of registration of an overseas freezing order",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 36C",
+   "label": "",
+   "heading": "Rule 36C",
+   "anchor": "",
+   "words": "Rule 36C\nWhere the court gives effect to an overseas freezing order it will order the Director of Public Prosecutions to serve notice of registration of the order on any persons affected by it.",
+   "name": "RSC ORDER 115, Rule 36C",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Application to cancel the registration of, or vary, an overseas freezing order",
+   "label": "",
+   "heading": "Application to cancel the registration of, or vary, an overseas freezing order",
+   "anchor": "",
+   "words": "Application to cancel the registration of, or vary, an overseas freezing order",
+   "name": "RSC ORDER 115, Application to cancel the registration of, or vary, an overseas freezing order",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 36D",
+   "label": "",
+   "heading": "Rule 36D",
+   "anchor": "",
+   "words": "Rule 36D\nAn application under paragraph 11G(4) of Schedule 4 by the Director of Public Prosecutions or any person affected by an overseas freezing order must be made to the court in accordance with CPR Part 23.",
+   "name": "RSC ORDER 115, Rule 36D",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, IV. International Criminal Court Act 2001: fines, forfeitures and reparation orders",
+   "label": "",
+   "heading": "IV. International Criminal Court Act 2001: fines, forfeitures and reparation orders",
+   "anchor": "",
+   "words": "IV. International Criminal Court Act 2001: fines, forfeitures and reparation orders",
+   "name": "RSC ORDER 115, IV. International Criminal Court Act 2001: fines, forfeitures and reparation orders",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Interpretation [4]",
+   "label": "",
+   "heading": "Interpretation",
+   "anchor": "",
+   "words": "Interpretation",
+   "name": "RSC ORDER 115, Interpretation",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 37",
+   "label": "",
+   "heading": "Rule 37",
+   "anchor": "",
+   "words": "Rule 37\nIn this Part of this Order –\n(a) “the Act” means the International Criminal Court Act 20016;\n(b) “the ICC” means the International Criminal Court;\n(c) “an order of the ICC” means –\n(i) a fine or forfeiture ordered by the ICC; or\n(ii) an order by the ICC against a person convicted by the ICC specifying a reparation to, or in respect of, a victim.",
+   "name": "RSC ORDER 115, Rule 37",
+   "page": 17
+  },
+  {
+   "ref": "RSC ORDER 115, Registration of ICC orders for enforcement",
+   "label": "",
+   "heading": "Registration of ICC orders for enforcement",
+   "anchor": "",
+   "words": "Registration of ICC orders for enforcement",
+   "name": "RSC ORDER 115, Registration of ICC orders for enforcement",
+   "page": 18
+  },
+  {
+   "ref": "RSC ORDER 115, Rule 38",
+   "label": "",
+   "heading": "Rule 38",
+   "anchor": "",
+   "words": "Rule 38\n(1) An application to the High Court to register an order of the ICC for enforcement, or to vary or set aside the registration of an order, may be made to a judge or a Master of the Queen’s Bench Division.\n(2) Rule 13 and rules 15 to 20 in Part I of this Order shall, with such modifications as are necessary and subject to the provisions of any regulations made under section 49 of the Act, apply to the registration for enforcement of an order of the ICC as they apply to the registration of an external confiscation order.",
+   "name": "RSC ORDER 115, Rule 38",
+   "page": 18
+  },
+  {
+   "ref": "RSC ORDER 115 para 1",
+   "label": "1",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "Footnotes\n1. 1994 c.37.",
+   "name": "RSC ORDER 115 para 1",
+   "page": 18
+  },
+  {
+   "ref": "RSC ORDER 115 para 2",
+   "label": "2",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "2. 1990 c.5.",
+   "name": "RSC ORDER 115 para 2",
+   "page": 18
+  },
+  {
+   "ref": "RSC ORDER 115 para 3",
+   "label": "3",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "3. 1990 c.5.",
+   "name": "RSC ORDER 115 para 3",
+   "page": 18
+  },
+  {
+   "ref": "RSC ORDER 115 para 4",
+   "label": "4",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "4. 1988 c.33.",
+   "name": "RSC ORDER 115 para 4",
+   "page": 18
+  },
+  {
+   "ref": "RSC ORDER 115 para 5",
+   "label": "5",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "5. 2000 c.11.",
+   "name": "RSC ORDER 115 para 5",
+   "page": 18
+  },
+  {
+   "ref": "RSC ORDER 115 para 6",
+   "label": "6",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "6. 2001 c.17.",
+   "name": "RSC ORDER 115 para 6",
+   "page": 18
+  }
+ ],
+ "sha": "e186346019da2ccc5a8a1b3266a1bdaf51eb3e99244982cf200d80d8ecbcac27",
+ "captured": "29 December 2026",
+ "pages": 18,
+ "pdf_sha": "017cce6d74d7c254a86205880ce4181097e908211371808bd29c5f4da52695e8"
+}

@@ -10,219 +10,283 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Practice Direction\nTitle Number\nGENERAL 1\nDefinitions Para. 1.1\nScope Para. 1.2\nStarting proceedings Para. 1.3\nHeadings of documents Para. 1.5\nALLOCATION OF APPLICATIONS 2\nINTERIM REMEDIES 3\nApplications by the CMA 3.4\nAPPEALS 4\nPermission to appeal Para. 4.3\nAppellant’s notice Para. 4.4\nRespondent’s Notice Para. 4.7\nTranscripts at public expense Para. 4.10\nStay Para. 4.11\nAppeal court’s powers Para. 4.12\nHearing of appeals Para. 4.13"
+   "words": "Contents of this Practice Direction\nTitle Number\nGENERAL 1\nDefinitions Para. 1.1\nScope Para. 1.2\nStarting proceedings Para. 1.3\nHeadings of documents Para. 1.5\nALLOCATION OF APPLICATIONS 2\nINTERIM REMEDIES 3\nApplications by the CMA 3.4\nAPPEALS 4\nPermission to appeal Para. 4.3\nAppellant’s notice Para. 4.4\nRespondent’s Notice Para. 4.7\nTranscripts at public expense Para. 4.10\nStay Para. 4.11\nAppeal court’s powers Para. 4.12\nHearing of appeals Para. 4.13",
+   "name": "PD 49H, opening text",
+   "page": 1
   },
   {
    "ref": "PD 49H, 1) GENERAL",
    "label": "",
    "heading": "1) GENERAL",
    "anchor": "1",
-   "words": "1) GENERAL"
+   "words": "1) GENERAL",
+   "name": "PD 49H, 1) GENERAL",
+   "page": 1
   },
   {
    "ref": "PD 49H para 1.1",
    "label": "1.1",
    "heading": "Definitions",
    "anchor": "2",
-   "words": "Definitions\n1.1 In this Practice Direction—\n‘the 2024 Act’ means the Digital Markets, Competition and Consumers Act 2024;\n‘the 2015 Act’ means the Consumer Rights Act 2015;\n‘the CMA’ means the Competition and Markets Authority; and\n‘the direct enforcement procedure’ means the direct enforcement powers exercisable by the CMA under Chapter 4 of Part 3 of the 2024 Act."
+   "words": "Definitions\n1.1 In this Practice Direction—\n‘the 2024 Act’ means the Digital Markets, Competition and Consumers Act 2024;\n‘the 2015 Act’ means the Consumer Rights Act 2015;\n‘the CMA’ means the Competition and Markets Authority; and\n‘the direct enforcement procedure’ means the direct enforcement powers exercisable by the CMA under Chapter 4 of Part 3 of the 2024 Act.",
+   "name": "PD 49H para 1.1",
+   "page": 1
   },
   {
    "ref": "PD 49H para 1.2",
    "label": "1.2",
    "heading": "Scope",
    "anchor": "3",
-   "words": "Scope\n1.2 This Practice Direction applies to—\n(a) applications under Chapter 3 of Part 3 of the 2024 Act and paragraph 16A of Schedule 5 to the 2015 Act; and\n(b) appeals under section 202 of the 2024 Act and paragraph 16D of Schedule 5 to the 2015 Act against a notice issued by the CMA."
+   "words": "Scope\n1.2 This Practice Direction applies to—\n(a) applications under Chapter 3 of Part 3 of the 2024 Act and paragraph 16A of Schedule 5 to the 2015 Act; and\n(b) appeals under section 202 of the 2024 Act and paragraph 16D of Schedule 5 to the 2015 Act against a notice issued by the CMA.",
+   "name": "PD 49H para 1.2",
+   "page": 2
   },
   {
    "ref": "PD 49H para 1.3",
    "label": "1.3",
    "heading": "Starting proceedings",
    "anchor": "4",
-   "words": "Starting proceedings\n1.3 The applications referred to at paragraph 3.4 must be made using Form N244 in accordance with Part 23 and Part 25 as appropriate, subject to any modification of that procedure by this Practice Direction."
+   "words": "Starting proceedings\n1.3 The applications referred to at paragraph 3.4 must be made using Form N244 in accordance with Part 23 and Part 25 as appropriate, subject to any modification of that procedure by this Practice Direction.",
+   "name": "PD 49H para 1.3",
+   "page": 2
   },
   {
    "ref": "PD 49H para 1.4",
    "label": "1.4",
    "heading": "Starting proceedings",
    "anchor": "",
-   "words": "1.4 Save as above, proceedings to which this Practice Direction applies may be started by using a Part 7 or a Part 8 claim form as appropriate, subject to any modification of that procedure by this Practice Direction."
+   "words": "1.4 Save as above, proceedings to which this Practice Direction applies may be started by using a Part 7 or a Part 8 claim form as appropriate, subject to any modification of that procedure by this Practice Direction.",
+   "name": "PD 49H para 1.4",
+   "page": 2
   },
   {
    "ref": "PD 49H para 1.5",
    "label": "1.5",
    "heading": "Headings of documents",
    "anchor": "5",
-   "words": "Headings of documents\n1.5 The claim form and any application, affidavit, witness statement, notice or other document in proceedings to which this Practice Direction applies must be headed ‘In the matter of [the name of the respondent in question] and in the matter of [the relevant law]’, where ‘[the relevant law]’ means the 2024 Act or the 2015 Act, as the case may be."
+   "words": "Headings of documents\n1.5 The claim form and any application, affidavit, witness statement, notice or other document in proceedings to which this Practice Direction applies must be headed ‘In the matter of [the name of the respondent in question] and in the matter of [the relevant law]’, where ‘[the relevant law]’ means the 2024 Act or the 2015 Act, as the case may be.",
+   "name": "PD 49H para 1.5",
+   "page": 2
   },
   {
    "ref": "PD 49H para 2.1",
    "label": "2.1",
    "heading": "2) ALLOCATION OF APPLICATIONS",
    "anchor": "6",
-   "words": "2) ALLOCATION OF APPLICATIONS\n2.1 Applications under paragraph 1.2(a) to the High Court must be issued in the King’s Bench Division."
+   "words": "2) ALLOCATION OF APPLICATIONS\n2.1 Applications under paragraph 1.2(a) to the High Court must be issued in the King’s Bench Division.",
+   "name": "PD 49H para 2.1",
+   "page": 2
   },
   {
    "ref": "PD 49H para 2.2",
    "label": "2.2",
    "heading": "2) ALLOCATION OF APPLICATIONS",
    "anchor": "",
-   "words": "2.2 An application for an interim enforcement order under section 159 of the 2024 Act or an application for an interim online interface order under section 162 of the 2024 Act may be determined by a Master or District Judge unless otherwise ordered."
+   "words": "2.2 An application for an interim enforcement order under section 159 of the 2024 Act or an application for an interim online interface order under section 162 of the 2024 Act may be determined by a Master or District Judge unless otherwise ordered.",
+   "name": "PD 49H para 2.2",
+   "page": 2
   },
   {
    "ref": "PD 49H para 3.1",
    "label": "3.1",
    "heading": "3) INTERIM REMEDIES",
    "anchor": "7",
-   "words": "3) INTERIM REMEDIES\n3.1 Part 25 applies to applications for interim enforcement orders and interim online interface orders under sections 159 and 162 of the 2024 Act subject to paragraphs 3.2 to 3.6."
+   "words": "3) INTERIM REMEDIES\n3.1 Part 25 applies to applications for interim enforcement orders and interim online interface orders under sections 159 and 162 of the 2024 Act subject to paragraphs 3.2 to 3.6.",
+   "name": "PD 49H para 3.1",
+   "page": 2
   },
   {
    "ref": "PD 49H para 3.2",
    "label": "3.2",
    "heading": "3) INTERIM REMEDIES",
    "anchor": "",
-   "words": "3.2 The circumstances in which an interim enforcement order or an online interface order may be made are respectively set out in sections 159 and 162 of the 2024 Act."
+   "words": "3.2 The circumstances in which an interim enforcement order or an online interface order may be made are respectively set out in sections 159 and 162 of the 2024 Act.",
+   "name": "PD 49H para 3.2",
+   "page": 2
   },
   {
    "ref": "PD 49H para 3.3",
    "label": "3.3",
    "heading": "3) INTERIM REMEDIES",
    "anchor": "",
-   "words": "3.3 Rule 25.3(2) does not apply.\n(The circumstances in which the court may grant an interim enforcement order or an interim online interface order where no notice of an application has been given to the respondent are set out in sections 159(3) and 162(2) of the 2024 Act respectively.)"
+   "words": "3.3 Rule 25.3(2) does not apply.\n(The circumstances in which the court may grant an interim enforcement order or an interim online interface order where no notice of an application has been given to the respondent are set out in sections 159(3) and 162(2) of the 2024 Act respectively.)",
+   "name": "PD 49H para 3.3",
+   "page": 2
   },
   {
    "ref": "PD 49H para 3.4",
    "label": "3.4",
    "heading": "Applications by the CMA",
    "anchor": "8",
-   "words": "Applications by the CMA\n3.4 Paragraphs 3.5 to 3.6 apply to applications for an interim enforcement order or an online interface order made by the CMA without issuing a claim in circumstances where it intends to proceed under the direct enforcement procedure."
+   "words": "Applications by the CMA\n3.4 Paragraphs 3.5 to 3.6 apply to applications for an interim enforcement order or an online interface order made by the CMA without issuing a claim in circumstances where it intends to proceed under the direct enforcement procedure.",
+   "name": "PD 49H para 3.4",
+   "page": 3
   },
   {
    "ref": "PD 49H para 3.5",
    "label": "3.5",
    "heading": "Applications by the CMA",
    "anchor": "",
-   "words": "3.5 Rules 25.2(2) and (4) and 25.8(2) do not apply."
+   "words": "3.5 Rules 25.2(2) and (4) and 25.8(2) do not apply.",
+   "name": "PD 49H para 3.5",
+   "page": 3
   },
   {
    "ref": "PD 49H para 3.6",
    "label": "3.6",
    "heading": "Applications by the CMA",
    "anchor": "",
-   "words": "3.6 The evidence provided by the CMA in support of the application must include—\n(a) an indicative timetable setting out how the CMA intends to proceed, with reference to relevant parts of its rules and guidance under sections 210 and 212 of the 2024 Act respectively; and\n(b) the proposed return date on which the CMA will report to the court on the progress of the exercise of its direct enforcement powers."
+   "words": "3.6 The evidence provided by the CMA in support of the application must include—\n(a) an indicative timetable setting out how the CMA intends to proceed, with reference to relevant parts of its rules and guidance under sections 210 and 212 of the 2024 Act respectively; and\n(b) the proposed return date on which the CMA will report to the court on the progress of the exercise of its direct enforcement powers.",
+   "name": "PD 49H para 3.6",
+   "page": 3
   },
   {
    "ref": "PD 49H para 4.1",
    "label": "4.1",
    "heading": "4) APPEALS",
    "anchor": "9",
-   "words": "4) APPEALS\n4.1 Appeals under paragraph 1.2(b) must be issued in the King’s Bench Division."
+   "words": "4) APPEALS\n4.1 Appeals under paragraph 1.2(b) must be issued in the King’s Bench Division.",
+   "name": "PD 49H para 4.1",
+   "page": 3
   },
   {
    "ref": "PD 49H para 4.2",
    "label": "4.2",
    "heading": "4) APPEALS",
    "anchor": "",
-   "words": "4.2 Part 52 and Practice Direction 52D apply to appeals made under section 202 of the 2024 Act and paragraph 16D of Schedule 5 to the 2015 Act, subject to paragraphs 4.3 to 4.16."
+   "words": "4.2 Part 52 and Practice Direction 52D apply to appeals made under section 202 of the 2024 Act and paragraph 16D of Schedule 5 to the 2015 Act, subject to paragraphs 4.3 to 4.16.",
+   "name": "PD 49H para 4.2",
+   "page": 3
   },
   {
    "ref": "PD 49H para 4.3",
    "label": "4.3",
    "heading": "Permission to appeal",
    "anchor": "10",
-   "words": "Permission to appeal\n4.3 Rule 52.3 does not apply."
+   "words": "Permission to appeal\n4.3 Rule 52.3 does not apply.",
+   "name": "PD 49H para 4.3",
+   "page": 3
   },
   {
    "ref": "PD 49H para 4.4",
    "label": "4.4",
    "heading": "Appellant’s notice",
    "anchor": "11",
-   "words": "Appellant’s notice\n4.4 Rules 52.12(1) and (2) do not apply."
+   "words": "Appellant’s notice\n4.4 Rules 52.12(1) and (2) do not apply.",
+   "name": "PD 49H para 4.4",
+   "page": 3
   },
   {
    "ref": "PD 49H para 4.5",
    "label": "4.5",
    "heading": "Appellant’s notice",
    "anchor": "",
-   "words": "4.5 The appellant must file the appellant’s notice (Form N161) at the Kings Bench Division within the applicable time period set out in sections 202(6), (7) and (9) of the 2024 Act or paragraphs 16D(5) and (6) of Schedule 5 to the 2015 Act. The appellant’s notice must be accompanied by the appropriate fee."
+   "words": "4.5 The appellant must file the appellant’s notice (Form N161) at the Kings Bench Division within the applicable time period set out in sections 202(6), (7) and (9) of the 2024 Act or paragraphs 16D(5) and (6) of Schedule 5 to the 2015 Act. The appellant’s notice must be accompanied by the appropriate fee.",
+   "name": "PD 49H para 4.5",
+   "page": 3
   },
   {
    "ref": "PD 49H para 4.6",
    "label": "4.6",
    "heading": "Appellant’s notice",
    "anchor": "",
-   "words": "4.6 The following must be provided with the appellant’s notice—\n(a) a concise statement of the facts;\n(b) details of the decision, penalty or direction to which the appeal relates and a copy of the relevant notice in which that decision, penalty or direction is set out;\n(c) a summary of the applicable ground or grounds under sections 202(2) and (3) of the 2024 Act or paragraphs 16D(2) and (3) of Schedule 5 to the 2015 Act for contesting the decision, penalty or direction, identifying in particular—\n(i) the statutory provisions under which the appeal is brought;\n(ii) to what extent (if any) the appellant contends that the disputed decision, penalty or direction was based on an error of fact or was wrong in law;\n(iii) to what extent (if any) the appellant contends that the amount of any penalty or the nature of any direction is unreasonable; and\n(iv) to what extent (if any) the appellant contends that the disputed decision, penalty or direction was unreasonable or wrong for any other reason;\n(d) a succinct presentation of the arguments supporting each of the grounds of appeal, to be as brief as the issues allow and no more than 20 pages of double-spaced A4 paper in total;\n(e) a schedule listing the documents annexed to the appellant’s notice;\n(f) a copy of every document (or part of a document) upon which the appellant relies, including the written statements of all witnesses of fact and expert witnesses (if any); and\n(g) a statement identifying the evidence (whether witness statements or other documents annexed to the notice of appeal) the substance of which, so far as the appellant is aware, was not before the maker of the disputed decision penalty or direction."
+   "words": "4.6 The following must be provided with the appellant’s notice—\n(a) a concise statement of the facts;\n(b) details of the decision, penalty or direction to which the appeal relates and a copy of the relevant notice in which that decision, penalty or direction is set out;\n(c) a summary of the applicable ground or grounds under sections 202(2) and (3) of the 2024 Act or paragraphs 16D(2) and (3) of Schedule 5 to the 2015 Act for contesting the decision, penalty or direction, identifying in particular—\n(i) the statutory provisions under which the appeal is brought;\n(ii) to what extent (if any) the appellant contends that the disputed decision, penalty or direction was based on an error of fact or was wrong in law;\n(iii) to what extent (if any) the appellant contends that the amount of any penalty or the nature of any direction is unreasonable; and\n(iv) to what extent (if any) the appellant contends that the disputed decision, penalty or direction was unreasonable or wrong for any other reason;\n(d) a succinct presentation of the arguments supporting each of the grounds of appeal, to be as brief as the issues allow and no more than 20 pages of double-spaced A4 paper in total;\n(e) a schedule listing the documents annexed to the appellant’s notice;\n(f) a copy of every document (or part of a document) upon which the appellant relies, including the written statements of all witnesses of fact and expert witnesses (if any); and\n(g) a statement identifying the evidence (whether witness statements or other documents annexed to the notice of appeal) the substance of which, so far as the appellant is aware, was not before the maker of the disputed decision penalty or direction.",
+   "name": "PD 49H para 4.6",
+   "page": 3
   },
   {
    "ref": "PD 49H para 4.7",
    "label": "4.7",
    "heading": "Respondent’s notice",
    "anchor": "12",
-   "words": "Respondent’s notice\n4.7 Rule 52.13 does not apply."
+   "words": "Respondent’s notice\n4.7 Rule 52.13 does not apply.",
+   "name": "PD 49H para 4.7",
+   "page": 4
   },
   {
    "ref": "PD 49H para 4.8",
    "label": "4.8",
    "heading": "Respondent’s notice",
    "anchor": "",
-   "words": "4.8 The respondent must—\n(a) unless the court orders otherwise, file the respondent’s notice at the appeal court within 21 days of service of the appellant’s notice; and\n(b) serve the respondent’s notice on the appellant and any other respondent as soon as practicable, and in any event not later than 7 days after it is filed."
+   "words": "4.8 The respondent must—\n(a) unless the court orders otherwise, file the respondent’s notice at the appeal court within 21 days of service of the appellant’s notice; and\n(b) serve the respondent’s notice on the appellant and any other respondent as soon as practicable, and in any event not later than 7 days after it is filed.",
+   "name": "PD 49H para 4.8",
+   "page": 4
   },
   {
    "ref": "PD 49H para 4.9",
    "label": "4.9",
    "heading": "Respondent’s notice",
    "anchor": "",
-   "words": "4.9 The following must be provided with the respondent’s notice—\n(a) a succinct presentation of the arguments of fact and law upon which the respondent will rely;\n(b) details of any objection to the admission of evidence put forward by the appellant;\n(c) a schedule listing the documents annexed to the response;\n(d) a statement identifying the evidence (whether witness statements or other documents annexed to the response) the substance of which, so far as the respondent is aware, was not referred to in the disputed decision, penalty or direction, or disclosed to the appellant before that decision, penalty or direction, was made; and\n(e) as far as practicable, a copy of every document (or part of a document) upon which the respondent relies including the written statements of all witnesses of fact and expert witnesses, if any, but excluding any document (or part of a document) annexed to appellant’s notice."
+   "words": "4.9 The following must be provided with the respondent’s notice—\n(a) a succinct presentation of the arguments of fact and law upon which the respondent will rely;\n(b) details of any objection to the admission of evidence put forward by the appellant;\n(c) a schedule listing the documents annexed to the response;\n(d) a statement identifying the evidence (whether witness statements or other documents annexed to the response) the substance of which, so far as the respondent is aware, was not referred to in the disputed decision, penalty or direction, or disclosed to the appellant before that decision, penalty or direction, was made; and\n(e) as far as practicable, a copy of every document (or part of a document) upon which the respondent relies including the written statements of all witnesses of fact and expert witnesses, if any, but excluding any document (or part of a document) annexed to appellant’s notice.",
+   "name": "PD 49H para 4.9",
+   "page": 4
   },
   {
    "ref": "PD 49H para 4.10",
    "label": "4.10",
    "heading": "Transcripts at public expense",
    "anchor": "13",
-   "words": "Transcripts at public expense\n4.10 Rule 52.14 does not apply. (Where an oral hearing is held by the CMA during the direct enforcement procedure, a transcript will be obtained by the CMA and made available to the respondent in accordance with guidance published under section 212 of the 2024 Act.)"
+   "words": "Transcripts at public expense\n4.10 Rule 52.14 does not apply. (Where an oral hearing is held by the CMA during the direct enforcement procedure, a transcript will be obtained by the CMA and made available to the respondent in accordance with guidance published under section 212 of the 2024 Act.)",
+   "name": "PD 49H para 4.10",
+   "page": 4
   },
   {
    "ref": "PD 49H para 4.11",
    "label": "4.11",
    "heading": "Stay",
    "anchor": "14",
-   "words": "Stay\n4.11 Rule 52.16 does not apply to appeals to which section 202(8) of the 2024 Act and paragraph 16D(7) of Schedule 5 to the 2015 Act apply."
+   "words": "Stay\n4.11 Rule 52.16 does not apply to appeals to which section 202(8) of the 2024 Act and paragraph 16D(7) of Schedule 5 to the 2015 Act apply.",
+   "name": "PD 49H para 4.11",
+   "page": 5
   },
   {
    "ref": "PD 49H para 4.12",
    "label": "4.12",
    "heading": "Appeal court’s powers",
    "anchor": "15",
-   "words": "Appeal court’s powers\n4.12 Rules 52.20(2)(a) to (d) do not apply.\n(The relevant appeal court’s powers are set out in section 202(4) of the 2024 Act and paragraph 16D(4) of Schedule 5 to the 2015 Act.)"
+   "words": "Appeal court’s powers\n4.12 Rules 52.20(2)(a) to (d) do not apply.\n(The relevant appeal court’s powers are set out in section 202(4) of the 2024 Act and paragraph 16D(4) of Schedule 5 to the 2015 Act.)",
+   "name": "PD 49H para 4.12",
+   "page": 5
   },
   {
    "ref": "PD 49H para 4.13",
    "label": "4.13",
    "heading": "Hearing of appeals",
    "anchor": "16",
-   "words": "Hearing of appeals\n4.13 Rules 52.21(1) to (3) do not apply.\n(The grounds on which an appeal court may allow an appeal are set out in sections 202(2) and (3) of the 2024 Act and paragraphs 16D(2) and (3) of Schedule 5 to the 2015 Act)."
+   "words": "Hearing of appeals\n4.13 Rules 52.21(1) to (3) do not apply.\n(The grounds on which an appeal court may allow an appeal are set out in sections 202(2) and (3) of the 2024 Act and paragraphs 16D(2) and (3) of Schedule 5 to the 2015 Act).",
+   "name": "PD 49H para 4.13",
+   "page": 5
   },
   {
    "ref": "PD 49H para 4.14",
    "label": "4.14",
    "heading": "Hearing of appeals",
    "anchor": "",
-   "words": "4.14 The appeal court may give directions for a case management conference or pre-hearing review to be held where it considers it necessary or desirable. At such a hearing or otherwise, the court may give directions as to—\n(a) the provision by the parties of statements of agreed matters;\n(b) the issues on which it requires evidence, and the admission or exclusion from the proceedings of particular evidence;\n(c) the nature of the evidence which it requires to decide those issues;\n(d) whether the parties are permitted to provide expert evidence;\n(e) any limit on the number of witnesses whose evidence a party may put forward, whether in relation to a particular issue or generally;\n(f) the way in which evidence is to be placed before the appeal court; and\n(g) the provision of skeleton arguments and bundles."
+   "words": "4.14 The appeal court may give directions for a case management conference or pre-hearing review to be held where it considers it necessary or desirable. At such a hearing or otherwise, the court may give directions as to—\n(a) the provision by the parties of statements of agreed matters;\n(b) the issues on which it requires evidence, and the admission or exclusion from the proceedings of particular evidence;\n(c) the nature of the evidence which it requires to decide those issues;\n(d) whether the parties are permitted to provide expert evidence;\n(e) any limit on the number of witnesses whose evidence a party may put forward, whether in relation to a particular issue or generally;\n(f) the way in which evidence is to be placed before the appeal court; and\n(g) the provision of skeleton arguments and bundles.",
+   "name": "PD 49H para 4.14",
+   "page": 5
   },
   {
    "ref": "PD 49H para 4.15",
    "label": "4.15",
    "heading": "Hearing of appeals",
    "anchor": "",
-   "words": "4.15 In deciding whether to admit or exclude evidence, the appeal court shall have regard to whether it would be just and proportionate to admit or exclude the evidence, including by reference to the following factors—\n(a) the statutory provision under which the appeal is brought and the applicable standard of review being applied by the appeal court;\n(b) the prejudice that may be suffered by one or more parties if the evidence is admitted or excluded; and\n(c) whether the evidence is necessary for the appeal court to determine the case."
+   "words": "4.15 In deciding whether to admit or exclude evidence, the appeal court shall have regard to whether it would be just and proportionate to admit or exclude the evidence, including by reference to the following factors—\n(a) the statutory provision under which the appeal is brought and the applicable standard of review being applied by the appeal court;\n(b) the prejudice that may be suffered by one or more parties if the evidence is admitted or excluded; and\n(c) whether the evidence is necessary for the appeal court to determine the case.",
+   "name": "PD 49H para 4.15",
+   "page": 5
   },
   {
    "ref": "PD 49H para 4.16",
    "label": "4.16",
    "heading": "Hearing of appeals",
    "anchor": "",
-   "words": "4.16 In deciding whether to admit or exclude evidence, the substance of which was not available to the respondent before the disputed decision was taken, in addition to the factors above, the appeal court shall have regard to the reason why the party seeking to adduce the evidence had not made it available to the respondent at that time."
+   "words": "4.16 In deciding whether to admit or exclude evidence, the substance of which was not available to the respondent before the disputed decision was taken, in addition to the factors above, the appeal court shall have regard to the reason why the party seeking to adduce the evidence had not made it available to the respondent at that time.",
+   "name": "PD 49H para 4.16",
+   "page": 5
   }
  ],
  "sha": "9c4485616c254245ba0e13c1dc8da116f26436ba7467925471401d9cb0ce3334",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 5,
+ "pdf_sha": "ac78a0c64b526bf9220a0b4a93b73f78194358f77c955c89b73d4e1e54de2d84"
 }

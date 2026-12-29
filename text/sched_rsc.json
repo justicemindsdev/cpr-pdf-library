@@ -1,0 +1,22 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/sched_rsc",
+ "slug": "sched_rsc",
+ "title": "CPR – RSC Rules – Schedule 1",
+ "short": "CPR",
+ "updated": "30 January 2017",
+ "sections": [
+  {
+   "ref": "CPR, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Web Version\nRSC Order 54 Applications for Writ of Habeas Corpus\nRSC Order 54 Practice Direction\nRSC Order 79 Criminal Proceedings\nRSC Order 79 Practice Direction\nRSC Order 109 The Administration of Justice Act 1960\nRSC Order 115 Confiscation and Forfeiture in Connection With Criminal Proceedings\nRSC Order 115 Practice Direction",
+   "name": "CPR, opening text",
+   "page": 1
+  }
+ ],
+ "sha": "b1a2af576357c692a25a17cabf892f0677ac9bf2bf3ff966454c5c56ebbe1728",
+ "captured": "29 December 2026",
+ "pages": 1,
+ "pdf_sha": "6a9ff45681878bcd614ed60a13ba7cdf82a68640e36ab77c3d5227d9a63476da"
+}

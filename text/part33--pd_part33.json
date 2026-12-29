@@ -10,23 +10,31 @@
    "label": "1",
    "heading": "This Practice Direction supplements CPR Part 33",
    "anchor": "",
-   "words": "This Practice Direction supplements CPR Part 33\n1 Section 16(3A) of the Civil Evidence Act 1995 (c. 38.) (as amended) provides that transitional provisions for the application of the provisions of the Civil Evidence Act 1995 to proceedings begun before 31 January 1997 may be made by practice direction."
+   "words": "This Practice Direction supplements CPR Part 33\n1 Section 16(3A) of the Civil Evidence Act 1995 (c. 38.) (as amended) provides that transitional provisions for the application of the provisions of the Civil Evidence Act 1995 to proceedings begun before 31 January 1997 may be made by practice direction.",
+   "name": "PD 33 para 1",
+   "page": 1
   },
   {
    "ref": "PD 33 para 2",
    "label": "2",
    "heading": "This Practice Direction supplements CPR Part 33",
    "anchor": "",
-   "words": "2 Except as provided for by paragraph 3, the provisions of the Civil Evidence Act 1995 apply to claims commenced before 31 January 1997."
+   "words": "2 Except as provided for by paragraph 3, the provisions of the Civil Evidence Act 1995 apply to claims commenced before 31 January 1997.",
+   "name": "PD 33 para 2",
+   "page": 1
   },
   {
    "ref": "PD 33 para 3",
    "label": "3",
    "heading": "This Practice Direction supplements CPR Part 33",
    "anchor": "",
-   "words": "3 The provisions of the Civil Evidence Act 1995 do not apply to claims commenced before 31 January 1997 if, before 26 April 1999:\n(a) directions were given, or orders were made, as to the evidence to be given at the trial or hearing; or\n(b) the trial or hearing had begun."
+   "words": "3 The provisions of the Civil Evidence Act 1995 do not apply to claims commenced before 31 January 1997 if, before 26 April 1999:\n(a) directions were given, or orders were made, as to the evidence to be given at the trial or hearing; or\n(b) the trial or hearing had begun.",
+   "name": "PD 33 para 3",
+   "page": 1
   }
  ],
  "sha": "799c713ba111fdb06e7a2c496b7ce570fd75648d8a5201d01cbdaaca8caf3748",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 1,
+ "pdf_sha": "6cb003e7b21fddd3f846ae626b238901f4defaf65e7eec26b2be5c0c9a7d8c1e"
 }

@@ -10,79 +10,103 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nScope and interpretation Rule 75.1\nThe centre Rule 75.2\nRequest for registration Rule 75.3\nElectronic delivery of documents Rule 75.4\nFunctions of court officer Rule 75.5\nReview of decision of court officer Rule 75.5A\nEnforcement of orders Rule 75.6\nLocal authority warrant of control Rule 75.7\nRevocation of order Rule 75.8\nApplications for enforcement Rule 75.9"
+   "words": "Contents of this Part\nTitle Number\nScope and interpretation Rule 75.1\nThe centre Rule 75.2\nRequest for registration Rule 75.3\nElectronic delivery of documents Rule 75.4\nFunctions of court officer Rule 75.5\nReview of decision of court officer Rule 75.5A\nEnforcement of orders Rule 75.6\nLocal authority warrant of control Rule 75.7\nRevocation of order Rule 75.8\nApplications for enforcement Rule 75.9",
+   "name": "CPR Part 75, opening text",
+   "page": 1
   },
   {
    "ref": "CPR 75.1",
    "label": "75.1",
    "heading": "Scope and interpretation",
    "anchor": "",
-   "words": "Scope and interpretation\n75.1\n(1) Practice Direction 75 –\n(a) sets out the proceedings to which this Part applies; and\n(b) may apply this Part with modifications in relation to any particular category of those proceedings.\n(Rule 21.1(1)(c)(i) provides that Part 21 (children and protected parties) does not apply to proceedings under this Part where one of the parties is a child.)\n(2) In this Part –\n(a) ‘the Centre’ means the Traffic Enforcement Centre established under the direction of the Lord Chancellor;\n(a1) ‘enforcement agent’ has the meaning given in paragraph 2(1) of Schedule 12 to the Tribunals, Courts and Enforcement Act 2007(1);\n(a2) ‘local authority warrant of control’ means a warrant of control issued by a local authority under article 5 of the 1993 Order;\n(b) ‘no relevant return to the warrant’ means that –\n(i) the enforcement agent has been unable to take control of goods because the enforcement agent has been denied access to premises occupied by the defendant or because the goods have been removed from those premises;\n(ii) any goods seized under a local authority warrant of control are insufficient to satisfy the debt and the cost of enforcement; or\n(iii) the goods are insufficient to cover the cost of their removal and sale;\n(ba) ‘notice of enforcement’ has the meaning given in regulation 2 of the Taking Control of Goods Regulations 2013(1 (opens in a new tab));\n(bb) ‘order for recovery’ means an order drawn up by the authority under rule 75.3(4) on receipt from the court of the registered request under rule 75.3(3);\n(c) ‘the 1993 Order’ means the Enforcement of Road Traffic Debts Order 1993;\n(d) ‘relevant period’, in relation to any particular case, means –\n(i) the period allowed for serving a statutory declaration or witness statement under any enactment which applies to that case; or\n(ii) where an enactment permits the court to extend that period, the period as extended;\n(e) ‘specified debts’ means the debts specified in article 2 of the 1993 Order or treated as so specified by any other enactment; and\n(f) ‘the authority’, ‘notice of the amount due’, ‘order’ and ‘the respondent’ have the meaning given by Practice Direction 75."
+   "words": "Scope and interpretation\n75.1\n(1) Practice Direction 75 –\n(a) sets out the proceedings to which this Part applies; and\n(b) may apply this Part with modifications in relation to any particular category of those proceedings.\n(Rule 21.1(1)(c)(i) provides that Part 21 (children and protected parties) does not apply to proceedings under this Part where one of the parties is a child.)\n(2) In this Part –\n(a) ‘the Centre’ means the Traffic Enforcement Centre established under the direction of the Lord Chancellor;\n(a1) ‘enforcement agent’ has the meaning given in paragraph 2(1) of Schedule 12 to the Tribunals, Courts and Enforcement Act 2007(1);\n(a2) ‘local authority warrant of control’ means a warrant of control issued by a local authority under article 5 of the 1993 Order;\n(b) ‘no relevant return to the warrant’ means that –\n(i) the enforcement agent has been unable to take control of goods because the enforcement agent has been denied access to premises occupied by the defendant or because the goods have been removed from those premises;\n(ii) any goods seized under a local authority warrant of control are insufficient to satisfy the debt and the cost of enforcement; or\n(iii) the goods are insufficient to cover the cost of their removal and sale;\n(ba) ‘notice of enforcement’ has the meaning given in regulation 2 of the Taking Control of Goods Regulations 2013(1 (opens in a new tab));\n(bb) ‘order for recovery’ means an order drawn up by the authority under rule 75.3(4) on receipt from the court of the registered request under rule 75.3(3);\n(c) ‘the 1993 Order’ means the Enforcement of Road Traffic Debts Order 1993;\n(d) ‘relevant period’, in relation to any particular case, means –\n(i) the period allowed for serving a statutory declaration or witness statement under any enactment which applies to that case; or\n(ii) where an enactment permits the court to extend that period, the period as extended;\n(e) ‘specified debts’ means the debts specified in article 2 of the 1993 Order or treated as so specified by any other enactment; and\n(f) ‘the authority’, ‘notice of the amount due’, ‘order’ and ‘the respondent’ have the meaning given by Practice Direction 75.",
+   "name": "CPR 75.1",
+   "page": 1
   },
   {
    "ref": "CPR 75.2",
    "label": "75.2",
    "heading": "The centre",
    "anchor": "",
-   "words": "The centre\n75.2\n(1) Proceedings to which this Part applies must be started in the Centre.\n(2) For any purpose connected with the exercise of the Centre’s functions –\n(a) the Centre is deemed to be an office of the County Court; and\n(b) any officer of the Centre, in exercising its functions, is deemed to act as an officer of the County Court."
+   "words": "The centre\n75.2\n(1) Proceedings to which this Part applies must be started in the Centre.\n(2) For any purpose connected with the exercise of the Centre’s functions –\n(a) the Centre is deemed to be an office of the County Court; and\n(b) any officer of the Centre, in exercising its functions, is deemed to act as an officer of the County Court.",
+   "name": "CPR 75.2",
+   "page": 2
   },
   {
    "ref": "CPR 75.3",
    "label": "75.3",
    "heading": "Request for registration",
    "anchor": "",
-   "words": "Request for registration\n75.3\n(1) The authority must file a request in the appropriate form scheduling the amount claimed to be due.\n(2) The authority must, in that request or in another manner approved by the court officer\n(a) certify –\n(i) that 14 days have elapsed since service of the notice of the amount due;\n(ii) the date of such service;\n(iii) the number of the notice of the amount due; and\n(iv) that the amount due remains unpaid;\n(b) specify the grounds (whether by reference to the appropriate code or otherwise), as stated in the notice, on which the authority claims to be entitled to claim that amount; and\n(c) state –\n(i) the name, title and address of the respondent;\n(ii) the registration number of the vehicle concerned;\n(iii) the authority’s address for service;\n(iv) the court fee; and\n(v) such other matters as required by Practice Direction 75.\n(3) On receipt of a request that meets the requirements of paragraphs (1) and (2), the court officer will order that the amount due may be recovered as if it were payable under a County Court order by registering the request and returning it to the authority.\n(4) On receipt of a registered request the authority may draw up the order for recovery and must –\n(a) insert in the order for recovery the date by which the respondent must either –\n(i) comply with the order for recovery; or\n(ii) file a statutory declaration or witness statement; and\n(b) attach to the order for recovery a form of statutory declaration or witness statement for the respondent’s use.\n(5) The authority must serve in accordance with Part 6 the order for recovery (and the form of statutory declaration or witness statement) on the respondent within 15 days of the date on which the request is registered by the court."
+   "words": "Request for registration\n75.3\n(1) The authority must file a request in the appropriate form scheduling the amount claimed to be due.\n(2) The authority must, in that request or in another manner approved by the court officer\n(a) certify –\n(i) that 14 days have elapsed since service of the notice of the amount due;\n(ii) the date of such service;\n(iii) the number of the notice of the amount due; and\n(iv) that the amount due remains unpaid;\n(b) specify the grounds (whether by reference to the appropriate code or otherwise), as stated in the notice, on which the authority claims to be entitled to claim that amount; and\n(c) state –\n(i) the name, title and address of the respondent;\n(ii) the registration number of the vehicle concerned;\n(iii) the authority’s address for service;\n(iv) the court fee; and\n(v) such other matters as required by Practice Direction 75.\n(3) On receipt of a request that meets the requirements of paragraphs (1) and (2), the court officer will order that the amount due may be recovered as if it were payable under a County Court order by registering the request and returning it to the authority.\n(4) On receipt of a registered request the authority may draw up the order for recovery and must –\n(a) insert in the order for recovery the date by which the respondent must either –\n(i) comply with the order for recovery; or\n(ii) file a statutory declaration or witness statement; and\n(b) attach to the order for recovery a form of statutory declaration or witness statement for the respondent’s use.\n(5) The authority must serve in accordance with Part 6 the order for recovery (and the form of statutory declaration or witness statement) on the respondent within 15 days of the date on which the request is registered by the court.",
+   "name": "CPR 75.3",
+   "page": 2
   },
   {
    "ref": "CPR 75.4",
    "label": "75.4",
    "heading": "Electronic delivery of documents",
    "anchor": "",
-   "words": "Electronic delivery of documents\n75.4\n(1) Where the authority is required to file any document other than the request, that requirement is satisfied if the information which would be contained in the document is delivered in computer-readable form.\n(2) For the purposes of paragraph (1), information which would be contained in a document relating to one case may be combined with information of the same nature relating to another case.\n(3) Where a document is required to be produced, that requirement will be satisfied if a copy of the document is produced from computer records."
+   "words": "Electronic delivery of documents\n75.4\n(1) Where the authority is required to file any document other than the request, that requirement is satisfied if the information which would be contained in the document is delivered in computer-readable form.\n(2) For the purposes of paragraph (1), information which would be contained in a document relating to one case may be combined with information of the same nature relating to another case.\n(3) Where a document is required to be produced, that requirement will be satisfied if a copy of the document is produced from computer records.",
+   "name": "CPR 75.4",
+   "page": 3
   },
   {
    "ref": "CPR 75.5",
    "label": "75.5",
    "heading": "Functions of court officer",
    "anchor": "",
-   "words": "Functions of court officer\n75.5\n(1) Practice Direction 75 sets out the circumstances in which a court officer may exercise the functions of the court."
+   "words": "Functions of court officer\n75.5\n(1) Practice Direction 75 sets out the circumstances in which a court officer may exercise the functions of the court.",
+   "name": "CPR 75.5",
+   "page": 4
   },
   {
    "ref": "CPR 75.5A",
    "label": "75.5A",
    "heading": "Review of decision of court officer",
    "anchor": "",
-   "words": "Review of decision of court officer\n75.5A\n(1) Any party may request any decision of a court officer to be reviewed by a district judge.\n(2) Such a request must be made within 14 days of service of the decision.\n(3) Subject to paragraph (4), unless –\n(a) the party requesting the review requests a hearing; or\n(b) the court orders a hearing,\na request for a review under paragraph (1) shall be determined without a hearing.\n(4) Where a court officer has made an order on an application for a longer period to file a statutory declaration or witness statement, a request for a review under paragraph (1) shall be determined without a hearing unless the court otherwise directs."
+   "words": "Review of decision of court officer\n75.5A\n(1) Any party may request any decision of a court officer to be reviewed by a district judge.\n(2) Such a request must be made within 14 days of service of the decision.\n(3) Subject to paragraph (4), unless –\n(a) the party requesting the review requests a hearing; or\n(b) the court orders a hearing,\na request for a review under paragraph (1) shall be determined without a hearing.\n(4) Where a court officer has made an order on an application for a longer period to file a statutory declaration or witness statement, a request for a review under paragraph (1) shall be determined without a hearing unless the court otherwise directs.",
+   "name": "CPR 75.5A",
+   "page": 4
   },
   {
    "ref": "CPR 75.6",
    "label": "75.6",
    "heading": "Enforcement of orders",
    "anchor": "",
-   "words": "Enforcement of orders\n75.6\nSubject to the 1993 Order and this rule the following rules apply to the enforcement of specified debts –\n(a) Parts 70 to 73;\n(c) rule 83.2;\n(ca) rule 83.4; and\n(d) Part 89."
+   "words": "Enforcement of orders\n75.6\nSubject to the 1993 Order and this rule the following rules apply to the enforcement of specified debts –\n(a) Parts 70 to 73;\n(c) rule 83.2;\n(ca) rule 83.4; and\n(d) Part 89.",
+   "name": "CPR 75.6",
+   "page": 4
   },
   {
    "ref": "CPR 75.7",
    "label": "75.7",
    "heading": "Warrant of execution",
    "anchor": "",
-   "words": "Warrant of execution\n75.7\n(1) An authority seeking the issue of a local authority warrant of control must file a request—\n(a) certifying the amount remaining due under the order for recovery;\n(b) specifying the date of service of the order for recovery on the respondent; and\n(c) certifying that the relevant period has elapsed.\n(2) The court will seal the request and return it to the authority.\n(3) Within 7 days of the sealing of the request the authority must prepare the warrant in the appropriate form.\n(4) No payment under a warrant will be made to the court.\n(5) Where the address of the respondent has changed since the issue of the warrant, the warrant shall remain valid if a new notice of enforcement (as required by regulation 7 of the Taking Control of Goods Regulations 2013) is given to the respondent.\n(6) Where paragraph (5) applies, the warrant remains valid only for the remainder of the 12 month period beginning with the date it was originally issued.\n(7) Where an authority’s warrant of control has been issued in accordance with this rule, any application made under rule 84.5 must be made to the Centre and will be determined by a District Judge."
+   "words": "Warrant of execution\n75.7\n(1) An authority seeking the issue of a local authority warrant of control must file a request—\n(a) certifying the amount remaining due under the order for recovery;\n(b) specifying the date of service of the order for recovery on the respondent; and\n(c) certifying that the relevant period has elapsed.\n(2) The court will seal the request and return it to the authority.\n(3) Within 7 days of the sealing of the request the authority must prepare the warrant in the appropriate form.\n(4) No payment under a warrant will be made to the court.\n(5) Where the address of the respondent has changed since the issue of the warrant, the warrant shall remain valid if a new notice of enforcement (as required by regulation 7 of the Taking Control of Goods Regulations 2013) is given to the respondent.\n(6) Where paragraph (5) applies, the warrant remains valid only for the remainder of the 12 month period beginning with the date it was originally issued.\n(7) Where an authority’s warrant of control has been issued in accordance with this rule, any application made under rule 84.5 must be made to the Centre and will be determined by a District Judge.",
+   "name": "CPR 75.7",
+   "page": 4
   },
   {
    "ref": "CPR 75.8",
    "label": "75.8",
    "heading": "Revocation of order",
    "anchor": "",
-   "words": "Revocation of order\n75.8\nWhere, in accordance with any enactment, an order for recovery is deemed to have been revoked following the filing of a statutory declaration or a witness statement –\n(a) the court will serve a copy of the statutory declaration or witness statement on the authority;\n(b) any warrant of control issued pursuant to the order will cease to have effect; and\n(c) if appropriate, the authority must inform any enforcement agent instructed to exercise the enforcement power of the withdrawal of the warrant as soon as possible."
+   "words": "Revocation of order\n75.8\nWhere, in accordance with any enactment, an order for recovery is deemed to have been revoked following the filing of a statutory declaration or a witness statement –\n(a) the court will serve a copy of the statutory declaration or witness statement on the authority;\n(b) any warrant of control issued pursuant to the order will cease to have effect; and\n(c) if appropriate, the authority must inform any enforcement agent instructed to exercise the enforcement power of the withdrawal of the warrant as soon as possible.",
+   "name": "CPR 75.8",
+   "page": 5
   },
   {
    "ref": "CPR 75.9",
    "label": "75.9",
    "heading": "Applications for enforcement",
    "anchor": "",
-   "words": "Applications for enforcement\n75.9\n(1) Where an authority applies for any of the following orders, it must send to the Centre a separate application for each order sought—\n(a) a charging order;\n(b) an attachment of earnings order;\n(c) an order to obtain information;\n(d) a third party debt order.\n(2) An application under paragraph (1) may combine different orders for recovery made against the same respondent under rule 75.3(4).\n(“Order for recovery” is defined in rule 75.1(2)(bb).)\n(3) In respect of each order for recovery to which an application under paragraph (1) relates, the authority must—\n(a) where it has not attempted to enforce the order for recovery by taking control of goods, state the reason why no such attempt was made;\n(b) certify that there has been no relevant return of the warrant of control;\n(c) specify the date on which the order for recovery was served on the respondent; and\n(d) certify that the period required before making the application has expired.\n(4) Where an application under paragraph (1) relates to more than one order for recovery, the information required by paragraph (3) must be provided in the form specified in Practice Direction 75.\n(5) Before an application under paragraph (1) is issued, the Centre shall send—\n(a) any application for a charging order or an attachment of earnings order to the Civil National Business Centre; and\n(b) any application for an order to obtain information or a third party debt order to the appropriate County Court hearing centre,\ntogether with any material relating to the application."
+   "words": "Applications for enforcement\n75.9\n(1) Where an authority applies for any of the following orders, it must send to the Centre a separate application for each order sought—\n(a) a charging order;\n(b) an attachment of earnings order;\n(c) an order to obtain information;\n(d) a third party debt order.\n(2) An application under paragraph (1) may combine different orders for recovery made against the same respondent under rule 75.3(4).\n(“Order for recovery” is defined in rule 75.1(2)(bb).)\n(3) In respect of each order for recovery to which an application under paragraph (1) relates, the authority must—\n(a) where it has not attempted to enforce the order for recovery by taking control of goods, state the reason why no such attempt was made;\n(b) certify that there has been no relevant return of the warrant of control;\n(c) specify the date on which the order for recovery was served on the respondent; and\n(d) certify that the period required before making the application has expired.\n(4) Where an application under paragraph (1) relates to more than one order for recovery, the information required by paragraph (3) must be provided in the form specified in Practice Direction 75.\n(5) Before an application under paragraph (1) is issued, the Centre shall send—\n(a) any application for a charging order or an attachment of earnings order to the Civil National Business Centre; and\n(b) any application for an order to obtain information or a third party debt order to the appropriate County Court hearing centre,\ntogether with any material relating to the application.",
+   "name": "CPR 75.9",
+   "page": 5
   }
  ],
  "sha": "9a92689e07d04fec0c11d1aba790a2940f42a1dd09e2694cfc512555695adeb7",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 6,
+ "pdf_sha": "44001404479384e71b3ced0fb86d72c316cfb8e8c78b9bcb3e99e9c549f93d90"
 }

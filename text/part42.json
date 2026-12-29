@@ -10,44 +10,58 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nSolicitor acting for a party Rule 42.1\nChange of solicitor – duty to give notice Rule 42.2\nOrder that a solicitor has ceased to act Rule 42.3\nRemoval of solicitor who has ceased to act on application of another party Rule 42.4"
+   "words": "Contents of this Part\nTitle Number\nSolicitor acting for a party Rule 42.1\nChange of solicitor – duty to give notice Rule 42.2\nOrder that a solicitor has ceased to act Rule 42.3\nRemoval of solicitor who has ceased to act on application of another party Rule 42.4",
+   "name": "CPR Part 42, opening text",
+   "page": 1
   },
   {
    "ref": "CPR 42.1",
    "label": "42.1",
    "heading": "Solicitor acting for a party",
    "anchor": "42.1",
-   "words": "Solicitor acting for a party\n42.1\n(1) Where the address for service of a party is the business address of that party’s solicitor, the solicitor will be considered to be acting for that party until the provisions of this Part have been complied with.\n(2) For the purposes of this Part, ‘solicitor’ has the meaning set out in rule 6.2(d).\n(Part 6 contains provisions about the address for service)"
+   "words": "Solicitor acting for a party\n42.1\n(1) Where the address for service of a party is the business address of that party’s solicitor, the solicitor will be considered to be acting for that party until the provisions of this Part have been complied with.\n(2) For the purposes of this Part, ‘solicitor’ has the meaning set out in rule 6.2(d).\n(Part 6 contains provisions about the address for service)",
+   "name": "CPR 42.1",
+   "page": 1
   },
   {
    "ref": "CPR 42.2",
    "label": "42.2",
    "heading": "Change of solicitor – duty to give notice",
    "anchor": "42.2",
-   "words": "Change of solicitor – duty to give notice\n42.2\n(1) This rule applies where –\n(a) a party for whom a solicitor is acting wants to change his solicitor;\n(b) a party, after having conducted the claim in person, appoints a solicitor to act on his behalf (except where the solicitor is appointed only to act as an advocate for a hearing); or\n(c) a party, after having conducted the claim by a solicitor, intends to act in person.\n(2) Where this rule applies, the party or his solicitor (where one is acting) must –\n(a) file notice of the change; and\n(b) serve notice of the change on every other party and, where paragraph (1)(a) or (c) applies, on the former solicitor.\n(3) Except in the case of notice filed at court using MyHMCTS, the notice must state the party’s new address for service.\n(4) The notice filed at court must state that notice has been served as required by paragraph (2)(b).\n(5) Subject to paragraph (6), where a party has changed his solicitor or intends to act in person, the former solicitor will be considered to be the party’s solicitor unless and until –\n(a) notice is filed and served in accordance with paragraph (2); or\n(b) the court makes an order under rule 42.3 and the order is served as required by paragraph (3) of that rule.\n(6) Where the determination that a person qualifies for civil legal services under Part 1 of the Legal Aid, Sentencing and Punishment of Offenders Act 2012 is –\n(a) the solicitor who acted for that person will cease to be the solicitor acting in the case as soon as his retainer is determined –\n(i) under regulation 4 of the Community Legal Service (Costs) Regulations 20001; or\n(ii) under regulation 83 of the Civil Legal Aid (General) Regulations 19892; and\n(b) if that person wishes to continue –\n(i) where he appoints a solicitor to act on his behalf, paragraph (2) will apply as if he had previously conducted the claim in person; and\n(ii) where he wants to act in person, he must give an address for service.\n(Rules 6.23 and 6.24 contain provisions about a party’s address for service.)"
+   "words": "Change of solicitor – duty to give notice\n42.2\n(1) This rule applies where –\n(a) a party for whom a solicitor is acting wants to change his solicitor;\n(b) a party, after having conducted the claim in person, appoints a solicitor to act on his behalf (except where the solicitor is appointed only to act as an advocate for a hearing); or\n(c) a party, after having conducted the claim by a solicitor, intends to act in person.\n(2) Where this rule applies, the party or his solicitor (where one is acting) must –\n(a) file notice of the change; and\n(b) serve notice of the change on every other party and, where paragraph (1)(a) or (c) applies, on the former solicitor.\n(3) Except in the case of notice filed at court using MyHMCTS, the notice must state the party’s new address for service.\n(4) The notice filed at court must state that notice has been served as required by paragraph (2)(b).\n(5) Subject to paragraph (6), where a party has changed his solicitor or intends to act in person, the former solicitor will be considered to be the party’s solicitor unless and until –\n(a) notice is filed and served in accordance with paragraph (2); or\n(b) the court makes an order under rule 42.3 and the order is served as required by paragraph (3) of that rule.\n(6) Where the determination that a person qualifies for civil legal services under Part 1 of the Legal Aid, Sentencing and Punishment of Offenders Act 2012 is –\n(a) the solicitor who acted for that person will cease to be the solicitor acting in the case as soon as his retainer is determined –\n(i) under regulation 4 of the Community Legal Service (Costs) Regulations 20001; or\n(ii) under regulation 83 of the Civil Legal Aid (General) Regulations 19892; and\n(b) if that person wishes to continue –\n(i) where he appoints a solicitor to act on his behalf, paragraph (2) will apply as if he had previously conducted the claim in person; and\n(ii) where he wants to act in person, he must give an address for service.\n(Rules 6.23 and 6.24 contain provisions about a party’s address for service.)",
+   "name": "CPR 42.2",
+   "page": 1
   },
   {
    "ref": "CPR 42.3",
    "label": "42.3",
    "heading": "Order that a solicitor has ceased to act",
    "anchor": "42.3",
-   "words": "Order that a solicitor has ceased to act\n42.3\n(1) A solicitor may apply for an order declaring that he has ceased to be the solicitor acting for a party.\n(2) Where an application is made under this rule –\n(a) notice of the application must be given to the party for whom the solicitor is acting, unless the court directs otherwise; and\n(b) the application must be supported by evidence.\n(3) Where the court makes an order that a solicitor has ceased to act –\n(a) a copy of the order must be served on every party to the proceedings; and\n(b) if it is served by a party or the solicitor, the party or the solicitor (as the case may be) must file a certificate of service."
+   "words": "Order that a solicitor has ceased to act\n42.3\n(1) A solicitor may apply for an order declaring that he has ceased to be the solicitor acting for a party.\n(2) Where an application is made under this rule –\n(a) notice of the application must be given to the party for whom the solicitor is acting, unless the court directs otherwise; and\n(b) the application must be supported by evidence.\n(3) Where the court makes an order that a solicitor has ceased to act –\n(a) a copy of the order must be served on every party to the proceedings; and\n(b) if it is served by a party or the solicitor, the party or the solicitor (as the case may be) must file a certificate of service.",
+   "name": "CPR 42.3",
+   "page": 2
   },
   {
    "ref": "CPR 42.4",
    "label": "42.4",
    "heading": "Removal of solicitor who has ceased to act on application of another party",
    "anchor": "42.4",
-   "words": "Removal of solicitor who has ceased to act on application of another party\n42.4\n(1) Where –\n(a) a solicitor who has acted for a party –\n(i) has died;\n(ii) has become bankrupt;\n(iii) has ceased to practice; or\n(iv) cannot be found; and\n(b) the party has not given notice of a change of solicitor or notice of intention to act in person as required by rule 42.2(2),\nany other party may apply for an order declaring that the solicitor has ceased to be the solicitor acting for the other party in the case.\n(2) Where an application is made under this rule, notice of the application must be given to the party to whose solicitor the application relates unless the court directs otherwise.\n(3) Where the court makes an order made under this rule –\n(a) a copy of the order must be served on every other party to the proceedings; and\n(b) where it is served by a party, that party must file a certificate of service."
+   "words": "Removal of solicitor who has ceased to act on application of another party\n42.4\n(1) Where –\n(a) a solicitor who has acted for a party –\n(i) has died;\n(ii) has become bankrupt;\n(iii) has ceased to practice; or\n(iv) cannot be found; and\n(b) the party has not given notice of a change of solicitor or notice of intention to act in person as required by rule 42.2(2),\nany other party may apply for an order declaring that the solicitor has ceased to be the solicitor acting for the other party in the case.\n(2) Where an application is made under this rule, notice of the application must be given to the party to whose solicitor the application relates unless the court directs otherwise.\n(3) Where the court makes an order made under this rule –\n(a) a copy of the order must be served on every other party to the proceedings; and\n(b) where it is served by a party, that party must file a certificate of service.",
+   "name": "CPR 42.4",
+   "page": 2
   },
   {
    "ref": "CPR Part 42, Footnotes",
    "label": "",
    "heading": "Footnotes",
    "anchor": "",
-   "words": "Footnotes\nS.I. 2000/441. Back to text\nS.I. 1989/339 to which there are amendments not relevant to these Rules. Back to text\n1999 c.22. Back to text"
+   "words": "Footnotes\nS.I. 2000/441. Back to text\nS.I. 1989/339 to which there are amendments not relevant to these Rules. Back to text\n1999 c.22. Back to text",
+   "name": "CPR Part 42, Footnotes",
+   "page": 3
   }
  ],
  "sha": "3f2d5b6f3f1189a1ee28188636f07cf9df31439d33db54e6981a840119d26f3a",
- "captured": "26 November 2026"
+ "captured": "29 December 2026",
+ "pages": 3,
+ "pdf_sha": "858c344e35ac429154e7f0106076129be2dc3710dd2172664ea6ab946384a417"
 }
