@@ -1,0 +1,25 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part49",
+ "slug": "part49",
+ "title": "PART 49 – SPECIALIST PROCEEDINGS",
+ "short": "CPR Part 49",
+ "updated": "1 October 2022",
+ "sections": [
+  {
+   "ref": "CPR Part 49, 49",
+   "label": "",
+   "heading": "49",
+   "anchor": "",
+   "words": "49"
+  },
+  {
+   "ref": "CPR 49.1",
+   "label": "49.1",
+   "heading": "Practice directions for specific proceedings",
+   "anchor": "",
+   "words": "Practice directions for specific proceedings\n49.1. The practice directions made under this Rule apply to proceedings of the types described in them and may modify or disapply any provision of these Rules in connection with those proceedings."
+  }
+ ],
+ "sha": "0d713b1f9863822678b5cbf9f6eb3f42d924ed04bf07f2d95477bd8c61ccf9cb",
+ "captured": "26 November 2026"
+}

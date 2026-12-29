@@ -1,0 +1,67 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part24",
+ "slug": "part24",
+ "title": "PART 24 – SUMMARY JUDGMENT",
+ "short": "CPR Part 24",
+ "updated": "1 October 2023",
+ "sections": [
+  {
+   "ref": "CPR Part 24, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Contents of this Part\nTitle Number\nScope of this Part Rule 24.1\nTypes of proceedings in which summary judgment is available Rule 24.2\nGrounds for summary judgment Rule 24.3\nTiming of application and hearing Rule 24.4\nApplication notice and evidence Rule 24.5\nDisposal of applications Rule 24.6"
+  },
+  {
+   "ref": "CPR 24.1",
+   "label": "24.1",
+   "heading": "Scope of this Part",
+   "anchor": "24.1",
+   "words": "Scope of this Part\n24.1 This Part—\n(a) sets out a procedure by which the court may decide a claim or issue without a trial;\n(b) is subject to other Parts making special provision for particular types of case."
+  },
+  {
+   "ref": "CPR 24.2",
+   "label": "24.2",
+   "heading": "Types of proceedings in which summary judgment is available",
+   "anchor": "24.2",
+   "words": "Types of proceedings in which summary judgment is available\n24.2 The court may give summary judgment—\n(a) against a claimant in any type of proceedings;\n(b) against a defendant in any type of proceedings except proceedings for possession of residential premises against a mortgagor or tenant or contract-holder, or against a former tenant or former contract-holder holding over with protected occupancy."
+  },
+  {
+   "ref": "CPR 24.3",
+   "label": "24.3",
+   "heading": "Grounds for summary judgment",
+   "anchor": "24.3",
+   "words": "Grounds for summary judgment\n24.3 The court may give summary judgment against a claimant or defendant on the whole of a claim or on an issue if—\n(a) it considers that the party has no real prospect of succeeding on the claim, defence or issue; and\n(b) there is no other compelling reason why the case or issue should be disposed of at a trial."
+  },
+  {
+   "ref": "CPR 24.4",
+   "label": "24.4",
+   "heading": "Timing of applications and hearing",
+   "anchor": "tim",
+   "words": "Timing of applications and hearing\n24.4 (1) A claimant may not apply for summary judgment until the defendant against whom the application is made has filed an acknowledgment of service or a defence, unless—\n(a) the court gives permission; or\n(b) a rule or practice direction states otherwise.\n(2) In civil proceedings against the Crown, as defined in rule 66.1(2), a claimant may not apply for summary judgment until after expiry of the period for filing a defence specified in rule 15.4.\n(3) In a claim—\n(a) for specific performance or rescission of an agreement (whether in writing or not) for the sale, purchase, exchange, mortgage or charge of any property, or for the grant or assignment of a lease or tenancy of any property, with or without an alternative claim for damages; or\n(b) for the forfeiture or return of any deposit made under such an agreement,\nthe claimant may apply for summary judgment at any time after the claim form has been served, unless a rule or practice direction states otherwise.\n(4) If a party applies for summary judgment before a defendant has filed a defence, the defendant by or against whom the application is made need not file a defence before the hearing.\n(5) Where a summary judgment hearing is fixed, the respondent (or the parties where the hearing is fixed of the court’s own initiative) must be given at least 14 days’ notice of—\n(a) the date fixed for the hearing; and\n(b) the issues which it is proposed that the court will decide at the hearing.\n(6) A rule or practice direction may provide for a different period of notice to be given."
+  },
+  {
+   "ref": "CPR 24.5",
+   "label": "24.5",
+   "heading": "Application notice and evidence",
+   "anchor": "app",
+   "words": "Application notice and evidence\n24.5 (1) The application notice must—\n(a) state that the application is for summary judgment;\n(b) identify concisely any point of law or document relied upon;\n(c) set out or attach any written evidence on which the applicant relies;\n(d) state that the applicant believes the respondent has no real prospect of succeeding on the claim, defence or issue to be determined;\n(e) state that the applicant knows of no reason why the disposal of the claim, defence or issue should await trial; and\n(f) draw the respondent’s attention to their right to rely on evidence opposing the application.\n(2) In claims falling within rule 24.4(3), the application notice must also have attached to it the text of the order sought by the claimant and must be served on the respondent not less than 4 days before the hearing of the application.\n(3) If a party wishes to rely on written evidence at the hearing, other than in a claim under rule 24.4(3), they must file and serve copies of such evidence on every other party at least—\n(a) 7 days before the hearing in the case of a respondent’s evidence, or evidence of any party where the hearing is fixed by the court of its own initiative;\n(b) 3 days before the hearing in the case of an applicant’s evidence in reply, or reply evidence of any party where the hearing is fixed by the court of its own initiative.\n(4) This rule does not require written evidence—\n(a)t o be filed if it has already been filed; or\n(b) to be served on a party on whom it has already been served."
+  },
+  {
+   "ref": "CPR 24.6",
+   "label": "24.6",
+   "heading": "Disposal of applications",
+   "anchor": "dis",
+   "words": "Disposal of applications\n24.6 When the court determines a summary judgment application it may—\n(a) give directions as to the filing and service of a defence;\n(b) give further directions about the management of the case;\n(c) make its order subject to conditions in accordance with rule 3.1(3)."
+  },
+  {
+   "ref": "CPR Part 24, Footnotes",
+   "label": "",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "Footnotes\n1196c.31. Back to text\n1977 c.42. Back to text\n1988 c.50. Back to text"
+  }
+ ],
+ "sha": "65c31a75fbf5dbca1209dd5f568218634c2d47aef9527eb7508259278e0bdca1",
+ "captured": "26 November 2026"
+}

@@ -1,0 +1,123 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part41",
+ "slug": "part41",
+ "title": "PART 41 – DAMAGES",
+ "short": "CPR Part 41",
+ "updated": "6 April 2023",
+ "sections": [
+  {
+   "ref": "CPR Part 41, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Contents of this Part\nTitle Number\nI PROCEEDINGS TO WHICH SECTION 32A OF THE SUPREME COURT ACT 1981 OR SECTION 51 OF THE COUNTY COURTS ACT 1984 APPLIES\nApplication and definitions Rule 41.1\nOrder for an award of provisional damages Rule 41.2\nApplication for further damages Rule 41.3\nIA APPORTIONMENT IN FATALITY CASES\nApportionment in fatality cases Rule 41.3A\nII PERIODICAL PAYMENTS UNDER THE DAMAGES ACT 1996\nScope and interpretation Rule 41.4\nStatement of case Rule 41.5\nCourt’s indication to parties Rule 41.6\nFactors to be taken into account Rule 41.7\nThe award Rule 41.8\nContinuity of payment Rule 41.9\nAssignment or charge Rule 41.10"
+  },
+  {
+   "ref": "CPR Part 41, I PROCEEDINGS TO WHICH SECTION 32A OF THE SUPREME COURT ACT 1981 OR SECTION 51 OF THE COUNTY COURTS ACT 1984 APPLIES",
+   "label": "",
+   "heading": "I PROCEEDINGS TO WHICH SECTION 32A OF THE SUPREME COURT ACT 1981 OR SECTION 51 OF THE COUNTY COURTS ACT 1984 APPLIES",
+   "anchor": "",
+   "words": "I PROCEEDINGS TO WHICH SECTION 32A OF THE SUPREME COURT ACT 1981 OR SECTION 51 OF THE COUNTY COURTS ACT 1984 APPLIES"
+  },
+  {
+   "ref": "CPR 41.1",
+   "label": "41.1",
+   "heading": "Application and definitions",
+   "anchor": "",
+   "words": "Application and definitions\n41.1\n(1) This Section of this Part applies to proceedings to which SCA s.32A or CCA s.51 applies.\n(2) In this Section –\n(a) ‘SCA s.32A’ means section 32A of the Supreme Court Act 19811;\n(b) ‘CCA s.51’ means section 51 of the County Courts Act 19842; and\n(c) ‘award of provisional damages’ means an award of damages for personal injuries under which –\n(i) damages are assessed on the assumption referred to in SCA s.32A or CCA s.51 that the injured person will not develop the disease or suffer the deterioration; and\n(ii) the injured person is entitled to apply for further damages at a future date if he develops the disease or suffers the deterioration."
+  },
+  {
+   "ref": "CPR 41.2",
+   "label": "41.2",
+   "heading": "Order for an award of provisional damages",
+   "anchor": "",
+   "words": "Order for an award of provisional damages\n41.2\n(1) The court may make an order for an award of provisional damages if –\n(a) the particulars of claim include a claim for provisional damages; and\n(b) the court is satisfied that SCA s.32A or CCA s.51 applies.\n(Rule 16.4(1)(d) sets out what must be included in the particulars of claim where the claimant is claiming provisional damages)\n(2) An order for an award of provisional damages –\n(a) must specify the disease or type of deterioration in respect of which an application may be made at a future date;\n(b) must specify the period within which such an application may be made; and\n(c) may be made in respect of more than one disease or type of deterioration and may, in respect of each disease or type of deterioration, specify a different period within which a subsequent application may be made.\n(3) The claimant may make more than one application to extend the period specified under paragraph (2)(b) or (2)(c)."
+  },
+  {
+   "ref": "CPR 41.3",
+   "label": "41.3",
+   "heading": "Application for further damages",
+   "anchor": "",
+   "words": "Application for further damages\n41.3\n(1) The claimant may not make an application for further damages after the end of the period specified under rule 41.2(2), or such period as extended by the court.\n(2) Only one application for further damages may be made in respect of each disease or type of deterioration specified in the award of provisional damages.\n(3) The claimant must give at least 28 days’ written notice to the defendant of his intention to apply for further damages.\n(4) If the claimant knows –\n(a) that the defendant is insured in respect of the claim; and\n(b) the identity of the defendant’s insurers,\nhe must also give at least 28 days’ written notice to the insurers.\n(5) Within 21 days after the end of the 28 day notice period referred to in paragraphs (3) and (4), the claimant must apply for directions."
+  },
+  {
+   "ref": "CPR Part 41, IA APPORTIONMENT IN FATALITY CASES",
+   "label": "",
+   "heading": "IA APPORTIONMENT IN FATALITY CASES",
+   "anchor": "app",
+   "words": "IA APPORTIONMENT IN FATALITY CASES"
+  },
+  {
+   "ref": "CPR 41.3A",
+   "label": "41.3A",
+   "heading": "Apportionment in fatality cases",
+   "anchor": "fat",
+   "words": "Apportionment in fatality cases\n41.3A\n(1) Where –\n(a) a claim includes claims arising under –\n(i) the Fatal Accidents Act 1976; and\n(ii) the Law Reform (Miscellaneous Provisions) Act 1934; and\n(b) a single sum of money is ordered or agreed to be paid in satisfaction of the claims,\nthe court will apportion the money between the different claims.\n(2) Where, in an action in which a claim under the Fatal Accidents Act 1976 is made by or on behalf of more than one person, a single sum of money is ordered or agreed to be paid in satisfaction of the claim, the court will apportion it between the persons entitled to it.\n(3) Unless it has already been apportioned by the court, a jury or agreement between the parties, the court will apportion money under paragraphs (1) and (2) –\n(a) when it gives directions under rule 21.11 (control of money received by a child or patient); or\n(b) if rule 21.11 does not apply, on application by one of the parties in accordance with Part 23."
+  },
+  {
+   "ref": "CPR Part 41, II PERIODICAL PAYMENTS UNDER THE DAMAGES ACT 1996",
+   "label": "",
+   "heading": "II PERIODICAL PAYMENTS UNDER THE DAMAGES ACT 1996",
+   "anchor": "",
+   "words": "II PERIODICAL PAYMENTS UNDER THE DAMAGES ACT 1996"
+  },
+  {
+   "ref": "CPR 41.4",
+   "label": "41.4",
+   "heading": "Scope and interpretation",
+   "anchor": "",
+   "words": "Scope and interpretation\n41.4\n(1) This Section of this Part contains rules about the exercise of the court’s powers under section 2(1) of the 1996 Act to order that all or part of an award of damages in respect of personal injury is to take the form of periodical payments.\n(2) In this Section –\n(a) “the 1996 Act” means the Damages Act 19963 ;\n(b) “damages” means damages for future pecuniary loss; and\n(c) “periodical payments” means periodical payments under section 2(1) of the 1996 Act4."
+  },
+  {
+   "ref": "CPR 41.5",
+   "label": "41.5",
+   "heading": "Statement of case",
+   "anchor": "",
+   "words": "Statement of case\n41.5\n(1) In a claim for damages for personal injury, each party in its statement of case may state whether it considers periodical payments or a lump sum is the more appropriate form for all or part of an award of damages and where such statement is given must provide relevant particulars of the circumstances which are relied on.\n(2) Where a statement under paragraph (1) is not given, the court may order a party to make such a statement.\n(3) Where the court considers that a statement of case contains insufficient particulars under paragraph (1), the court may order a party to provide such further particulars as it considers appropriate."
+  },
+  {
+   "ref": "CPR 41.6",
+   "label": "41.6",
+   "heading": "Court’s indication to parties",
+   "anchor": "",
+   "words": "Court’s indication to parties\n41.6\nThe court shall consider and indicate to the parties as soon as practicable whether periodical payments or a lump sum is likely to be the more appropriate form for all or part of an award of damages."
+  },
+  {
+   "ref": "CPR 41.7",
+   "label": "41.7",
+   "heading": "Factors to be taken into account",
+   "anchor": "",
+   "words": "Factors to be taken into account\n41.7\nWhen considering –\n(a) its indication as to whether periodical payments or a lump sum is likely to be the more appropriate form for all or part of an award of damages under rule 41.6; or\n(b) whether to make an order under section 2(1)(a) of the 1996 Act,\nthe court shall have regard to all the circumstances of the case and in particular the form of award which best meets the claimant’s needs, having regard to the factors set out in Practice Direction 41B."
+  },
+  {
+   "ref": "CPR 41.8",
+   "label": "41.8",
+   "heading": "The award",
+   "anchor": "",
+   "words": "The award\n41.8\n(1) Where the court awards damages in the form of periodical payments, the order must specify –\n(a) the annual amount awarded, how each payment is to be made during the year and at what intervals;\n(b) the amount awarded for future –\n(i) loss of earnings and other income; and\n(ii) care and medical costs and other recurring or capital costs;\n(c) that the claimant’s annual future pecuniary losses, as assessed by the court, are to be paid for the duration of the claimant’s life, or such other period as the court orders; and\n(d) that the amount of the payments shall vary annually by reference to the retail prices index, unless the court orders otherwise under section 2(9) of the 1996 Act.\n(2) Where the court orders that any part of the award shall continue after the claimant’s death, for the benefit of the claimant’s dependants, the order must also specify the relevant amount and duration of the payments and how each payment is to be made during the year and at what intervals.\n(3) Where an amount awarded under paragraph (1)(b) is to increase or decrease on a certain date, the order must also specify –\n(a) the date on which the increase or decrease will take effect; and\n(b) the amount of the increase or decrease at current value.\n(4) Where damages for substantial capital purchases are awarded under paragraph (1)(b)(ii), the order must also specify –\n(a) the amount of the payments at current value;\n(b) when the payments are to be made; and\n(c) that the amount of the payments shall be adjusted by reference to the retail prices index, unless the court orders otherwise under section 2(9) of the 1996 Act."
+  },
+  {
+   "ref": "CPR 41.9",
+   "label": "41.9",
+   "heading": "Continuity of payment",
+   "anchor": "",
+   "words": "Continuity of payment\n41.9\n(1) An order for periodical payments shall specify that the payments must be funded in accordance with section 2(4) of the 1996 Act, unless the court orders an alternative method of funding.\n(2) Before ordering an alternative method of funding, the court must be satisfied that –\n(a) the continuity of payment under the order is reasonably secure; and\n(b) the criteria set out in Practice Direction 41B are met.\n(3) An order under paragraph (2) must specify the alternative method of funding."
+  },
+  {
+   "ref": "CPR 41.10",
+   "label": "41.10",
+   "heading": "Assignment or charge",
+   "anchor": "",
+   "words": "Assignment or charge\n41.10\nWhere the court under section 2(6)(a) of the 1996 Act is satisfied that special circumstances make an assignment or charge of periodical payments necessary, it shall, in deciding whether or not to approve the assignment or charge, also have regard to the factors set out in Practice Direction 41B."
+  },
+  {
+   "ref": "CPR Part 41, Footnotes",
+   "label": "",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "Footnotes\n1. 1981 c.54. Section 32A was inserted by section 6(1) of the Administration of Justice Act 1982 (c.53). Back to text\n2. 1984 c.28. Back to text\n3. 1996 c.48. Back to text\n4. Section 21 is substituted by section 100 of the Courts Act 2003 (c. 39). Back to text"
+  }
+ ],
+ "sha": "a47492d9b33392c4772190c7425243292d359032c32547787b0d66402ecba255",
+ "captured": "26 November 2026"
+}

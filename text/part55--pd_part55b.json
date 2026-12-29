@@ -1,0 +1,396 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part55/pd_part55b",
+ "slug": "part55--pd_part55b",
+ "title": "PRACTICE DIRECTION 55B – POSSESSION CLAIMS ONLINE",
+ "short": "PD 55B",
+ "updated": "1 October 2023",
+ "sections": [
+  {
+   "ref": "PD 55B, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "pd_part55a"
+  },
+  {
+   "ref": "PD 55B, This Practice Direction supplements CPR rule 55.10A.",
+   "label": "",
+   "heading": "This Practice Direction supplements CPR rule 55.10A.",
+   "anchor": "Back-to-top",
+   "words": "This Practice Direction supplements CPR rule 55.10A.\nContents of this Practice Direction\nTitle\nScope of this practice direction\nInformation on the PCOL website\nSecurity\nFees\nClaims which may be started using Possession Claims Online\nStarting a claim\nDefence\nStatement of truth\nSignature\nCommunication with the court electronically by the messaging service\nElectronic applications\nRequest for issue of warrant\nApplication to suspend warrant of possession\nViewing the case record"
+  },
+  {
+   "ref": "PD 55B para 1.1",
+   "label": "1.1",
+   "heading": "Scope of this practice direction",
+   "anchor": "IDATCZ1",
+   "words": "Scope of this practice direction\n1.1 This practice direction provides for a scheme (‘Possession Claims Online’) to operate in the County Court–\n(1) enabling claimants and their representatives to start certain possession claims under CPR Part 55 by requesting the issue of a claim form electronically via the PCOL website; and\n(2) where a claim has been started electronically, enabling the claimant or defendant and their representatives to take further steps in the claim electronically as specified below."
+  },
+  {
+   "ref": "PD 55B para 1.2",
+   "label": "1.2",
+   "heading": "Scope of this practice direction",
+   "anchor": "IDAUDZ1",
+   "words": "1.2 In this practice direction –\n(1) ‘PCOL website’ means the website which may be accessed via the Business Link website, and through which Possession Claims Online will operate."
+  },
+  {
+   "ref": "PD 55B para 2.1",
+   "label": "2.1",
+   "heading": "Information on the PCOL website",
+   "anchor": "",
+   "words": "Information on the PCOL website\n2.1\nThe PCOL website contains further details and guidance about the operation of Possession Claims Online."
+  },
+  {
+   "ref": "PD 55B para 2.2",
+   "label": "2.2",
+   "heading": "Information on the PCOL website",
+   "anchor": "",
+   "words": "2.2\nIn particular the PCOL website sets out –\n(1) the specified courts; and\n(2) the dates from which Possession Claims Online will be available in each specified court."
+  },
+  {
+   "ref": "PD 55B para 2.3",
+   "label": "2.3",
+   "heading": "Information on the PCOL website",
+   "anchor": "",
+   "words": "2.3\nThe operation of Possession Claims Online in any specified court may be restricted to taking certain of the steps specified in this practice direction, and in such cases the PCOL website will set out the steps which may be taken using Possession Claims Online in that specified court."
+  },
+  {
+   "ref": "PD 55B para 3.1",
+   "label": "3.1",
+   "heading": "Security",
+   "anchor": "IDADHZ1",
+   "words": "Security\n3.1 HM Courts and Tribunals Service will take such measures as it thinks fit to ensure the security of steps taken or information stored electronically. These may include requiring users of Possession Claims Online –\n(1) to enter a customer identification number or password;\n(2) to provide personal information for identification purposes; and\n(3) to comply with any other security measures,\nbefore taking any step online."
+  },
+  {
+   "ref": "PD 55B para 4.1",
+   "label": "4.1",
+   "heading": "Fees",
+   "anchor": "IDAVAM2",
+   "words": "Fees\n4.1 A step may only be taken using Possession Claims Online on payment of the prescribed fee where a fee is payable. Where this practice direction provides for a fee to be paid electronically, it may be paid by –\n(1) credit card;\n(2) debit card; or\n(3) any other method which HM Courts and Tribunals Service may permit."
+  },
+  {
+   "ref": "PD 55B para 4.2",
+   "label": "4.2",
+   "heading": "Fees",
+   "anchor": "",
+   "words": "4.2 A defendant who wishes to claim exemption from payment of fees must do so through an organisation approved by HM Courts and Tribunals Service before taking any step using PCOL which attracts a fee. If satisfied that the defendant is entitled to fee exemption, the organisation will submit the fee exemption form through the PCOL website to HM Courts and Tribunals Service. The defendant may then use PCOL to take such a step.\n(HM Courts and Tribunals Service website contains guidance as to when the entitlement to claim an exemption from payment of fees arises. The PCOL website will contain a list of organisations through which the defendant may claim an exemption from fees)."
+  },
+  {
+   "ref": "PD 55B para 5.1",
+   "label": "5.1",
+   "heading": "Claims which may be started using Possession Claims Online",
+   "anchor": "IDAGDM2",
+   "words": "Claims which may be started using Possession Claims Online\n5.1 A claim may be started online if –\n(1) it is brought under Sections I or IV of Part 55;\n(2) it includes a possession claim for residential property or a Renting Homes possession claim by –\n(a) a landlord against a tenant or contract holder, solely on the ground of arrears of rent (but not a claim for forfeiture of a lease); or\n(b) a mortgagee against a mortgagor, solely on the ground of default in the payment of sums due under a mortgage,\nrelating to land the address for which is served by a County Court hearing centre;\n(3) it does not include a claim for any other remedy except for payment of arrears of rent or money due under a mortgage, interest and costs;\n(3A) the claimant has an address for service in the United Kingdom;\n(4) the defendant has an address for service in England and Wales; and\n(5) the claimant is able to provide a postcode for the property."
+  },
+  {
+   "ref": "PD 55B para 5.2",
+   "label": "5.2",
+   "heading": "Claims which may be started using Possession Claims Online",
+   "anchor": "",
+   "words": "5.2 A claim must not be started online if a defendant is known to be a child or protected party."
+  },
+  {
+   "ref": "PD 55B para 6.1",
+   "label": "6.1",
+   "heading": "Starting a claim",
+   "anchor": "IDA5GM2",
+   "words": "Starting a claim\n6.1 A claimant may request the issue of a claim form by–\n(1) completing an online claim form at the PCOL website;\n(2) paying the appropriate issue fee electronically at the PCOL website or by some other means approved by HM Courts and Tribunals Service."
+  },
+  {
+   "ref": "PD 55B para 6.2",
+   "label": "6.2",
+   "heading": "Starting a claim",
+   "anchor": "IDALIM2",
+   "words": "6.2 The particulars of claim must be included in the online claim form and may not be filed separately. It is not necessary to file a copy of the tenancy agreement occupation contract, mortgage deed or mortgage agreement with the particulars of claim."
+  },
+  {
+   "ref": "PD 55B para 6.2A",
+   "label": "6.2A",
+   "heading": "Starting a claim",
+   "anchor": "IDA2IM2",
+   "words": "6.2A In the case of a possession claim for residential property or a renting homes possession claim that relies on a statutory ground or grounds for possession, the claimant must specify, in section 4(a) of the online claim form, the ground or grounds relied on."
+  },
+  {
+   "ref": "PD 55B para 6.3",
+   "label": "6.3",
+   "heading": "Starting a claim",
+   "anchor": "IDAKJM2",
+   "words": "6.3 Subject to paragraphs 6.3A and 6.3B, the particulars of claim must include a history of the rent or mortgage account, in schedule form setting out –\n(1) the dates and amounts of all payments due and payments made under the tenancy agreement occupation contract, mortgage deed or mortgage agreement either from the first date of default if that date occurred less than two years before the date of issue or for a period of two years immediately preceding the date of issue; and\n(2) a running total of the arrears."
+  },
+  {
+   "ref": "PD 55B para 6.3A",
+   "label": "6.3A",
+   "heading": "Starting a claim",
+   "anchor": "IDALKM2",
+   "words": "6.3A Paragraph 6.3B applies where the claimant has, before commencing proceedings, provided the defendant in schedule form with–\n(1) details of the dates and amounts of all payments due and payments made under the tenancy agreement occupation contract, mortgage deed or mortgage account –\n(a) for a period of two years immediately preceding the date of commencing proceedings; or\n(b) if the first date of default occurred less than two years before that date, from the first date of default; and\n(2) a running total of the arrears."
+  },
+  {
+   "ref": "PD 55B para 6.3B",
+   "label": "6.3B",
+   "heading": "Starting a claim",
+   "anchor": "IDA3LM2",
+   "words": "6.3B Where this paragraph applies the claimant may, in place of the information required by paragraph 6.3, include in his particulars of claim a summary only of the arrears containing at least the following information –\n(1) the amount of arrears –\n(a) as stated in the notice served –\n(i) under section 83 of the Housing Act 1985;\n(ii) under section 8 of the Housing Act 1988; or\n(iii) under section 159, 182 or 188 of the Renting Homes (Wales) Act 2016; or\n(b) as at the date of the claimant’s letter before action, as appropriate;\n(2) the dates and amounts of the last three payments in cleared funds made by the defendant or, if less than three payments have been made, the dates and amounts of all payments made;\n(3) the arrears at the date of issue, assuming that no further payments are made by the defendant."
+  },
+  {
+   "ref": "PD 55B para 6.3C",
+   "label": "6.3C",
+   "heading": "Starting a claim",
+   "anchor": "IDADNM2",
+   "words": "6.3C Where the particulars of claim include a summary only of the arrears the claimant must –\n(1) serve on the defendant not more than 7 days after the date of issue, a full, up-to-date arrears history containing at least the information required by paragraph 6.3; and\n(2) either –\n(a) make a witness statement confirming that he has complied with sub-paragraph (1) or (2) of paragraph 6.3A as appropriate, and including or exhibiting the full arrears history; or\n(b) verify by way of oral evidence at the hearing that he has complied with sub-paragraph (1) or (2) of paragraph 6.3A as appropriate and also produce and verify the full arrears history.\n(Rules 55.8(4) and 55.36(4) requires all witness statements to be filed and served at least 2 days before the hearing.)"
+  },
+  {
+   "ref": "PD 55B para 6.4",
+   "label": "6.4",
+   "heading": "Starting a claim",
+   "anchor": "IDAAPM2",
+   "words": "6.4 If the claimant wishes to rely on a history of arrears which is longer than two years, he should state this in his particulars and exhibit a full (or longer) schedule to a witness statement."
+  },
+  {
+   "ref": "PD 55B para 6.5",
+   "label": "6.5",
+   "heading": "Starting a claim",
+   "anchor": "IDAOPM2",
+   "words": "6.5 When an online claim form is received, an acknowledgment of receipt will automatically be sent to the claimant. The acknowledgment does not constitute notice that the claim form has been issued or served."
+  },
+  {
+   "ref": "PD 55B para 6.6",
+   "label": "6.6",
+   "heading": "Starting a claim",
+   "anchor": "IDA2PM2",
+   "words": "6.6 When the court issues a claim form following the submission of an online claim form, the claim is ‘brought’ for the purposes of the Limitation Act 1980 and any other enactment on the date on which the online claim form is received by the court’s computer system. The court will keep a record, by electronic or other means, of when online claim forms are received."
+  },
+  {
+   "ref": "PD 55B para 6.7",
+   "label": "6.7",
+   "heading": "Starting a claim",
+   "anchor": "IDAJQM2",
+   "words": "6.7 When the court issues a claim form it will –\n(1) serve a printed version of the claim form and a defence form on the defendant; and\n(2) send the claimant notice of issue by post or, where the claimant has supplied an e-mail address, by electronic means."
+  },
+  {
+   "ref": "PD 55B para 6.8",
+   "label": "6.8",
+   "heading": "Starting a claim",
+   "anchor": "IDAMRM2",
+   "words": "6.8 The claim shall be deemed to be served on the fifth day after the claim was issued irrespective of whether that day is a business day or not."
+  },
+  {
+   "ref": "PD 55B para 6.9",
+   "label": "6.9",
+   "heading": "Starting a claim",
+   "anchor": "IDA0RM2",
+   "words": "6.9 Where the period of time within which a defence must be filed ends on a day when the court is closed, the defendant may file his defence on the next day that the court is open."
+  },
+  {
+   "ref": "PD 55B para 6.10",
+   "label": "6.10",
+   "heading": "Starting a claim",
+   "anchor": "IDAISM2",
+   "words": "6.10 The claim form shall have printed on it a unique customer identification number or a password by which the defendant may access the claim on the PCOL website."
+  },
+  {
+   "ref": "PD 55B para 6.11",
+   "label": "6.11",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "6.11 PCOL will issue the proceedings in the appropriate County Court hearing centre by reference to the post code provided by the claimant and that court shall have jurisdiction to hear and determine the claim and to carry out enforcement of any judgment irrespective of whether the property is within or outside the jurisdiction of that court.\n(CPR 30.2(1) authorises proceedings to be transferred from one County Court to another.)"
+  },
+  {
+   "ref": "PD 55B para 7.1",
+   "label": "7.1",
+   "heading": "Defence",
+   "anchor": "IDALTM2",
+   "words": "Defence\n7.1 A defendant wishing to file –\n(1) a defence; or\n(2) a counterclaim (to be filed together with a defence) to a claim which has been issued through the PCOL system,\nmay, instead of filing a written form, do so by –\n(a) completing the relevant online form at the PCOL website; and\n(b) if the defendant is making a counterclaim, paying the appropriate fee electronically at the PCOL website or by some other means approved by HM Courts and Tribunals Service."
+  },
+  {
+   "ref": "PD 55B para 7.2",
+   "label": "7.2",
+   "heading": "Defence",
+   "anchor": "IDAIVM2",
+   "words": "7.2 Where a defendant files a defence by completing the relevant online form, he must not send the court a hard copy."
+  },
+  {
+   "ref": "PD 55B para 7.3",
+   "label": "7.3",
+   "heading": "Defence",
+   "anchor": "IDAWVM2",
+   "words": "7.3 When an online defence form is received, an acknowledgment of receipt will automatically be sent to the defendant. The acknowledgment does not constitute notice that the defence has been served."
+  },
+  {
+   "ref": "PD 55B para 7.4",
+   "label": "7.4",
+   "heading": "Defence",
+   "anchor": "IDA4VM2",
+   "words": "7.4 The online defence form will be treated as being filed –\n(1) on the day the court receives it, if it receives it before 4 p.m. on a working day; and\n(2) otherwise, on the next working day after the court receives the online defence form."
+  },
+  {
+   "ref": "PD 55B para 7.5",
+   "label": "7.5",
+   "heading": "Defence",
+   "anchor": "",
+   "words": "7.5 A defence is filed when the online defence form is received by the court’s computer system. The court will keep a record, by electronic or other means, of when online defence forms are received."
+  },
+  {
+   "ref": "PD 55B para 8.1",
+   "label": "8.1",
+   "heading": "Statement of truth",
+   "anchor": "IDAVXM2",
+   "words": "Statement of truth\n8.1 CPR Part 22 requires any statement of case to be verified by a statement of truth. This applies to any online claims and defences and application notices."
+  },
+  {
+   "ref": "PD 55B para 8.2",
+   "label": "8.2",
+   "heading": "Statement of truth",
+   "anchor": "IDAGYM2",
+   "words": "8.2 CPR Part 22 also requires that if an applicant wishes to rely on matters set out in his application notice as evidence, the application notice must be verified by a statement of truth. This applies to any application notice completed online that contains matters on which the applicant wishes to rely as evidence."
+  },
+  {
+   "ref": "PD 55B para 8.3",
+   "label": "8.3",
+   "heading": "Statement of truth",
+   "anchor": "IDAOYM2",
+   "words": "8.3 Attention is drawn to –\n(1) paragraph 2 of Practice Direction 22, which stipulates the form of the statement of truth; and\n(2) rule 22.1(6) and paragraph 3 of Practice Direction 22, which provides who may sign a statement of truth; and\n(3) CPR 32.14, which sets out the consequences of making, or causing to be made, a false statement in a document verified by a statement of truth, without an honest belief in its truth."
+  },
+  {
+   "ref": "PD 55B para 9.1",
+   "label": "9.1",
+   "heading": "Signature",
+   "anchor": "",
+   "words": "Signature\n9.1 Any provision of the CPR which requires a document to be signed by any person is satisfied by that person entering his name on an online form."
+  },
+  {
+   "ref": "PD 55B para 10.1",
+   "label": "10.1",
+   "heading": "Communication with the court electronically by the messaging service",
+   "anchor": "IDA20M2",
+   "words": "Communication with the court electronically by the messaging service\n10.1 If the PCOL website specifies that a court accepts electronic communications relating to claims brought using Possession Claims Online the parties may communicate with the court using the messaging service facility, available on the PCOL website (‘the messaging service’)."
+  },
+  {
+   "ref": "PD 55B para 10.2",
+   "label": "10.2",
+   "heading": "Communication with the court electronically by the messaging service",
+   "anchor": "IDAI1M2",
+   "words": "10.2 The messaging service is for brief and straightforward communications only. The PCOL website contains a list of examples of when it will not be appropriate to use the messaging service."
+  },
+  {
+   "ref": "PD 55B para 10.3",
+   "label": "10.3",
+   "heading": "Communication with the court electronically by the messaging service",
+   "anchor": "IDAU1M2",
+   "words": "10.3 Parties must not send to the court forms or attachments via the messaging service."
+  },
+  {
+   "ref": "PD 55B para 10.4",
+   "label": "10.4",
+   "heading": "Communication with the court electronically by the messaging service",
+   "anchor": "IDAA2M2",
+   "words": "10.4 The court shall treat any forms or attachments sent via the messaging service as not having been filed or received."
+  },
+  {
+   "ref": "PD 55B para 10.5",
+   "label": "10.5",
+   "heading": "Communication with the court electronically by the messaging service",
+   "anchor": "IDAI2M2",
+   "words": "10.5 The court will normally reply via the messaging service where –\n(1) the response is to a message transmitted via the messaging service; and\n(2) the sender has provided an e-mail address."
+  },
+  {
+   "ref": "PD 55B para 11.1",
+   "label": "11.1",
+   "heading": "Electronic applications",
+   "anchor": "IDAR3M2",
+   "words": "Electronic applications\n11.1 Certain applications in relation to a possession claim or Renting Homes possession claim started online may be made electronically (‘online applications’). An online application may be made if a form for that application is published on the PCOL website (‘online application form’) and the application is made at least five clear days before the hearing."
+  },
+  {
+   "ref": "PD 55B para 11.2",
+   "label": "11.2",
+   "heading": "Electronic applications",
+   "anchor": "IDA13M2",
+   "words": "11.2 If a claim for possession has been started online and a party wishes to make an online application, he may do so by –\n(1) completing the appropriate online application form at the PCOL website; and\n(2) paying the appropriate fee electronically at the PCOL website or by some other means approved by HM Courts and Tribunals Service."
+  },
+  {
+   "ref": "PD 55B para 11.3",
+   "label": "11.3",
+   "heading": "Electronic applications",
+   "anchor": "IDAC5M2",
+   "words": "11.3 When an online application form is received, an acknowledgment of receipt will automatically be sent to the applicant. The acknowledgment does not constitute a notice that the online application form has been issued or served."
+  },
+  {
+   "ref": "PD 55B para 11.4",
+   "label": "11.4",
+   "heading": "Electronic applications",
+   "anchor": "IDAO5M2",
+   "words": "11.4 Where an application must be made within a specified time, it is so made if the online application form is received by the court’s computer system within that time. The court will keep a record, by electronic or other means, of when online application forms are received."
+  },
+  {
+   "ref": "PD 55B para 11.5",
+   "label": "11.5",
+   "heading": "Electronic applications",
+   "anchor": "IDAY5M2",
+   "words": "11.5 When the court receives an online application form it shall –\n(1) serve a copy of the online application endorsed with the date of the hearing by post on the claimant at least two clear days before the hearing; and\n(2) send the defendant notice of service and confirmation of the date of the hearing by post; provided that\n(3) where either party has provided the court with an e-mail address for service, service of the application and/or the notice of service and confirmation of the hearing date may be effected by electronic means."
+  },
+  {
+   "ref": "PD 55B para 12.1",
+   "label": "12.1",
+   "heading": "Request for issue of warrant",
+   "anchor": "IDALBN2",
+   "words": "Request for issue of warrant\n12.1 Where –\n(1) the court has made an order for possession in a claim started online; and\n(2) the claimant is entitled to the issue of a warrant of possession without requiring the permission of the court\nthe claimant may request the issue of a warrant by completing an online request form at the PCOL website and paying the appropriate fee electronically at the PCOL website or by some other means approved by HM Courts and Tribunals Service."
+  },
+  {
+   "ref": "PD 55B para 12.2",
+   "label": "12.2",
+   "heading": "Request for issue of warrant",
+   "anchor": "IDANCN2",
+   "words": "12.2 A request under paragraph 12.1 will be treated as being filed –\n(1) on the day the court receives the request, if it receives it before 4 p.m. on a working day; and\n(2) otherwise, on the next working day after the court receives the request.\n(Rule 83.2 sets out certain circumstances in which a warrant of possession may not be issued without the permission of the court.)"
+  },
+  {
+   "ref": "PD 55B para 13.1",
+   "label": "13.1",
+   "heading": "Application to suspend warrant of possession",
+   "anchor": "IDAWDN2",
+   "words": "Application to suspend warrant of possession\n13.1 Where the court has issued a warrant of possession, the defendant may apply electronically for the suspension of the warrant, provided that:\n(1) the application is made at least five clear days before the appointment for possession; and\n(2) the defendant is not prevented from making such an application without the permission of the court."
+  },
+  {
+   "ref": "PD 55B para 13.2",
+   "label": "13.2",
+   "heading": "Application to suspend warrant of possession",
+   "anchor": "IDAVEN2",
+   "words": "13.2 The defendant may apply electronically for the suspension of the warrant, by –\n(1) completing an online application for suspension at the PCOL website; and\n(2) paying the appropriate fee electronically at the PCOL website or by some other means approved by HM Courts and Tribunals Service."
+  },
+  {
+   "ref": "PD 55B para 13.3",
+   "label": "13.3",
+   "heading": "Application to suspend warrant of possession",
+   "anchor": "IDA0FN2",
+   "words": "13.3 When an online application for suspension is received, an acknowledgment of receipt will automatically be sent to the defendant. The acknowledgment does not constitute a notice that the online application for suspension has been served."
+  },
+  {
+   "ref": "PD 55B para 13.4",
+   "label": "13.4",
+   "heading": "Application to suspend warrant of possession",
+   "anchor": "IDAGGN2",
+   "words": "13.4 Where an application must be made within a specified time, it is so made if the online application for suspension is received by the court’s computer system within that time. The court will keep a record, by electronic or other means, of when online applications for suspension are received."
+  },
+  {
+   "ref": "PD 55B para 13.5",
+   "label": "13.5",
+   "heading": "Application to suspend warrant of possession",
+   "anchor": "IDAQGN2",
+   "words": "13.5 When the court receives an online application for suspension it shall –\n(1) serve a copy of the online application for suspension endorsed with the date of the hearing by post on the claimant at least two clear days before the hearing; and\n(2) send the defendant notice of service and confirmation of the date of the hearing by post; provided that\n(3) where either party has provided the court with an e-mail address for service, service of the application and/or the notice of service and confirmation of the hearing date may be effected by electronic means."
+  },
+  {
+   "ref": "PD 55B para 14.1",
+   "label": "14.1",
+   "heading": "Viewing the case record",
+   "anchor": "IDA4HN2",
+   "words": "Viewing the case record\n14.1 A facility will be provided on the PCOL website for parties or their representatives to view –\n(1) an electronic record of the status of claims started online, which will be reviewed and, if necessary, updated at least once each day; and\n(2) all information relating to the case that has been filed by the parties electronically."
+  },
+  {
+   "ref": "PD 55B para 14.2",
+   "label": "14.2",
+   "heading": "Viewing the case record",
+   "anchor": "IDA4YN2",
+   "words": "14.2 In addition, where the PCOL website specifies that the court has the facility to provide viewing of such information by electronic means, the parties or their representatives may view the following information electronically –\n(1) court orders made in relation to the case; and\n(2) details of progress on enforcement and subsequent orders made."
+  }
+ ],
+ "sha": "f74f22445f9e55d910ff272e4d847eb5b65d5fcbc113d629f31a01b0cffc5ba2",
+ "captured": "26 November 2026"
+}

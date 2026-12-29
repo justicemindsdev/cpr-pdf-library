@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Civil Procedure Rules PDF library | Justice Minds</title>
+<meta name="description" content="Every Civil Procedure Rules Part and practice direction as a searchable PDF, checked against the official pages every day.">
+<style>
+:root{--ink:#18202a;--grey:#55616f;--blue:#125ea9;--line:#d7dfe7;--tint:#eaf0f6;--paper:#fff;--mark:#ffef5c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:var(--blue)}header,main,footer{max-width:1040px;margin:0 auto;padding:0 20px}
+.bar{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--blue);padding:16px 0 10px;font-size:13px;color:var(--grey)}.bar b{color:var(--ink)}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:-.02em;margin:34px 0 10px;text-wrap:balance}.lead{font-size:18px;color:var(--grey);max-width:62ch;margin:0 0 22px}
+.go{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 30px;font-size:15px}.go a:first-child{background:var(--blue);color:#fff;padding:10px 16px;text-decoration:none;border-radius:3px}.go a{padding:10px 0}
+label{display:block;font-weight:700;margin:0 0 6px}input{width:100%;font:inherit;font-size:18px;padding:13px 14px;border:1.5px solid var(--ink);border-radius:3px;color:var(--ink);background:#fff}
+input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.count{color:var(--grey);font-size:14px;margin:10px 0 18px;min-height:21px}h2{font-size:22px;margin:40px 0 8px}
+.hit{border-top:1px solid var(--line);padding:16px 0}.hit h3{margin:0 0 2px;font-size:17px}.hit .in{color:var(--grey);font-size:14px;margin:0 0 6px}.hit p{margin:0 0 8px;white-space:pre-line;max-width:78ch;overflow-wrap:anywhere}
+.lk{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 20px}mark{background:var(--mark);color:inherit}button{font:inherit;font-size:14px;color:var(--blue);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.docs{list-style:none;margin:0;padding:0}.docs li{display:grid;grid-template-columns:1fr auto auto;gap:4px 18px;border-top:1px solid var(--line);padding:9px 0;font-size:15px}.docs span{color:var(--grey);font-size:14px;font-variant-numeric:tabular-nums}
+.old{color:#8a1c1c}.new{color:#155a32}.cap{font-weight:700;font-size:14px;display:block}
+footer{border-top:1px solid var(--line);margin-top:50px;padding-top:16px;padding-bottom:40px;color:var(--grey);font-size:13.5px}
+@media(max-width:640px){.docs li{grid-template-columns:1fr}.bar{flex-direction:column;gap:2px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><span><b>JUSTICE MINDS</b> Forensic Intelligence</span><span>Checked against the official pages on {{CHECKED}}</span></div>
+<h1>Civil Procedure Rules, as PDFs</h1>
+<p class="lead">Every Part, practice direction and pre-action protocol, with the statute sections they are read with. Search for a rule and open it on its own page.</p>
+<div class="go"><a href="CPR_Full_Collection.pdf">Open the full collection ({{PAGES}} pages)</a><a href="INDEX.csv" download>Download the index (CSV)</a><a href="CHANGES.csv" download>Download the changes register (CSV)</a><a href="CHECKS.csv" download>Download the daily check log (CSV)</a></div>
+</header>
+<main>
+<label for="q">Search {{SECTIONS}} rules and paragraphs</label>
+<input id="q" type="search" autocomplete="off" placeholder="54.5, or time limit for judicial review">
+<div class="count" id="n" aria-live="polite"></div><div id="r"></div>
+<section id="ch"><h2>Changes found ({{CHANGES}})</h2><div id="c"></div></section>
+<section id="dl"><h2>All {{DOCS}} documents</h2><ul class="docs" id="d"></ul></section>
+</main>
+<footer>Independent publication by Justice Minds Forensic Intelligence Ltd, Co. No. 16331423. It is not an official one: follow the official link before you rely on a rule. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. <a href="editions/CPR_Public_Reference_Collection_2026-10-19.pdf">First edition, 19 October 2026</a>. <a href="https://github.com/justicemindsdev/cpr-pdf-library">Files and history on GitHub</a>.</footer>
+<script>
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D=[],R=[],L=[],C=[],shown=5;
+const pdf=(k,p)=>`pdf/${D[k][1]}.pdf#page=${p}`;
+function mark(t,ws){t=esc(t);ws=ws.filter(w=>w.length>1).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));return ws.length?t.replace(new RegExp(`(${ws.join('|')})`,'gi'),'<mark>$1</mark>'):t}
+function hit(i,ws){const[ref,head,k,p,a,w]=R[i],long=w.length>620;
+ return `<article class="hit"><h3>${esc(ref)}</h3><p class="in">${esc(D[k][0])}${D[k][3]?'. Official page updated '+esc(D[k][3]):''}</p><p>${mark(long?w.slice(0,600)+'…':w,ws)}</p><div class="lk"><a href="${pdf(k,p)}">Open in the PDF, page ${p}</a><a href="${esc(D[k][2]+a)}">Open the official words</a>${long?`<button data-i="${i}">Show all of it</button>`:''}</div></article>`}
+let ws=[];
+function find(){const q=$('q').value.trim().toLowerCase();$('ch').hidden=$('dl').hidden=!!q;if(!q){$('n').textContent='';$('r').innerHTML='';return}
+ const m=q.match(/^(?:cpr|rule|r\.?|part)?\s*(\d+[a-z]*\.\d+[a-z]*)$/i);ws=m?[m[1]]:q.split(/\s+/).filter(w=>w.length>2||/\d/.test(w));let f=[];
+ if(m){f=R.map((r,i)=>i).filter(i=>new RegExp('(^|\\s)'+m[1].replace('.','\\.')+'( \\[|$)','i').test(R[i][0]));f.sort((a,b)=>R[b][0].startsWith('CPR')-R[a][0].startsWith('CPR'))}
+ else f=L.map((t,i)=>{let s=0;for(const w of ws){const k=t.indexOf(w);if(k<0)return null;s+=(R[i][0]+R[i][1]).toLowerCase().includes(w)?5:1}if(t.includes(q))s+=20;return[s-Math.log10(t.length)/2,i]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+ $('n').textContent=f.length?`${f.length} found${f.length>40?', first 40 shown':''}`:'Nothing holds all of those words. Try fewer words, or a rule number.';
+ $('r').innerHTML=f.slice(0,40).map(i=>hit(i,ws)).join('')}
+function changes(){$('c').innerHTML=C.length?C.slice(0,shown).map(x=>`<article class="hit"><h3>${esc(x.REF)}: ${esc(x.CHANGE.toLowerCase())}</h3><p class="in">${esc(x.DOCUMENT)}. Found ${esc(x['DATE FOUND'])}${x['COMPARED WITH CAPTURE OF']?', compared with '+esc(x['COMPARED WITH CAPTURE OF']):''}</p>${x['OLD WORDS']?`<p class="old"><span class="cap">Before</span>${esc(x['OLD WORDS'].slice(0,500))}</p>`:''}${x['NEW WORDS']?`<p class="new"><span class="cap">Now</span>${esc(x['NEW WORDS'].slice(0,500))}</p>`:''}<div class="lk">${x['PDF LINK']?`<a href="${esc(x['PDF LINK'])}">Open in the PDF</a>`:''}<a href="${esc(x['OFFICIAL LINK'])}">Open the official page</a></div></article>`).join('')+(C.length>shown?`<p><button id="more">Show 20 more changes</button></p>`:''):'<p class="in">None since the first capture.</p>'}
+document.addEventListener('click',e=>{if(e.target.id==='more'){shown+=20;changes()}const i=e.target.dataset.i;if(i){e.target.closest('.hit').children[2].innerHTML=mark(R[i][5],ws);e.target.remove()}});
+let t;$('q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>{find();history.replaceState(null,'',$('q').value?'#q='+encodeURIComponent($('q').value):location.pathname)},120)});
+Promise.all([fetch('index.json').then(r=>r.json()),fetch('changes.json').then(r=>r.json())]).then(([x,c])=>{D=x.docs;R=x.rows;L=R.map(r=>(r[0]+' '+r[1]+' '+r[5]).toLowerCase());C=c;
+ $('d').innerHTML=D.map(d=>`<li><a href="pdf/${d[1]}.pdf">${esc(d[0])}</a><span>${d[5]} pages</span><span>${d[3]?'Updated '+esc(d[3]):''}</span></li>`).join('');changes();
+ const h=location.hash.match(/^#q=(.*)/);if(h){$('q').value=decodeURIComponent(h[1]);find()}}).catch(()=>{$('n').textContent='The index did not load. Refresh the page, or open the full collection above.'});
+</script>
+</body>
+</html>

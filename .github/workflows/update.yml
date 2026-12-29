@@ -1,0 +1,28 @@
+name: Check the official pages, update the PDFs, publish
+on:
+  schedule: [{cron: "20 5 * * *"}]
+  workflow_dispatch:
+  push: {branches: [main], paths: ["*.py", "page.html", "SOURCES.csv", ".github/workflows/update.yml"]}
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: update, cancel-in-progress: false}
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    environment: {name: github-pages, url: "${{ steps.live.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt && playwright install --with-deps chromium && sudo apt-get install -y -q fonts-liberation fonts-noto-core
+      - run: python build.py run
+      - run: python build.py site
+      - name: Save to git
+        run: |
+          git config user.name "cpr-pdf-library"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && (git diff --cached --quiet || git commit -q -m "Checked against the official pages $(date -u +%Y-%m-%d)") && git pull -q --rebase && git push -q
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: live
+        uses: actions/deploy-pages@v4

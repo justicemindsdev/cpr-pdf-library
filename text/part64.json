@@ -1,0 +1,81 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part64",
+ "slug": "part64",
+ "title": "PART 64 – ESTATES, TRUSTS AND CHARITIES",
+ "short": "CPR Part 64",
+ "updated": "30 January 2017",
+ "sections": [
+  {
+   "ref": "CPR Part 64, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Contents of this Part\nTitle Number\nGeneral Rule 64.1\nI CLAIMS RELATING TO THE ADMINISTRATION OF ESTATES AND TRUSTS\nScope of this Section Rule 64.2\nClaim form Rule 64.3\nParties Rule 64.4\nII CHARITY PROCEEDINGS\nScope of this Section and interpretation Rule 64.5\nApplication for permission to take charity proceedings Rule 64.6"
+  },
+  {
+   "ref": "CPR 64.1",
+   "label": "64.1",
+   "heading": "General",
+   "anchor": "",
+   "words": "General\n64.1\n(1) This Part contains rules –\n(a) in Section I, about claims relating to –\n(i) the administration of estates of deceased persons, and\n(ii) trusts; and\n(b) in Section II, about charity proceedings.\n(2) In this Part and Practice Directions 64A and 64B, where appropriate, references to trustees include executors and administrators.\n(3) All proceedings in the High Court to which this Part applies must be brought in a Property, Trusts and Probate List of the Business and Property Division."
+  },
+  {
+   "ref": "CPR Part 64, I CLAIMS RELATING TO THE ADMINISTRATION OF ESTATES AND TRUSTS",
+   "label": "",
+   "heading": "I CLAIMS RELATING TO THE ADMINISTRATION OF ESTATES AND TRUSTS",
+   "anchor": "",
+   "words": "I CLAIMS RELATING TO THE ADMINISTRATION OF ESTATES AND TRUSTS"
+  },
+  {
+   "ref": "CPR 64.2",
+   "label": "64.2",
+   "heading": "Scope of this Section",
+   "anchor": "",
+   "words": "Scope of this Section\n64.2\nThis Section of this Part applies to claims –\n(a) for the court to determine any question arising in –\n(i) the administration of the estate of a deceased person; or\n(ii) the execution of a trust;\n(b) for an order for the administration of the estate of a deceased person, or the execution of a trust, to be carried out under the direction of the court (‘an administration order’);\n(c) under the Variation of Trusts Act 19581; or\n(d) under section 48 of the Administration of Justice Act 19852."
+  },
+  {
+   "ref": "CPR 64.3",
+   "label": "64.3",
+   "heading": "Claim form",
+   "anchor": "",
+   "words": "Claim form\n64.3\nA claim to which this Section applies must be made by issuing a Part 8 claim form."
+  },
+  {
+   "ref": "CPR 64.4",
+   "label": "64.4",
+   "heading": "Parties",
+   "anchor": "",
+   "words": "Parties\n64.4\n(1) In a claim to which this Section applies, other than an application under section 48 of the Administration of Justice Act 1985 –\n(a) all the trustees must be parties;\n(b) if the claim is made by trustees, any of them who does not consent to being a claimant must be made a defendant; and\n(c) the claimant may make parties to the claim any persons with an interest in or claim against the estate, or an interest under the trust, who it is appropriate to make parties having regard to the nature of the order sought.\n(2) In addition, in a claim under the Variation of Trusts Act 1958, unless the court directs otherwise any person who –\n(a) created the trust; or\n(b) provided property for the purposes of the trust,\nmust, if still alive, be made a party to the claim.\n(The court may, under rule 19.2, order additional persons to be made parties to a claim.)"
+  },
+  {
+   "ref": "CPR Part 64, II CHARITY PROCEEDINGS",
+   "label": "",
+   "heading": "II CHARITY PROCEEDINGS",
+   "anchor": "",
+   "words": "II CHARITY PROCEEDINGS"
+  },
+  {
+   "ref": "CPR 64.5",
+   "label": "64.5",
+   "heading": "Scope of this Section and interpretation",
+   "anchor": "",
+   "words": "Scope of this Section and interpretation\n64.5\n(1) This Section applies to charity proceedings.\n(2) In this Section –\n(a) ‘the Act’ means the Charities Act 19933;\n(b) ‘charity proceedings’ has the same meaning as in section 33(8) of the Act; and\n(c) ‘the Commissioners’ means the Charity Commissioners for England and Wales."
+  },
+  {
+   "ref": "CPR 64.6",
+   "label": "64.6",
+   "heading": "Application for permission to take charity proceedings",
+   "anchor": "",
+   "words": "Application for permission to take charity proceedings\n64.6\n(1) An application to the High Court under section 33(5) of the Act for permission to start charity proceedings must be made within 21 days after the refusal by the Commissioners of an order authorising proceedings.\n(2) The application must be made by issuing a Part 8 claim form, which must contain the information specified in Practice Direction 64A.\n(3) The Commissioners must be made defendants to the claim, but the claim form need not be served on them or on any other person.\n(4) The judge considering the application may direct the Commissioners to file a written statement of their reasons for their decision.\n(5) The court will serve on the applicant a copy of any statement filed under paragraph (4).\n(6) The judge may either –\n(a) give permission without a hearing; or\n(b) fix a hearing."
+  },
+  {
+   "ref": "CPR Part 64, Footnotes",
+   "label": "",
+   "heading": "Footnotes",
+   "anchor": "",
+   "words": "Footnotes\n1. 1958 c.53.\n2. 1985 c.61. Section 48 has been amended by the Courts and Legal Services Act 1990 (c.41).\n3. 1993 c.10."
+  }
+ ],
+ "sha": "d92e07c52c0007a1276664935955a6c1f7e6e7bb83a7fdbbef5a1a08eb5ac1de",
+ "captured": "26 November 2026"
+}

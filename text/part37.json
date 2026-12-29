@@ -1,0 +1,46 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part37",
+ "slug": "part37",
+ "title": "PART 37 – MISCELLANEOUS PROVISIONS ABOUT PAYMENTS INTO COURT",
+ "short": "CPR Part 37",
+ "updated": "30 January 2017",
+ "sections": [
+  {
+   "ref": "CPR Part 37, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Contents of this Part\nTitle Number\nMoney paid into court under a court order Rule 37.1\nMoney paid into court where defendant wishes to rely on a defence of tender before claim Rule 37.2\nPayment out of money paid into court Rule 37.3\nPayment into court under enactments Rule 37.4"
+  },
+  {
+   "ref": "CPR 37.1",
+   "label": "37.1",
+   "heading": "Money paid into court under a court order",
+   "anchor": "",
+   "words": "Money paid into court under a court order\n37.1\nA party who makes a payment into court under a court order must –\n(a) serve notice of the payment on every other party; and\n(b) in relation to each such notice, file a certificate of service."
+  },
+  {
+   "ref": "CPR 37.2",
+   "label": "37.2",
+   "heading": "Money paid into court where defendant wishes to rely on a defence of tender before claim",
+   "anchor": "",
+   "words": "Money paid into court where defendant wishes to rely on a defence of tender before claim\n37.2\n(1) Where a defendant wishes to rely on a defence of tender before claim (GL) he must make a payment into court of the amount he says was tendered.\n(2) If the defendant does not make a payment in accordance with paragraph (1), the defence of tender before claim will not be available to him until he does so."
+  },
+  {
+   "ref": "CPR 37.3",
+   "label": "37.3",
+   "heading": "Payment out of money paid into court",
+   "anchor": "",
+   "words": "Payment out of money paid into court\n37.3\n(1) Money paid into court under a court order or in support of a defence of tender before claim (GL) may not be paid out without the court’s permission except where –\n(a) a Part 36 offer is accepted without needing the permission of the court; and\n(b) the defendant agrees that a sum paid into court by him should be used to satisfy the offer (in whole or in part).\n(Rule 36.11 sets out when the court’s permission is required to accept a Part 36 offer)"
+  },
+  {
+   "ref": "CPR 37.4",
+   "label": "37.4",
+   "heading": "Payment into court under enactments",
+   "anchor": "",
+   "words": "Payment into court under enactments\n37.4\nA practice direction may set out special provisions with regard to payments into court under various enactments."
+  }
+ ],
+ "sha": "07dd67f30a51705446f67ccf4246edb7b4e72213a9f0a0b386de6236151980a8",
+ "captured": "26 November 2026"
+}

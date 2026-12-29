@@ -1,0 +1,53 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part-86-stakeholder-claims-and-applications",
+ "slug": "part-86-stakeholder-claims-and-applications",
+ "title": "PART 86 – STAKEHOLDER CLAIMS AND APPLICATIONS",
+ "short": "CPR Part 86",
+ "updated": "30 January 2017",
+ "sections": [
+  {
+   "ref": "CPR Part 86, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Contents of this Part\nTitle Number\nScope of this Part and interpretation 86.1\nStakeholder application 86.2\nPowers of the court hearing a stakeholder application 86.3\nTrial of issue 86.4\nCosts 86.5"
+  },
+  {
+   "ref": "CPR 86.1",
+   "label": "86.1",
+   "heading": "Scope of this Part and interpretation",
+   "anchor": "86.1",
+   "words": "Scope of this Part and interpretation\n86.1\n(1) This Part contains rules which apply where—\n(a) a person is under a liability in respect of a debt or in respect of any money, goods or chattels; and\n(b) competing claims are made or expected to be made against that person in respect of that debt or money or for those goods or chattels by two or more persons.\n(2) In this Part—\n(a) ‘stakeholder’ means any person to whom paragraph (1) applies;\n(b) ‘stakeholder application’ means an application made under rule 86.2(1)."
+  },
+  {
+   "ref": "CPR 86.2",
+   "label": "86.2",
+   "heading": "Stakeholder application",
+   "anchor": "86.2",
+   "words": "Stakeholder application\n86.2\n(1) A stakeholder may make an application to the court for a direction as to whom the stakeholder should—\n(a) pay a debt or money; or\n(b) give any goods or chattels.\n(2) Such application must be made to the court in which an existing claim is pending against the stakeholder, or, if no claim is pending, to the court in which the stakeholder might be sued.\n(3) A stakeholder application must be made by Part 8 claim form unless made in an existing claim, in which case it must be made by application notice in accordance with Part 23.\n(4) A claim form or application notice under this rule must be supported by a witness statement stating that the stakeholder—\n(a) claims no interest in the subject-matter in dispute other than for charges or costs;\n(b) does not collude with any of the claimants to that subject-matter; and\n(c) is willing to pay or transfer that subject-matter into court or to dispose of it as the court may direct.\n(5) The stakeholder must serve the claim form or application notice on all other persons who, so far as they are aware, asserts a claim to the subject matter of the stakeholder application.\n(6) A respondent who is served with a claim form or application notice under this rule must within 14 days file at court and serve on the stakeholder a witness statement specifying any money and describing any goods and chattels claimed and setting out the grounds upon which such claim is based.\n(7) The claim form or application notice will be referred to a Master or a District Judge."
+  },
+  {
+   "ref": "CPR 86.3",
+   "label": "86.3",
+   "heading": "Powers of court hearing a stakeholder application",
+   "anchor": "86.3",
+   "words": "Powers of court hearing a stakeholder application\n86.3\n(1) At any hearing in a stakeholder application, the court may—\n(a) order that any stakeholder or any claimant to the subject matter of the application be made a defendant in any claim pending with respect to the subject-matter in dispute;\n(b) order that an issue between all parties be stated and tried and may direct which of the parties is to be claimant and which defendant, and give all necessary directions for trial;\n(c) determine the stakeholder application summarily;\n(d) give directions for the determination of the application summarily or of any issue on the application; or\n(e) give directions for the retention, sale or disposal of the subject matter of the application, and for the payment of any proceeds of sale.\n(2) Nothing in this rule limits the court’s case management powers to make any other directions permissible under these Rules."
+  },
+  {
+   "ref": "CPR 86.4",
+   "label": "86.4",
+   "heading": "Trial of issue",
+   "anchor": "86.4",
+   "words": "Trial of issue\n86.4\n(1) Part 39 will, with the necessary modifications, apply to the trial of a preliminary issue directed to be tried in a stakeholder application as it applies to the trial of a claim.\n(2) The court by which an issue is tried may give such judgment or make such order as finally to dispose of all questions arising in the stakeholder application."
+  },
+  {
+   "ref": "CPR 86.5",
+   "label": "86.5",
+   "heading": "Costs",
+   "anchor": "86.5",
+   "words": "Costs\n86.5\n(1) The court may in or for the purposes of any stakeholder application make such order as to costs or any other matter as it thinks just.\n(2) Where a respondent fails to appear at the hearing, the court may direct that the stakeholder’s costs shall be summarily assessed."
+  }
+ ],
+ "sha": "7e7b555d3a27c6d0f3d0db38c4bfe00beeeb017b7f422c37fd2b3517e5ce7bb6",
+ "captured": "26 November 2026"
+}

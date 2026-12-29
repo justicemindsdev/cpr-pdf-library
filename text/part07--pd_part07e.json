@@ -1,0 +1,284 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07/pd_part07e",
+ "slug": "part07--pd_part07e",
+ "title": "PRACTICE DIRECTION 7C – MONEY CLAIM ONLINE",
+ "short": "PD 7C",
+ "updated": "1 October 2023",
+ "sections": [
+  {
+   "ref": "PD 7C, This Practice Direction supplements CPR Part 7",
+   "label": "",
+   "heading": "This Practice Direction supplements CPR Part 7",
+   "anchor": "",
+   "words": "This Practice Direction supplements CPR Part 7\nContents of this Practice Direction\nTitle\nGeneral\nSecurity\nFees\nTypes of claims which may be started using Money Claim Online\nStarting a claim\nParticulars of claim and certificate of service\nOnline response\nCounterclaim\nStatement of truth\nSignature\nRequest for judgment or issue of warrant\nTransfer of claim\nEnforcement\nViewing the case record"
+  },
+  {
+   "ref": "PD 7C para 1.1",
+   "label": "1.1",
+   "heading": "General",
+   "anchor": "1.1",
+   "words": "General\n1.1 This practice direction provides for a scheme in which, in the circumstances set out in this practice direction, a request for a claim form to be issued and other specified documents may be filed electronically (‘Money Claim Online’)."
+  },
+  {
+   "ref": "PD 7C para 1.2",
+   "label": "1.2",
+   "heading": "General",
+   "anchor": "",
+   "words": "1.2 This practice direction enables claimants –\n(1) to start certain types of County Court claims by requesting the issue of a claim form electronically via HM Courts and Tribunals Service website; and\n(2) where a claim has been started electronically –\n(a) to file electronically a request for –\n(i) judgment in default;\n(ii) judgment on acceptance of an admission of the whole of the amount claimed; or\n(iii) the issue of a warrant of control; and\n(b) to view an electronic record of the progress of the claim."
+  },
+  {
+   "ref": "PD 7C para 1.3",
+   "label": "1.3",
+   "heading": "General",
+   "anchor": "",
+   "words": "1.3 This practice direction also enables defendants–\n(1) to file electronically–\n(a) an acknowledgment of service;\n(b) a part admission;\n(c) a defence; or\n(d) a counterclaim (if filed together with a defence); and\n(2) to view an electronic record of the progress of the claim."
+  },
+  {
+   "ref": "PD 7C para 1.4",
+   "label": "1.4",
+   "heading": "General",
+   "anchor": "",
+   "words": "1.4 Claims started using Money Claim Online will be issued in the Civil National Business Centre and will proceed at that Centre unless they are sent to a County Court hearing centre. The address for filing any document, application or request (other than one which is filed electronically in accordance with this practice direction) is the Civil National Business Centre, St Katharine’s House, 21-27 St Katharine’s Street, Northampton, NN1 2LH, DX 702885 Northampton 7."
+  },
+  {
+   "ref": "PD 7C para 2",
+   "label": "2",
+   "heading": "Security",
+   "anchor": "2.1",
+   "words": "Security\n2 HM Courts and Tribunals Service will take such measures as it thinks fit to ensure the security of steps taken or information stored electronically. These may include requiring users of Money Claim Online–\n(1) to enter a customer identification and password;\n(2) to provide personal information for identification purposes; and\n(3) to comply with any other security measures,\nbefore taking any of the steps mentioned in paragraph 1.2 or 1.3."
+  },
+  {
+   "ref": "PD 7C para 3.1",
+   "label": "3.1",
+   "heading": "Fees",
+   "anchor": "3.1",
+   "words": "Fees\n3.1 Where this practice direction provides for a fee to be paid electronically, it may be paid by –\n(1) credit card;\n(2) debit card; or\n(3) any other method which HM Courts and Tribunals Service may permit."
+  },
+  {
+   "ref": "PD 7C para 3.2",
+   "label": "3.2",
+   "heading": "Fees",
+   "anchor": "",
+   "words": "3.2 A step may only be taken using Money Claim Online on payment of the prescribed fee. The Civil Proceedings Fees Order 2008 provides that a party may, in certain circumstances, be entitled to a remission or part remission of a fee prescribed by that Order. HM Courts and Tribunals Service website contains guidance as to when this entitlement might arise."
+  },
+  {
+   "ref": "PD 7C para 3.3",
+   "label": "3.3",
+   "heading": "Fees",
+   "anchor": "",
+   "words": "3.3 A claimant who wishes to apply for a remission or part remission of fees must not use Money Claim Online and must file the claim form at the County Court Money Claims Centre."
+  },
+  {
+   "ref": "PD 7C para 4",
+   "label": "4",
+   "heading": "Types of claims which may be started using Money Claim Online",
+   "anchor": "4.1",
+   "words": "Types of claims which may be started using Money Claim Online\n4 A claim may be started using Money Claim Online if it meets all the following conditions –\n(1) the only remedy claimed is a specified amount of money –\n(a) less than £100,000 (excluding any interest or costs claimed); and\n(b) in sterling;\n(2) the procedure under Part 7 is used;\n(3) the claimant is not –\n(a) a child or protected party; or\n(b) in receipt of legal aid,\n(3A) the claimant’s address for service is within the United Kingdom;\n(4) the claim is against –\n(a) a single defendant; or\n(b) two defendants, if the claim is for a single amount against each of them;\n(5) the defendant is not –\n(a) the Crown; or\n(b) a person known to be a child or protected party; and\n(6) the defendant’s address for service is within England and Wales.\n(‘Protected party’ has the same meaning as in rule 21.1(2).)"
+  },
+  {
+   "ref": "PD 7C para 5.1",
+   "label": "5.1",
+   "heading": "Starting a claim",
+   "anchor": "5.1",
+   "words": "Starting a claim\n5.1 A claimant may request the issue of a claim form by–\n(1) completing and sending an online claim form; and\n(2) electronically paying the appropriate issue fee,\nvia HM Courts and Tribunals Service website."
+  },
+  {
+   "ref": "PD 7C para 5.2",
+   "label": "5.2",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "5.2 Detailed particulars of claim must either be –\n(1) included in the online claim form but must be limited in size to not more than 1080 characters (including spaces); or\n(2) served and filed by the claimant separately from the claim form in accordance with paragraph 6 but the claimant must –\n(a) state that detailed particulars of claim will follow; and\n(b) include a brief summary of the claim,\nin the online claim form in the section headed ‘particulars of claim’."
+  },
+  {
+   "ref": "PD 7C para 5.2A",
+   "label": "5.2A",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "5.2A The requirement in paragraph 7.3 of Practice Direction 16 for documents to be attached to the particulars of contract claims does not apply to claims started using an online claim form, unless the particulars of claim are served separately in accordance with paragraph 5.2 of this practice direction."
+  },
+  {
+   "ref": "PD 7C para 5.3",
+   "label": "5.3",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "5.3 When an online claim form is received by the Money Claim Online website, an acknowledgment of receipt will automatically be sent to the claimant. The acknowledgment of receipt does not constitute a notice that the claim form has been issued."
+  },
+  {
+   "ref": "PD 7C para 5.4",
+   "label": "5.4",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "5.4 When the court issues a claim form following the submission of an online claim form, the claim is ‘brought’ for the purposes of the Limitation Act 1980 and any other enactment on the date on which the online claim form is received by the court’s computer system. The court will keep a record, by electronic or other means, of when online claim forms are received."
+  },
+  {
+   "ref": "PD 7C para 5.5",
+   "label": "5.5",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "5.5 When the court issues a claim form, it will –\n(1) serve a printed version of the claim form on the defendant; and\n(2) send the claimant notice of issue."
+  },
+  {
+   "ref": "PD 7C para 5.6",
+   "label": "5.6",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "5.6 The claim form will have printed on it a unique customer identification number or a password by which the defendant may access details of the claim on HM Courts and Tribunals Service website."
+  },
+  {
+   "ref": "PD 7C para 5.7",
+   "label": "5.7",
+   "heading": "Starting a claim",
+   "anchor": "",
+   "words": "5.7 The claim form will be deemed to be served on the fifth day after the claim was issued irrespective of whether that day is a business day or not. ‘Business day’ has the same meaning as in rule 6.2(b)."
+  },
+  {
+   "ref": "PD 7C para 6.1",
+   "label": "6.1",
+   "heading": "Particulars of claim and certificate of service",
+   "anchor": "6.1",
+   "words": "Particulars of claim and certificate of service\n6.1 Where the particulars of claim are served by the claimant separately from the claim form pursuant to paragraph 5.2(2), the claimant must –\n(1) serve the particulars of claim in accordance with rule 7.4(1)(b); and\n(2) file a certificate of service in form N215 at the Civil National Business Centre within 14 days of service of the particulars of claim on the defendant."
+  },
+  {
+   "ref": "PD 7C para 6.2",
+   "label": "6.2",
+   "heading": "Particulars of claim and certificate of service",
+   "anchor": "",
+   "words": "6.2 The certificate of service may be filed by sending form N215 by email to ccbc@justice.gov.uk. However, the subject line to the e-mail must contain the claim number."
+  },
+  {
+   "ref": "PD 7C para 6.3",
+   "label": "6.3",
+   "heading": "Particulars of claim and certificate of service",
+   "anchor": "",
+   "words": "6.3 The claimant must file the particulars of claim at the court to which the proceedings are sent under paragraph 12.1 or 12.2 within 7 days of service of the notice of transfer by the court."
+  },
+  {
+   "ref": "PD 7C para 6.4",
+   "label": "6.4",
+   "heading": "Particulars of claim and certificate of service",
+   "anchor": "",
+   "words": "6.4 Where the proceedings are not sent to a County Court hearing centre under paragraph 12.1 or 12.2 and remain at the Civil National Business Centre, the claimant is not required to file the particulars of claim unless ordered to do so."
+  },
+  {
+   "ref": "PD 7C para 7.1",
+   "label": "7.1",
+   "heading": "Online response",
+   "anchor": "7.1",
+   "words": "Online response\n7.1 A defendant wishing to file –\n(1) an acknowledgment of service of the claim form under Part 10;\n(2) a part admission under rule 14.2;\n(3) a defence under Part 15; or\n(4) a counterclaim (to be filed together with a defence),\nmay, instead of filing a written form, do so by completing and sending the relevant online form at www.hmcourts-service.gov.uk/onlineservices/mcol."
+  },
+  {
+   "ref": "PD 7C para 7.2",
+   "label": "7.2",
+   "heading": "Online response",
+   "anchor": "",
+   "words": "7.2 Where a defendant files an online form –\n(1) a hard copy must not be sent in addition;\n(2) the form is not filed until it is received by the court, whatever time it is shown to have been sent;\n(3) an online form received after 4 p.m. will be treated as filed on the next day the court office is open; and\n(4) where a time limit applies, it remains the responsibility of the defendant to ensure that the online form is filed in time."
+  },
+  {
+   "ref": "PD 7C para 8",
+   "label": "8",
+   "heading": "Counterclaim",
+   "anchor": "",
+   "words": "Counterclaim\n8 Where a counterclaim is filed using an online form, any fee payable must be paid to the court to which the claim is transferred under paragraph 12.1 or 12.2."
+  },
+  {
+   "ref": "PD 7C para 9.1",
+   "label": "9.1",
+   "heading": "Statement of truth",
+   "anchor": "9.1",
+   "words": "Statement of truth\n9.1 Part 22 requires any statement of case to be verified by a statement of truth. This applies to all online forms."
+  },
+  {
+   "ref": "PD 7C para 9.2",
+   "label": "9.2",
+   "heading": "Statement of truth",
+   "anchor": "",
+   "words": "9.2 The statement of truth in an online statement of case must be in the form specified in paragraph 2.1 of Practice Direction 22."
+  },
+  {
+   "ref": "PD 7C para 9.3",
+   "label": "9.3",
+   "heading": "Statement of truth",
+   "anchor": "",
+   "words": "9.3 Attention is drawn to –\n(1) paragraph 3 of Practice Direction 22, which provides who may sign a statement of truth; and\n(2) rule 32.14, which sets out the consequences of making, or causing to be made, a false statement in a document verified by a statement of truth, without an honest belief in its truth."
+  },
+  {
+   "ref": "PD 7C para 10",
+   "label": "10",
+   "heading": "Signature",
+   "anchor": "10.1",
+   "words": "Signature\n10 Any provision of the CPR which requires a document to be signed by any person is satisfied by that person entering their name on an online form."
+  },
+  {
+   "ref": "PD 7C para 11.1",
+   "label": "11.1",
+   "heading": "Request for judgment or issue of warrant",
+   "anchor": "11.1",
+   "words": "Request for judgment or issue of warrant\n11.1 If, in a claim started using Money Claim Online–\n(1) the claimant wishes to apply for judgment in default in accordance with Part 12; or\n(2) the defendant has made an admission of the whole of the claim in accordance with rule 14.2,\nthe claimant may request judgment to be entered in default or on the admission (as the case may be) by completing and sending an online request form at www.hmcourts-service.gov.uk/onlineservices/mcol."
+  },
+  {
+   "ref": "PD 7C para 11.2",
+   "label": "11.2",
+   "heading": "Request for judgment or issue of warrant",
+   "anchor": "",
+   "words": "11.2 Where –\n(1) judgment has been entered following a request under paragraph 11.1; and\n(2) the claimant is entitled to the issue of a warrant of control without requiring the permission of the court,\nthe claimant may request the issue of a warrant of control by –\n(a) completing and sending an online request form; and\n(b) electronically paying the appropriate fee,\nat www.hmcourts-service.gov.uk/onlineservices/mcol."
+  },
+  {
+   "ref": "PD 7C para 11.3",
+   "label": "11.3",
+   "heading": "Request for judgment or issue of warrant",
+   "anchor": "",
+   "words": "11.3 A request under paragraph 11.1 or 11.2 will be treated as being filed –\n(1) on the day the court receives the request, if it receives it before 9a.m. on a working day (which is any day on which the court is open); and\n(2) otherwise, on the next working day after the court receives the request."
+  },
+  {
+   "ref": "PD 7C para 12.1",
+   "label": "12.1",
+   "heading": "Transfer of claim",
+   "anchor": "12.1",
+   "words": "Transfer of claim\n12.1 Where the defendant is an individual and the claim has not been sent to a County Court hearing centre, the claim will be sent to the defendant’s home court –\n(1) under rule 13.4, if the defendant applies to set aside or vary judgment; or\n(2) under rule 14.12, if there is to be a hearing for a judge to determine the time and rate of payment;\n(3) under rule 26.2, if a defence is filed to all or part of the claim; or\n(4) if either party makes an application which cannot be dealt with without a hearing."
+  },
+  {
+   "ref": "PD 7C para 12.2",
+   "label": "12.2",
+   "heading": "Transfer of claim",
+   "anchor": "",
+   "words": "12.2 Where the defendant is not an individual, and one of the events mentioned in paragraph 12.1 arises, the claim will be sent to the County Court hearing centre which serves the claimant’s address for service which is stated on the claim form."
+  },
+  {
+   "ref": "PD 7C para 12.3",
+   "label": "12.3",
+   "heading": "Transfer of claim",
+   "anchor": "",
+   "words": "12.3 If a defence is filed to all or part of the claim and the parties have filed their directions questionnaires, the proceedings will be sent in accordance with rule 26.3(3) to (7)."
+  },
+  {
+   "ref": "PD 7C para 12A.1",
+   "label": "12A.1",
+   "heading": "Enforcement",
+   "anchor": "",
+   "words": "Enforcement\n12A.1 An application for—\n(a) an order for a judgment debtor to attend court for questioning pursuant to an order for information under CPR Part 71;\n(b) a third party debt order under Par (c) a charging order under Part 73;\nmust be issued in accordance with paragraphs 9.1 and 11.1 of section 2 of Practice Direction 70, unless the proceedings have already been sent to a County Court hearing centre."
+  },
+  {
+   "ref": "PD 7C para 12A.2",
+   "label": "12A.2",
+   "heading": "Enforcement",
+   "anchor": "",
+   "words": "12A.2 A request for a warrant of control to enforce a judgment or order made at the Centre must be made to the Centre, unless the proceedings have since been sent to a County Court hearing centre."
+  },
+  {
+   "ref": "PD 7C para 13.1",
+   "label": "13.1",
+   "heading": "Viewing the case record",
+   "anchor": "13.1",
+   "words": "Viewing the case record\n13.1 A facility will be provided for parties or their legal representatives to view an electronic record of the status of claims started using Money Claim Online."
+  },
+  {
+   "ref": "PD 7C para 13.2",
+   "label": "13.2",
+   "heading": "Viewing the case record",
+   "anchor": "",
+   "words": "13.2 The record of each claim will be reviewed and, if necessary, updated at least once each day until the claim is sent from the Civil National Business Centre."
+  }
+ ],
+ "sha": "e7dfce52ab0f907a744c7aa08b5435e13b9ae345588bf12ea930f1ecd28ae524",
+ "captured": "26 November 2026"
+}

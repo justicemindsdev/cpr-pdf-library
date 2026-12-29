@@ -1,0 +1,46 @@
+{
+ "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/financial-list",
+ "slug": "financial-list",
+ "title": "PART 63A – FINANCIAL LIST",
+ "short": "CPR Part 63A",
+ "updated": "30 January 2017",
+ "sections": [
+  {
+   "ref": "CPR Part 63A, opening text",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Contents of this Part\nTitle Number\nScope of this Part and interpretation Rule 63A.1\nSpecialist list Rule 63A.2\nApplication of the Civil Procedure Rules Rule 63A.3\nProceedings in the Financial List Rule 63A.4"
+  },
+  {
+   "ref": "CPR 63A.1",
+   "label": "63A.1",
+   "heading": "Scope of this Part and interpretation",
+   "anchor": "63A.1",
+   "words": "Scope of this Part and interpretation\n63A.1\n(1) This Part applies to claims in the Financial List.\n(2) In this Part and Practice Direction 63AA, “Financial List claim” means any claim which—\n(a) principally relates to loans, project finance, banking transactions, derivatives and complex financial products, financial benchmark, capital or currency controls, bank guarantees, bonds, debt securities, private equity deals, hedge fund disputes, sovereign debt, or clearing and settlement, and is for more than £50 million or equivalent;\n(b) requires particular expertise in the financial markets; or\n(c) raises issues of general importance to the financial markets.\n(3) “Financial markets” for these purposes include the fixed income markets (covering repos, bonds, credit derivatives, debt securities and commercial paper generally), the equity markets, the derivatives markets, the loan markets, the foreign currency markets, and the commodities markets."
+  },
+  {
+   "ref": "CPR 63A.2",
+   "label": "63A.2",
+   "heading": "Specialist list",
+   "anchor": "63A.2",
+   "words": "Specialist list\n63A.2\n(1) The Financial List is a single specialist list. Claims in the Financial List must be commenced in the Business and Property Division at the Rolls Building in London.\n(2) The President of the Business and Property Division and the Judge in Charge of the Commercial Court have joint overall responsibility for all claims in the Financial List."
+  },
+  {
+   "ref": "CPR 63A.3",
+   "label": "63A.3",
+   "heading": "Application of the Civil Procedure Rules",
+   "anchor": "63A.3",
+   "words": "Application of the Civil Procedure Rules\n63A.3\nThese Rules and their practice directions apply to claims in the Financial List unless this Part or a practice direction provides otherwise."
+  },
+  {
+   "ref": "CPR 63A.4",
+   "label": "63A.4",
+   "heading": "Proceedings in the Financial List",
+   "anchor": "63A.4",
+   "words": "Proceedings in the Financial List\n63A.4\n(1) A Financial List claim may be started in the Financial List.\n(2) All claims in the Financial List will be allocated at the time of the first case management conference to a designated judge who is a Financial List judge.\n(3) A Financial List judge is a judge who has been authorised to try claims in the Financial List.\n(4) Rule 30.5 applies to proceedings in the Financial List, except that a Financial List judge may order a claim to be transferred to any other specialist list.\n(5) Rules 58.5 to 58.13 and 58.15 apply to claims in the Financial List in the same manner as they apply to claims in the Commercial List."
+  }
+ ],
+ "sha": "a9e0c5da819b7f8d598e37fca8452ba1624c719e7a547fc6a6bef1a704630fa8",
+ "captured": "26 November 2026"
+}
