@@ -73,7 +73,7 @@
    "label": "19.6",
    "heading": "Special provisions about adding or substituting parties after the end of a relevant limitation period",
    "anchor": "19.5",
-   "words": "Special provisions about adding or substituting parties after the end of a relevant limitation period\n19.6\n(1) This rule applies to a change of parties after the end of a period of limitation under –\n(a) the Limitation Act 19801;\n(b) the Foreign Limitation Periods Act 19842; or\n(c) any other enactment which allows such a change, or under which such a change is allowed.\n(2) The court may add or substitute a party only if –\n(a) the relevant limitation period(GL) was current when the proceedings were started; and\n(b) the addition or substitution is necessary.\n(3) The addition or substitution of a party is necessary only if the court is satisfied that –\n(a) the new party is to be substituted for a party who was named in the claim form in mistake for the new party;\n(b) the claim cannot properly be carried on by or against the original party unless the new party is added or substituted as claimant or defendant; or\n(c) the original party has died or had a bankruptcy order made against them and their interest or liability has passed to the new party.\n(4) In addition, in a claim for personal injuries the court may add or substitute a party where it directs that –\n(a)\n(i) section 11 (special time limit for claims for personal injuries); or\n(ii) section 12 (special time limit for claims under fatal accidents legislation), of the Limitation Act 1980 shall not apply to the claim by or against the new party; or\n(b) the issue of whether those sections apply shall be determined at trial.",
+   "words": "Special provisions about adding or substituting parties after the end of a relevant limitation period\n19.6\n(1) This rule applies to a change of parties after the end of a period of limitation under –\n(a) the Limitation Act 1980[1];\n(b) the Foreign Limitation Periods Act 1984[2]; or\n(c) any other enactment which allows such a change, or under which such a change is allowed.\n(2) The court may add or substitute a party only if –\n(a) the relevant limitation period(GL) was current when the proceedings were started; and\n(b) the addition or substitution is necessary.\n(3) The addition or substitution of a party is necessary only if the court is satisfied that –\n(a) the new party is to be substituted for a party who was named in the claim form in mistake for the new party;\n(b) the claim cannot properly be carried on by or against the original party unless the new party is added or substituted as claimant or defendant; or\n(c) the original party has died or had a bankruptcy order made against them and their interest or liability has passed to the new party.\n(4) In addition, in a claim for personal injuries the court may add or substitute a party where it directs that –\n(a)\n(i) section 11 (special time limit for claims for personal injuries); or\n(ii) section 12 (special time limit for claims under fatal accidents legislation), of the Limitation Act 1980 shall not apply to the claim by or against the new party; or\n(b) the issue of whether those sections apply shall be determined at trial.",
    "name": "CPR 19.6",
    "page": 5
   },
@@ -154,7 +154,7 @@
    "label": "19.14",
    "heading": "Derivative claims – how started",
    "anchor": "19.9",
-   "words": "Derivative claims – how started\n19.14\n(1) This rule –\n(a) applies to a derivative claim (where a company, other body corporate or trade union is alleged to be entitled to claim a remedy, and a claim is made by a member of it for it to be given that remedy), whether under Chapter 1 of Part 11 of the Companies Act 20063 or otherwise; but\n(b) does not apply to a claim made pursuant to an order under section 996 of that Act.\n(2) A derivative claim must be started by a claim form headed “Derivative Claim”.\n(3) The company, body corporate or trade union for the benefit of which a remedy is sought must be made a defendant to the claim.\n(4) After the issue of the claim form, the claimant must not take any further step in the proceedings without the permission of the court, other than –\n(a) a step permitted or required by rule 19.15 or 19.17; or\n(b) making an urgent application for interim relief.",
+   "words": "Derivative claims – how started\n19.14\n(1) This rule –\n(a) applies to a derivative claim (where a company, other body corporate or trade union is alleged to be entitled to claim a remedy, and a claim is made by a member of it for it to be given that remedy), whether under Chapter 1 of Part 11 of the Companies Act 2006[3] or otherwise; but\n(b) does not apply to a claim made pursuant to an order under section 996 of that Act.\n(2) A derivative claim must be started by a claim form headed “Derivative Claim”.\n(3) The company, body corporate or trade union for the benefit of which a remedy is sought must be made a defendant to the claim.\n(4) After the issue of the claim form, the claimant must not take any further step in the proceedings without the permission of the court, other than –\n(a) a step permitted or required by rule 19.15 or 19.17; or\n(b) making an urgent application for interim relief.",
    "name": "CPR 19.14",
    "page": 10
   },
@@ -285,8 +285,8 @@
    "page": 15
   }
  ],
- "sha": "5bf5b9351992a24151133a93f66016d2ce71be2b2023599e0c9e1c661566334e",
+ "sha": "5ca0999a49fefc7f44f0be8ad9c665974aca4639132245cd19f8fb295be9e85d",
  "captured": "29 December 2026",
  "pages": 15,
- "pdf_sha": "3f5511fa387d209e64b2122827cb78150179a8f053dc608ecf15aff4a5bf0f0b"
+ "pdf_sha": "1306b311c7e88ba9a728073d60a643a569be1e371ecb8d764be1056a0d266a22"
 }

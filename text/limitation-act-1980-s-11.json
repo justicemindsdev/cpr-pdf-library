@@ -1,0 +1,87 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11",
+ "slug": "limitation-act-1980-s-11",
+ "title": "Limitation Act 1980 s.11",
+ "short": "Limitation Act 1980 s.11",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Limitation Act 1980 s.11, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Limitation Act 1980\n1980 CHAPTER 58\nPART I\nORDINARY TIME LIMITS FOR DIFFERENT CLASSES OF ACTION\nActions in respect of wrongs causing personal injuries or death [F1etc]\n11\nSpecial time limit for actions in respect of personal injuries.",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-11-1",
+   "words": "(1) This section applies to any action for damages for negligence, nuisance or breach of\nduty (whether the duty exists by virtue of a contract or of provision made by or under\na statute or independently of any contract or any such provision) where the damages\nclaimed by the plaintiff for the negligence, nuisance or breach of duty consist of or\ninclude damages in respect of personal injuries to the plaintiff or any other person.",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(1A)",
+   "label": "(1A)",
+   "heading": "",
+   "anchor": "section-11-1A",
+   "words": "F1[(1A) This section does not apply to any action brought for damages under section 3 of the\nProtection from Harassment Act 1997.]",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-11-2",
+   "words": "(2) None of the time limits given in the preceding provisions of this Act shall apply to an\naction to which this section applies.",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-11-3",
+   "words": "(3) An action to which this section applies shall not be brought after the expiration of the\nperiod applicable in accordance with subsection (4) or (5) below.",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(4)",
+   "label": "(4)",
+   "heading": "",
+   "anchor": "section-11-4",
+   "words": "(4) Except where subsection (5) below applies, the period applicable is three years from—\n(a)\nthe date on which the cause of action accrued; or\n(b)\nthe date of knowledge (if later) of the person injured.",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(5)",
+   "label": "(5)",
+   "heading": "",
+   "anchor": "section-11-5",
+   "words": "(5) If the person injured dies before the expiration of the period mentioned in\nsubsection (4) above, the period applicable as respects the cause of action surviving\nfor the benefit of his estate by virtue of section 1 of the M1Law Reform (Miscellaneous\nProvisions) Act 1934 shall be three years from—\n(a)\nthe date of death; or\n(b)\nthe date of the personal representative’s knowledge;\n21 December 2026. There are changes that may be brought into force at a future date. Changes that have been made\nappear in the content and are referenced with annotations. (See end of Document for details) View outstanding changes\nwhichever is the later.",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(6)",
+   "label": "(6)",
+   "heading": "",
+   "anchor": "section-11-6",
+   "words": "(6) For the purposes of this section “personal representative” includes any person who\nis or has been a personal representative of the deceased, including an executor who\nhas not proved the will (whether or not he has renounced probate) but not anyone\nappointed only as a special personal representative in relation to settled land; and\nregard shall be had to any knowledge acquired by any such person while a personal\nrepresentative or previously.",
+   "page": 3
+  },
+  {
+   "ref": "Limitation Act 1980 s.11(7)",
+   "label": "(7)",
+   "heading": "",
+   "anchor": "section-11-7",
+   "words": "(7) If there is more than one personal representative, and their dates of knowledge are\ndifferent, subsection (5)(b) above shall be read as referring to the earliest of those\ndates.",
+   "page": 3
+  }
+ ],
+ "kind": "act",
+ "sha": "c8785ca6e87889ebe4053eebe0f216fac3f0d05cc44a9c66d77c012c9cd63816",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 4,
+ "pdf_sha": "6af248e4534cbe5c1ceb714277fc427d148c49d04e08b0c2d110e972ab941401"
+}

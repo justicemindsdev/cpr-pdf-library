@@ -37,7 +37,7 @@
    "label": "84.2",
    "heading": "Interpretation",
    "anchor": "84.2",
-   "words": "Interpretation\n84.2 In this Part—\n(a) ‘the Act’ means the Tribunals Courts and Enforcement Act 20071;\n(b) ‘Schedule 12’ means Schedule 12 to the Act2;\n(c) ‘creditor’ has the meaning given in paragraph 1(6) of Schedule 12;\n(d) ‘co-owner’ has the meaning given in paragraph 3(1) of Schedule 12;\n(e) ‘debtor’ has the meaning given in paragraph 1(5) of Schedule 12;\n(f) ‘enforcement agent’ has the meaning given in paragraph 2(1) of Schedule 12;\n(g) ‘Fees Regulations’ means the Taking Control of Goods (Fees) Regulations 20143;\n(h) ‘TCG Regulations’ means the Taking Control of Goods Regulations 20134;\n(i) ‘writ of control’ and ‘warrant of control’ are to be construed in accordance with section 62(4) of the Act.",
+   "words": "Interpretation\n84.2 In this Part—\n(a) ‘the Act’ means the Tribunals Courts and Enforcement Act 2007[1];\n(b) ‘Schedule 12’ means Schedule 12 to the Act[2];\n(c) ‘creditor’ has the meaning given in paragraph 1(6) of Schedule 12;\n(d) ‘co-owner’ has the meaning given in paragraph 3(1) of Schedule 12;\n(e) ‘debtor’ has the meaning given in paragraph 1(5) of Schedule 12;\n(f) ‘enforcement agent’ has the meaning given in paragraph 2(1) of Schedule 12;\n(g) ‘Fees Regulations’ means the Taking Control of Goods (Fees) Regulations 2014[3];\n(h) ‘TCG Regulations’ means the Taking Control of Goods Regulations 2013[4];\n(i) ‘writ of control’ and ‘warrant of control’ are to be construed in accordance with section 62(4) of the Act.",
    "name": "CPR 84.2",
    "page": 2
   },
@@ -154,7 +154,7 @@
    "label": "84.13",
    "heading": "Application by the debtor for a remedy in relation to goods taken into control",
    "anchor": "84.13",
-   "words": "Application by the debtor for a remedy in relation to goods taken into control\n84.13\n(1) This rule applies where the debtor wishes to bring proceedings under paragraph 66 of Schedule 125for—\n(a) breach of a provision of Schedule 12; or\n(b) enforcement action taken under a defective instrument.\n(2) The debtor may bring proceedings by way of an application.\n(3) The application must be accompanied by evidence of how—\n(a) the provisions of Schedule 12 are alleged to have been breached; or\n(b) the instrument is alleged to be defective.",
+   "words": "Application by the debtor for a remedy in relation to goods taken into control\n84.13\n(1) This rule applies where the debtor wishes to bring proceedings under paragraph 66 of Schedule 12[5]for—\n(a) breach of a provision of Schedule 12; or\n(b) enforcement action taken under a defective instrument.\n(2) The debtor may bring proceedings by way of an application.\n(3) The application must be accompanied by evidence of how—\n(a) the provisions of Schedule 12 are alleged to have been breached; or\n(b) the instrument is alleged to be defective.",
    "name": "CPR 84.13",
    "page": 6
   },
@@ -199,7 +199,7 @@
    "label": "84.17",
    "heading": "Interpretation",
    "anchor": "84.17",
-   "words": "Interpretation\n84.17 In this Section—\n(a) ‘Certification Regulations’ means the Certification of Enforcement Agents Regulations 20146;\n(b) ‘applicant’, ‘certificate’, ‘certificated person’ and ‘complainant’ have the meanings given in regulation 2 of the Certification Regulations.",
+   "words": "Interpretation\n84.17 In this Section—\n(a) ‘Certification Regulations’ means the Certification of Enforcement Agents Regulations 2014[6];\n(b) ‘applicant’, ‘certificate’, ‘certificated person’ and ‘complainant’ have the meanings given in regulation 2 of the Certification Regulations.",
    "name": "CPR 84.17",
    "page": 8
   },
@@ -240,8 +240,8 @@
    "page": 9
   }
  ],
- "sha": "ee40090c3260f4728910881da53273ba273f9ff15e8181690f3e6393c0c4a277",
+ "sha": "e00ddb4477fe60ead65fbc90e29721f14b196740a9ec4df4ae25c3680ab6014a",
  "captured": "29 December 2026",
  "pages": 9,
- "pdf_sha": "939f162ac91a4786d8d2e5607ed3b4ba7c2e06f0ea4829a1db8582df6d3054f4"
+ "pdf_sha": "8041e912ab10bed2587b3405c946c07fcab203c9beafb976c036e0b35bc837af"
 }

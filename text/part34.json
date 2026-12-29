@@ -10,7 +10,7 @@
    "label": "",
    "heading": "",
    "anchor": "",
-   "words": "Contents of this Part\nTitle Number\nI WITNESSES AND DEPOSITIONS\nScope of this Section Rule 34.1\nWitness summonses Rule 34.2\nIssue of a witness summons Rule 34.3\nWitness summons in aid of inferior court or of tribunal Rule 34.4\nTime for serving a witness summons Rule 34.5\nWho is to serve a witness summons Rule 34.6\nRight of witness to travelling expenses and compensation for loss of time Rule 34.7\nFines imposed under section 55 of the County Courts Act 1984 4 Rule 34.7A\nEvidence by deposition Rule 34.8\nConduct of examination Rule 34.9\nEnforcing attendance of witness Rule 34.10\nUse of deposition at a hearing Rule 34.11\nRestrictions on subsequent use of deposition taken for the purpose of any hearing except the trial Rule 34.12\nWhere a person to be examined is out of the jurisdiction – letter of request Rule 34.13\nLetter of request – Proceeds of Crime Act 2002 Rule 34.13A\nFees and expenses of examiner of the court Rule 34.14\nExaminers of the court Rule 34.15\nII EVIDENCE FOR FOREIGN COURTS\nScope and interpretation Rule 34.16\nApplication for order Rule 34.17\nExamination Rule 34.18\nDealing with deposition Rule 34.19\nClaim to privilege Rule 34.20\nOrder under 1975 Act as applied by Patents Act 1977 Rule 34.21",
+   "words": "Contents of this Part\nTitle Number\nI WITNESSES AND DEPOSITIONS\nScope of this Section Rule 34.1\nWitness summonses Rule 34.2\nIssue of a witness summons Rule 34.3\nWitness summons in aid of inferior court or of tribunal Rule 34.4\nTime for serving a witness summons Rule 34.5\nWho is to serve a witness summons Rule 34.6\nRight of witness to travelling expenses and compensation for loss of time Rule 34.7\nFines imposed under section 55 of the County Courts Act 1984 [4] Rule 34.7A\nEvidence by deposition Rule 34.8\nConduct of examination Rule 34.9\nEnforcing attendance of witness Rule 34.10\nUse of deposition at a hearing Rule 34.11\nRestrictions on subsequent use of deposition taken for the purpose of any hearing except the trial Rule 34.12\nWhere a person to be examined is out of the jurisdiction – letter of request Rule 34.13\nLetter of request – Proceeds of Crime Act 2002 Rule 34.13A\nFees and expenses of examiner of the court Rule 34.14\nExaminers of the court Rule 34.15\nII EVIDENCE FOR FOREIGN COURTS\nScope and interpretation Rule 34.16\nApplication for order Rule 34.17\nExamination Rule 34.18\nDealing with deposition Rule 34.19\nClaim to privilege Rule 34.20\nOrder under 1975 Act as applied by Patents Act 1977 Rule 34.21",
    "name": "CPR Part 34, opening text",
    "page": 1
   },
@@ -154,7 +154,7 @@
    "label": "34.13A",
    "heading": "Letter of request – Proceeds of Crime Act 2002",
    "anchor": "34.13A",
-   "words": "Letter of request – Proceeds of Crime Act 2002\n34.13A\n(1) This rule applies where a party to existing or contemplated proceedings in –\n(a) the High Court; or\n(b) a magistrates’ court,\nunder Part 5 of the Proceeds of Crime Act 20023 (civil recovery of the proceeds etc. of unlawful conduct) wishes to take a deposition from a person who is out of the jurisdiction.\n(2) The High Court may, on the application of such a party, order the issue of a letter of request to the judicial authorities of the country in which the proposed deponent is.\n(3) Paragraphs (4) to (7) of rule 34.13 shall apply irrespective of where the proposed deponent is.",
+   "words": "Letter of request – Proceeds of Crime Act 2002\n34.13A\n(1) This rule applies where a party to existing or contemplated proceedings in –\n(a) the High Court; or\n(b) a magistrates’ court,\nunder Part 5 of the Proceeds of Crime Act 2002[3] (civil recovery of the proceeds etc. of unlawful conduct) wishes to take a deposition from a person who is out of the jurisdiction.\n(2) The High Court may, on the application of such a party, order the issue of a letter of request to the judicial authorities of the country in which the proposed deponent is.\n(3) Paragraphs (4) to (7) of rule 34.13 shall apply irrespective of where the proposed deponent is.",
    "name": "CPR 34.13A",
    "page": 7
   },
@@ -190,7 +190,7 @@
    "label": "34.16",
    "heading": "Scope and interpretation",
    "anchor": "34.16",
-   "words": "Scope and interpretation\n34.16\n(1) This Section applies to an application for an order under the 1975 Act for evidence to be obtained.\n(2) In this Section5 –\n(a) ‘the 1975 Act’ means the Evidence (Proceedings in Other Jurisdictions) Act 1975(2);\nthe Hague Evidence Convention” means the Hague Convention of 18 March 1970 on the Taking of Evidence Abroad in Civil or Commercial Matters",
+   "words": "Scope and interpretation\n34.16\n(1) This Section applies to an application for an order under the 1975 Act for evidence to be obtained.\n(2) In this Section[5] –\n(a) ‘the 1975 Act’ means the Evidence (Proceedings in Other Jurisdictions) Act 1975(2);\nthe Hague Evidence Convention” means the Hague Convention of 18 March 1970 on the Taking of Evidence Abroad in Civil or Commercial Matters",
    "name": "CPR 34.16",
    "page": 7
   },
@@ -235,7 +235,7 @@
    "label": "34.21",
    "heading": "Order under 1975 Act as applied by Patents Act 1977",
    "anchor": "text1",
-   "words": "Order under 1975 Act as applied by Patents Act 1977\n34.21 Where an order is made for the examination of witnesses under section 1 of the 1975 Act as applied by section 92 of the Patents Act 19771 the court may permit an officer of the European Patent Office to –\n(a) attend the examination and examine the witnesses; or\n(b) request the court or the examiner before whom the examination takes place to put specified questions to them.",
+   "words": "Order under 1975 Act as applied by Patents Act 1977\n34.21 Where an order is made for the examination of witnesses under section 1 of the 1975 Act as applied by section 92 of the Patents Act 1977[1] the court may permit an officer of the European Patent Office to –\n(a) attend the examination and examine the witnesses; or\n(b) request the court or the examiner before whom the examination takes place to put specified questions to them.",
    "name": "CPR 34.21",
    "page": 10
   },
@@ -249,8 +249,8 @@
    "page": 10
   }
  ],
- "sha": "fed222a023b9ac5fad071faaf6854d9f187ddecaa4ab96cce909a7ac3a8ebfad",
+ "sha": "3ff92e93a5e0df7b35763e7f163a2de0c640f29353b3053fbd8ff1ae037db327",
  "captured": "29 December 2026",
  "pages": 10,
- "pdf_sha": "a995425c47844f488a9baefbcfcb9d579a4863f2e3b409b874be8d022c3ef8fc"
+ "pdf_sha": "ea30443799724608514c970bb6dca47b5b2f7bd3f016b698ea17e8e37e57a85d"
 }

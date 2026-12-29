@@ -1,0 +1,39 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/15",
+ "slug": "equality-act-2010-s-15",
+ "title": "Equality Act 2010 s.15",
+ "short": "Equality Act 2010 s.15",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Equality Act 2010 s.15, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Equality Act 2010\n2010 CHAPTER 15\nPART 2\nEQUALITY: KEY CONCEPTS\nCHAPTER 2\nPROHIBITED CONDUCT\nDiscrimination\n15\nDiscrimination arising from disability",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.15(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-15-1",
+   "words": "(1) A person (A) discriminates against a disabled person (B) if—\n(a)\nA treats B unfavourably because of something arising in consequence of B's\ndisability, and\n(b)\nA cannot show that the treatment is a proportionate means of achieving a\nlegitimate aim.",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.15(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-15-2",
+   "words": "(2) Subsection (1) does not apply if A shows that A did not know, and could not reasonably\nhave been expected to know, that B had the disability.",
+   "page": 2
+  }
+ ],
+ "kind": "act",
+ "sha": "48fdfa64b00c4518a6b478194dccf21f21dff70d881dc02b5634cb9e874178ea",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 3,
+ "pdf_sha": "f1d67a9dbb1d98e15394b506a65b8fe0c37a539a734bc10ce3411887de8168ef"
+}

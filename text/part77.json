@@ -19,7 +19,7 @@
    "label": "77.1",
    "heading": "Scope of this Part",
    "anchor": "",
-   "words": "Scope of this Part\n77.1\nThis Part contains rules about –\n(a) in Section 1, applications for a serious crime prevention order under section 8 of the Serious Crime Act 20071 and related applications under sections 9, 17 and 18 of that Act; and\n(b) in Section 2, applications under section 54(3) of the Criminal Procedure and Investigations Act 19962 for an order quashing an acquittal.",
+   "words": "Scope of this Part\n77.1\nThis Part contains rules about –\n(a) in Section 1, applications for a serious crime prevention order under section 8 of the Serious Crime Act 2007[1] and related applications under sections 9, 17 and 18 of that Act; and\n(b) in Section 2, applications under section 54(3) of the Criminal Procedure and Investigations Act 1996[2] for an order quashing an acquittal.",
    "name": "CPR 77.1",
    "page": 3
   },
@@ -91,7 +91,7 @@
    "label": "77.6",
    "heading": "Scope and interpretation",
    "anchor": "",
-   "words": "Scope and interpretation\n77.6\n(1) This Section contains rules about applications to quash an acquittal under section 54(3) of the Criminal Procedure and Investigations Act 19963 and applies in relation to acquittals in respect of offences alleged to have been committed on or after 15th April 1997.\n(2) An application made under this Section may be made only by the individual or body which acted as prosecutor in the proceedings which led to the acquittal.\n(3) In this Section –\n(a) ‘the 1996 Act’ means the Criminal Procedure and Investigations Act 1996;\n(b) ‘acquitted person’ means a person whose acquittal of an offence is the subject of a certification under section 54(2) of the 1996 Act, and ‘acquittal’ means the acquittal of that person of that offence;\n(c) ‘magistrates’ court’ has the same meaning as in section 148 of the Magistrates’ Courts Act 19804; and\n(d) ‘record of court proceedings’ means –\n(i) where the proceedings took place in the Crown Court, a transcript of the evidence; or\n(ii) where the proceedings took place in a magistrates’ court, a transcript of the evidence if there is one and if not a note of the evidence made by the justices’ clerk,\nin the proceedings which led to the conviction for the administration of justice offence referred to in section 54(1)(b) of the 1996 Act or, as the case may be, the proceedings which led to the acquittal.",
+   "words": "Scope and interpretation\n77.6\n(1) This Section contains rules about applications to quash an acquittal under section 54(3) of the Criminal Procedure and Investigations Act 1996[3] and applies in relation to acquittals in respect of offences alleged to have been committed on or after 15th April 1997.\n(2) An application made under this Section may be made only by the individual or body which acted as prosecutor in the proceedings which led to the acquittal.\n(3) In this Section –\n(a) ‘the 1996 Act’ means the Criminal Procedure and Investigations Act 1996;\n(b) ‘acquitted person’ means a person whose acquittal of an offence is the subject of a certification under section 54(2) of the 1996 Act, and ‘acquittal’ means the acquittal of that person of that offence;\n(c) ‘magistrates’ court’ has the same meaning as in section 148 of the Magistrates’ Courts Act 1980[4]; and\n(d) ‘record of court proceedings’ means –\n(i) where the proceedings took place in the Crown Court, a transcript of the evidence; or\n(ii) where the proceedings took place in a magistrates’ court, a transcript of the evidence if there is one and if not a note of the evidence made by the justices’ clerk,\nin the proceedings which led to the conviction for the administration of justice offence referred to in section 54(1)(b) of the 1996 Act or, as the case may be, the proceedings which led to the acquittal.",
    "name": "CPR 77.6",
    "page": 4
   },
@@ -375,8 +375,8 @@
    "page": 14
   }
  ],
- "sha": "c4602c92148b3a0950916694c3eef4de53842a672c9d3655a667472e729d5af0",
+ "sha": "7105f1c1321cee05640e94d8c79f008fd2a8a0c2eb88dc5f03a50868503c66c1",
  "captured": "29 December 2026",
  "pages": 14,
- "pdf_sha": "a96f076f222b85d326c2e141ab61bac371f84411685e32ef61ed6c521bdb0c6f"
+ "pdf_sha": "8ca167f46711d6e0649ad2799b9a3060ae3e1bfc049e24c03963fdffbb4e4174"
 }

@@ -379,7 +379,7 @@
    "label": "2",
    "heading": "Extent of a reasonable search",
    "anchor": "text1",
-   "words": "2. Identify the custodians or creators of your Electronic Documents whose repositories of documents you consider should be searched1.\nCommunications",
+   "words": "2. Identify the custodians or creators of your Electronic Documents whose repositories of documents you consider should be searched[1].\nCommunications",
    "name": "PD 31B para 2",
    "page": 8
   },
@@ -388,7 +388,7 @@
    "label": "3",
    "heading": "Extent of a reasonable search",
    "anchor": "",
-   "words": "3. Which forms of electronic communication were in use during the date range (so far as is relevant to these proceedings)?\n(a)>\nA B C D E\nCommunication In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media is this communication stored 2 ?\ni) Email 3\nii) Other (provide details for each type 4 ) .\nElectronic Documents",
+   "words": "3. Which forms of electronic communication were in use during the date range (so far as is relevant to these proceedings)?\n(a)>\nA B C D E\nCommunication In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media is this communication stored [2] ?\ni) Email [3]\nii) Other (provide details for each type [4] ) .\nElectronic Documents",
    "name": "PD 31B para 3",
    "page": 9
   },
@@ -397,7 +397,7 @@
    "label": "4",
    "heading": "Extent of a reasonable search",
    "anchor": "",
-   "words": "4. Apart from attachments to emails, which forms of Electronic Documents were created or stored by you during the date range?\nA B C D E\nDocument Type In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media are these documents 5 ? (a) Are back-ups or archives of these documents available, and (b) if so, are you searching the back-ups or archives?\ni) Word (or equivalent – state which)\nii) Excel (or equivalent – state which)\niii) Electronic Images 6 #fn6\niv) Other 7 (state which)\nDatabases of Electronic Documents",
+   "words": "4. Apart from attachments to emails, which forms of Electronic Documents were created or stored by you during the date range?\nA B C D E\nDocument Type In use during the date range? (yes/no) Are you searching for relevant documents in this category? (yes/no) Where and on what type of software/equipment/media are these documents [5] ? (a) Are back-ups or archives of these documents available, and (b) if so, are you searching the back-ups or archives?\ni) Word (or equivalent – state which)\nii) Excel (or equivalent – state which)\niii) Electronic Images [6] #fn6\niv) Other [7] (state which)\nDatabases of Electronic Documents",
    "name": "PD 31B para 4",
    "page": 9
   },
@@ -424,7 +424,7 @@
    "label": "6",
    "heading": "Method of search",
    "anchor": "",
-   "words": "6. Do you consider that Keyword Searches should be used as part of the process of determining which Electronic Documents you should disclose?\nIf yes, provide details of –\n(1) the keywords used or to be used (by reference, if applicable, to individual custodians, creators, repositories, file types and/or date ranges)8; and\n(2) the extent to which the Keyword Searches have been or will be supplemented by a review of individual documents.\nOther types of automated searches",
+   "words": "6. Do you consider that Keyword Searches should be used as part of the process of determining which Electronic Documents you should disclose?\nIf yes, provide details of –\n(1) the keywords used or to be used (by reference, if applicable, to individual custodians, creators, repositories, file types and/or date ranges)[8]; and\n(2) the extent to which the Keyword Searches have been or will be supplemented by a review of individual documents.\nOther types of automated searches",
    "name": "PD 31B para 6",
    "page": 10
   },
@@ -460,7 +460,7 @@
    "label": "10",
    "heading": "Potential problems with the extent of search and accessibility of Electronic Documents",
    "anchor": "text9",
-   "words": "Potential problems with the extent of search and accessibility of Electronic Documents\n10. Do any of the sources and/or documents identified in this Electronic Documents Questionnaire raise questions about the reasonableness of the search which ought to be taken into account9? If so, give details.",
+   "words": "Potential problems with the extent of search and accessibility of Electronic Documents\n10. Do any of the sources and/or documents identified in this Electronic Documents Questionnaire raise questions about the reasonableness of the search which ought to be taken into account[9]? If so, give details.",
    "name": "PD 31B para 10",
    "page": 11
   },
@@ -469,7 +469,7 @@
    "label": "11",
    "heading": "Potential problems with the extent of search and accessibility of Electronic Documents",
    "anchor": "text10",
-   "words": "11. Are any documents which may be disclosable encrypted, password-protected or for other reasons difficult to access, or do you have any reason to believe that they may be10? If so, state which of the categories identified at Questions 3, 4 and 5 above are affected, and your proposals for making them accessible.",
+   "words": "11. Are any documents which may be disclosable encrypted, password-protected or for other reasons difficult to access, or do you have any reason to believe that they may be[10]? If so, state which of the categories identified at Questions 3, 4 and 5 above are affected, and your proposals for making them accessible.",
    "name": "PD 31B para 11",
    "page": 11
   },
@@ -523,7 +523,7 @@
    "label": "17",
    "heading": "Inspection",
    "anchor": "text11",
-   "words": "17. Insofar as you have available or will have available searchable OCR versions of Electronic Documents, do you intend to provide the searchable OCR version to other parties11? If not, why not?\nPart 2 – The disclosure of other parties",
+   "words": "17. Insofar as you have available or will have available searchable OCR versions of Electronic Documents, do you intend to provide the searchable OCR version to other parties[11]? If not, why not?\nPart 2 – The disclosure of other parties",
    "name": "PD 31B para 17",
    "page": 11
   },
@@ -541,7 +541,7 @@
    "label": "19",
    "heading": "The extent and content of their search",
    "anchor": "text12",
-   "words": "19. Do you at this stage have any proposals about the custodians or creators whose repositories of documents should be searched for disclosable documents by other parties to the proceedings? If so, provide details12.",
+   "words": "19. Do you at this stage have any proposals about the custodians or creators whose repositories of documents should be searched for disclosable documents by other parties to the proceedings? If so, provide details[12].",
    "name": "PD 31B para 19",
    "page": 11
   },
@@ -550,7 +550,7 @@
    "label": "20",
    "heading": "The extent and content of their search",
    "anchor": "text13",
-   "words": "20. Do you consider that the other party(ies) should disclose all available metadata13 attaching to any documents? If yes, provide details of the documents or categories of documents.",
+   "words": "20. Do you consider that the other party(ies) should disclose all available metadata[13] attaching to any documents? If yes, provide details of the documents or categories of documents.",
    "name": "PD 31B para 20",
    "page": 11
   },
@@ -654,8 +654,8 @@
    "page": 13
   }
  ],
- "sha": "fbb389245811c3b4926447d36eb1b78c901068af32fe7c10c67db0e06248a0bb",
+ "sha": "b5e148a9ca1ae9e52bd670acd131cae0a592f14ff3bf4ca2c13d08c6e9c36b77",
  "captured": "29 December 2026",
  "pages": 14,
- "pdf_sha": "0de61dfbd723408b6704cee35a1df5dbd0177c1660d8a4a6b7f60af92c1a5db6"
+ "pdf_sha": "4472ffa27413e5927f4e376fc8d5b45b72f23c8599fcf4f379069f79f35e8e52"
 }

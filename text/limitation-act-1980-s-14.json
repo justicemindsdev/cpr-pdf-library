@@ -1,0 +1,63 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/14",
+ "slug": "limitation-act-1980-s-14",
+ "title": "Limitation Act 1980 s.14",
+ "short": "Limitation Act 1980 s.14",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Limitation Act 1980 s.14, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Limitation Act 1980\n1980 CHAPTER 58\nPART I\nORDINARY TIME LIMITS FOR DIFFERENT CLASSES OF ACTION\nActions in respect of wrongs causing personal injuries or death [F1etc]\n14\nDefinition of date of knowledge for purposes of [F1sections 11 to 12].",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.14(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-14-1",
+   "words": "(1) [F2Subject to [F3subsections (1A) and (1B)] below,] in sections 11 and 12 of this Act\nreferences to a person’s date of knowledge are references to the date on which he first\nhad knowledge of the following facts—\n(a)\nthat the injury in question was significant; and\n(b)\nthat the injury was attributable in whole or in part to the act or omission which\nis alleged to constitute negligence, nuisance or breach of duty; and\n(c)\nthe identity of the defendant; and\n(d)\nif it is alleged that the act or omission was that of a person other than the\ndefendant, the identity of that person and the additional facts supporting the\nbringing of an action against the defendant;\nand knowledge that any acts or omissions did or did not, as a matter of law, involve\nnegligence, nuisance or breach of duty is irrelevant.",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.14(1A)",
+   "label": "(1A)",
+   "heading": "",
+   "anchor": "section-14-1A",
+   "words": "[F4(1A) In section 11A of this Act and in section 12 of this Act so far as that section applies\nto an action by virtue of section 6(1)(a) of the Consumer Protection Act 1987 (death\ncaused by defective product) references to a person’s date of knowledge are references\nto the date on which he first had knowledge of the following facts—\n(a)\nsuch facts about the damage caused by the defect as would lead a reasonable\nperson who had suffered such damage to consider it sufficiently serious to\njustify his instituting proceedings for damages against a defendant who did\nnot dispute liability and was able to satisfy a judgment; and\n(b)\nthat the damage was wholly or partly attributable to the facts and\ncircumstances alleged to constitute the defect; and\n23 December 2026. There are changes that may be brought into force at a future date. Changes that have been made\nappear in the content and are referenced with annotations. (See end of Document for details) View outstanding changes\n(c)\nthe identity of the defendant;\nbut, in determining the date on which a person first had such knowledge there shall be\ndisregarded both the extent (if any) of that person’s knowledge on any date of whether\nparticular facts or circumstances would or would not, as a matter of law, constitute a\ndefect and, in a case relating to loss of or damage to property, any knowledge which\nthat person had on a date on which he had no right of action by virtue of Part I of that\nAct in respect of the loss or damage.]",
+   "page": 2
+  },
+  {
+   "ref": "Limitation Act 1980 s.14(1B)",
+   "label": "(1B)",
+   "heading": "",
+   "anchor": "section-14-1B",
+   "words": "[F5(1B) In section 11B of this Act and in section 12 of this Act so far as that section applies\nto an action by virtue of section 6(1)(a) of the Automated and Electric Vehicles Act\n2018 (“the 2018 Act”) (death caused by automated vehicle) references to a person's\ndate of knowledge are references to the date on which he first had knowledge of the\nfollowing facts—\n(a)\nthat the injury in question was significant; and\n(b)\nthat the injury was attributable in whole or in part to an accident caused by an\nautomated vehicle when driving itself; and\n(c)\nthe identity of the insurer of the vehicle (in the case of an action under\nsection 2(1) of the 2018 Act) or the owner of the vehicle (in the case of an\naction under section 2(2) of that Act).\nExpressions used in this subsection that are defined for the purposes of Part 1 of the\n2018 Act have the same meaning in this subsection as in that Part.]",
+   "page": 3
+  },
+  {
+   "ref": "Limitation Act 1980 s.14(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-14-2",
+   "words": "(2) For the purposes of this section an injury is significant if the person whose date of\nknowledge is in question would reasonably have considered it sufficiently serious to\njustify his instituting proceedings for damages against a defendant who did not dispute\nliability and was able to satisfy a judgment.",
+   "page": 3
+  },
+  {
+   "ref": "Limitation Act 1980 s.14(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-14-3",
+   "words": "(3) For the purposes of this section a person’s knowledge includes knowledge which he\nmight reasonably have been expected to acquire—\n(a)\nfrom facts observable or ascertainable by him; or\n(b)\nfrom facts ascertainable by him with the help of medical or other appropriate\nexpert advice which it is reasonable for him to seek;\nbut a person shall not be fixed under this subsection with knowledge of a fact\nascertainable only with the help of expert advice so long as he has taken all reasonable\nsteps to obtain (and, where appropriate, to act on) that advice.",
+   "page": 3
+  }
+ ],
+ "kind": "act",
+ "sha": "50c8a8cebf92edb21ae46a065b62d8b2f697696fbd574925a6139715d2ffcd86",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 4,
+ "pdf_sha": "002e0e1786963e63d30233ce6e4bcf7964f6cbf36218fcb1358947fd92bf2a92"
+}

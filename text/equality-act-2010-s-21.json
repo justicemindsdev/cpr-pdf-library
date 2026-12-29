@@ -1,0 +1,47 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/21",
+ "slug": "equality-act-2010-s-21",
+ "title": "Equality Act 2010 s.21",
+ "short": "Equality Act 2010 s.21",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Equality Act 2010 s.21, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Equality Act 2010\n2010 CHAPTER 15\nPART 2\nEQUALITY: KEY CONCEPTS\nCHAPTER 2\nPROHIBITED CONDUCT\nAdjustments for disabled persons\n21\nFailure to comply with duty",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.21(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-21-1",
+   "words": "(1) A failure to comply with the first, second or third requirement is a failure to comply\nwith a duty to make reasonable adjustments.",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.21(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-21-2",
+   "words": "(2) A discriminates against a disabled person if A fails to comply with that duty in relation\nto that person.",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.21(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-21-3",
+   "words": "(3) A provision of an applicable Schedule which imposes a duty to comply with the first,\nsecond or third requirement applies only for the purpose of establishing whether A has\ncontravened this Act by virtue of subsection (2); a failure to comply is, accordingly,\nnot actionable by virtue of another provision of this Act or otherwise.",
+   "page": 2
+  }
+ ],
+ "kind": "act",
+ "sha": "896e2600fd9791acd2bd7ad02ef0112aa1ab58bc248b51508628d94a6752acc1",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 3,
+ "pdf_sha": "76d4c72e65a5f421ef964c3e80ad53718a7c4bfb1d9bc9d363a16e6db6f8ef30"
+}

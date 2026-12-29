@@ -100,7 +100,7 @@
    "label": "3.1",
    "heading": "Who may sign the statement of truth",
    "anchor": "text4",
-   "words": "Who may sign the statement of truth\n3.1 Where a document is to be verified on behalf of a company or other corporation, subject to paragraph 3.4 to 3.6 below, the statement of truth must be signed by a person holding a senior position4 in the company or corporation. That person must state the office or position held.",
+   "words": "Who may sign the statement of truth\n3.1 Where a document is to be verified on behalf of a company or other corporation, subject to paragraph 3.4 to 3.6 below, the statement of truth must be signed by a person holding a senior position[4] in the company or corporation. That person must state the office or position held.",
    "name": "PD 22 para 3.1",
    "page": 2
   },
@@ -195,8 +195,8 @@
    "page": 4
   }
  ],
- "sha": "0a8a68289442c1e359a252344c49978db1d2c6645b374d3ba9352df7d47cfe08",
+ "sha": "e5d59ba96175af4ff145a78a4b9f2e1af85cd34b76c21524d4d13e514d078ecf",
  "captured": "29 December 2026",
  "pages": 4,
- "pdf_sha": "7f86b58407c5ff97aff0d825770b388a74fd8fad1a04336c2fcbf86ad9fd367a"
+ "pdf_sha": "46fccc86dc307c92243e4d077d0e5abf3fae66a338312359b62b37d6f26c7536"
 }

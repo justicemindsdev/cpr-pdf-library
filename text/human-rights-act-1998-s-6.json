@@ -1,0 +1,71 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/6",
+ "slug": "human-rights-act-1998-s-6",
+ "title": "Human Rights Act 1998 s.6",
+ "short": "Human Rights Act 1998 s.6",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Human Rights Act 1998 s.6, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Human Rights Act 1998\n1998 CHAPTER 42\nPublic authorities\n6\nActs of public authorities.",
+   "page": 2
+  },
+  {
+   "ref": "Human Rights Act 1998 s.6(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-6-1",
+   "words": "(1) It is unlawful for a public authority to act in a way which is incompatible with a\nConvention right.",
+   "page": 2
+  },
+  {
+   "ref": "Human Rights Act 1998 s.6(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-6-2",
+   "words": "(2) Subsection (1) does not apply to an act if—\n(a)\nas the result of one or more provisions of primary legislation, the authority\ncould not have acted differently; or\n(b)\nin the case of one or more provisions of, or made under, primary legislation\nwhich cannot be read or given effect in a way which is compatible with the\nConvention rights, the authority was acting so as to give effect to or enforce\nthose provisions.",
+   "page": 2
+  },
+  {
+   "ref": "Human Rights Act 1998 s.6(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-6-3",
+   "words": "(3) In this section “public authority” includes—\n(a)\na court or tribunal, and\n(b)\nany person certain of whose functions are functions of a public nature,\nbut does not include either House of Parliament or a person exercising functions in\nconnection with proceedings in Parliament.",
+   "page": 2
+  },
+  {
+   "ref": "Human Rights Act 1998 s.6(4)",
+   "label": "(4)",
+   "heading": "",
+   "anchor": "section-6-4",
+   "words": "F1(4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "page": 2
+  },
+  {
+   "ref": "Human Rights Act 1998 s.6(5)",
+   "label": "(5)",
+   "heading": "",
+   "anchor": "section-6-5",
+   "words": "(5) In relation to a particular act, a person is not a public authority by virtue only of\nsubsection (3)(b) if the nature of the act is private.",
+   "page": 2
+  },
+  {
+   "ref": "Human Rights Act 1998 s.6(6)",
+   "label": "(6)",
+   "heading": "",
+   "anchor": "section-6-6",
+   "words": "(6) “An act” includes a failure to act but does not include a failure to—\n(a)\nintroduce in, or lay before, Parliament a proposal for legislation; or\n(b)\nmake any primary legislation or remedial order.",
+   "page": 2
+  }
+ ],
+ "kind": "act",
+ "sha": "6afd509a6a72e798bc4cb17092ad00f3d176bfed58f2415a027ce10322d788f8",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 4,
+ "pdf_sha": "aab4c7e4707734cb4abf66651ad68ae2e8731c5c0bfbe7b65d59e1544e8c135c"
+}

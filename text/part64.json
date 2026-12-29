@@ -37,7 +37,7 @@
    "label": "64.2",
    "heading": "Scope of this Section",
    "anchor": "",
-   "words": "Scope of this Section\n64.2\nThis Section of this Part applies to claims –\n(a) for the court to determine any question arising in –\n(i) the administration of the estate of a deceased person; or\n(ii) the execution of a trust;\n(b) for an order for the administration of the estate of a deceased person, or the execution of a trust, to be carried out under the direction of the court (‘an administration order’);\n(c) under the Variation of Trusts Act 19581; or\n(d) under section 48 of the Administration of Justice Act 19852.",
+   "words": "Scope of this Section\n64.2\nThis Section of this Part applies to claims –\n(a) for the court to determine any question arising in –\n(i) the administration of the estate of a deceased person; or\n(ii) the execution of a trust;\n(b) for an order for the administration of the estate of a deceased person, or the execution of a trust, to be carried out under the direction of the court (‘an administration order’);\n(c) under the Variation of Trusts Act 1958[1]; or\n(d) under section 48 of the Administration of Justice Act 1985[2].",
    "name": "CPR 64.2",
    "page": 1
   },
@@ -73,7 +73,7 @@
    "label": "64.5",
    "heading": "Scope of this Section and interpretation",
    "anchor": "",
-   "words": "Scope of this Section and interpretation\n64.5\n(1) This Section applies to charity proceedings.\n(2) In this Section –\n(a) ‘the Act’ means the Charities Act 19933;\n(b) ‘charity proceedings’ has the same meaning as in section 33(8) of the Act; and\n(c) ‘the Commissioners’ means the Charity Commissioners for England and Wales.",
+   "words": "Scope of this Section and interpretation\n64.5\n(1) This Section applies to charity proceedings.\n(2) In this Section –\n(a) ‘the Act’ means the Charities Act 1993[3];\n(b) ‘charity proceedings’ has the same meaning as in section 33(8) of the Act; and\n(c) ‘the Commissioners’ means the Charity Commissioners for England and Wales.",
    "name": "CPR 64.5",
    "page": 2
   },
@@ -96,8 +96,8 @@
    "page": 3
   }
  ],
- "sha": "d92e07c52c0007a1276664935955a6c1f7e6e7bb83a7fdbbef5a1a08eb5ac1de",
+ "sha": "4eec80c35478d61a663a2fb5d5868c8842bc1dc7ba499b722758800a9a5753e4",
  "captured": "29 December 2026",
  "pages": 3,
- "pdf_sha": "cb609977bcb3a88b3c61423ba01e4b685e6390500f4270b20270b23597beddd8"
+ "pdf_sha": "f480b086b8e3c3279aaef41b35e1de95fa2004965824f34127665b8c4c3da5d3"
 }

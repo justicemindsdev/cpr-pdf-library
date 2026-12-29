@@ -1,0 +1,55 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/6",
+ "slug": "equality-act-2010-s-6",
+ "title": "Equality Act 2010 s.6",
+ "short": "Equality Act 2010 s.6",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Equality Act 2010 s.6, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Equality Act 2010\n2010 CHAPTER 15\nPART 2\nEQUALITY: KEY CONCEPTS\nCHAPTER 1\nPROTECTED CHARACTERISTICS\n6\nDisability",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.6(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-6-1",
+   "words": "(1) A person (P) has a disability if—\n(a)\nP has a physical or mental impairment, and\n(b)\nthe impairment has a substantial and long-term adverse effect on P's ability to\ncarry out normal day-to-day activities.",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.6(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-6-2",
+   "words": "(2) A reference to a disabled person is a reference to a person who has a disability.",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.6(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-6-3",
+   "words": "(3) In relation to the protected characteristic of disability—\n(a)\na reference to a person who has a particular protected characteristic is a\nreference to a person who has a particular disability;\n(b)\na reference to persons who share a protected characteristic is a reference to\npersons who have the same disability.",
+   "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.6(4)",
+   "label": "(4)",
+   "heading": "",
+   "anchor": "section-6-4",
+   "words": "(4) This Act (except Part 12 and section 190) applies in relation to a person who has had\na disability as it applies in relation to a person who has the disability; accordingly\n(except in that Part and that section)—\n(a)\na reference (however expressed) to a person who has a disability includes a\nreference to a person who has had the disability, and\n(b)\na reference (however expressed) to a person who does not have a disability\nincludes a reference to a person who has not had the disability.\nDocument Generated: 2026-12-23",
+   "page": 2
+  }
+ ],
+ "kind": "act",
+ "sha": "ee19c7e825c5f42e83eda826de8123c467412ea3a00066fde70988b2b1d71b1d",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 4,
+ "pdf_sha": "026694572be5a53fd2b1e761a8d1beb9efdecb538391906966ce0cf4e01699ce"
+}

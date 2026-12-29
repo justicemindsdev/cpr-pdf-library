@@ -1,0 +1,63 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/1996/52/section/175",
+ "slug": "housing-act-1996-s-175",
+ "title": "Housing Act 1996 s.175",
+ "short": "Housing Act 1996 s.175",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Housing Act 1996 s.175, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Housing Act 1996\n1996 CHAPTER 52\nPART VII\nHOMELESSNESS[F1: ENGLAND]\nHomelessness and threatened homelessness\n175\nHomelessness and threatened homelessness.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.175(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-175-1",
+   "words": "(1) A person is homeless if he has no accommodation available for his occupation, in the\nUnited Kingdom or elsewhere, which he—\n(a)\nis entitled to occupy by virtue of an interest in it or by virtue of an order of\na court,\n(b)\nhas an express or implied licence to occupy, or\n(c)\noccupies as a residence by virtue of any enactment or rule of law giving him\nthe right to remain in occupation or restricting the right of another person to\nrecover possession.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.175(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-175-2",
+   "words": "(2) A person is also homeless if he has accommodation but—\n(a)\nhe cannot secure entry to it, or\n(b)\nit consists of a moveable structure, vehicle or vessel designed or adapted for\nhuman habitation and there is no place where he is entitled or permitted both\nto place it and to reside in it.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.175(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-175-3",
+   "words": "(3) A person shall not be treated as having accommodation unless it is accommodation\nwhich it would be reasonable for him to continue to occupy.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.175(4)",
+   "label": "(4)",
+   "heading": "",
+   "anchor": "section-175-4",
+   "words": "(4) A person is threatened with homelessness if it is likely that he will become homeless\nwithin [F156] days.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.175(5)",
+   "label": "(5)",
+   "heading": "",
+   "anchor": "section-175-5",
+   "words": "[F2(5) A person is also threatened with homelessness if—\n(a)\na valid notice has been given to the person under [F3section 21 of the Housing\nAct 1988 (orders for possession on expiry or termination of assured shorthold\ntenancy)][F3section 8 of the Housing Act 1988 (notice of proceedings for\n03 December 2026. There are changes that may be brought into force at a future date. Changes that have been made\nappear in the content and are referenced with annotations. (See end of Document for details) View outstanding changes\npossession)] in respect of the only accommodation the person has that is\navailable for the person's occupation, and\n(b)\n[F4that notice will expire][F4the date specified in that notice is] within 56 days.]",
+   "page": 2
+  }
+ ],
+ "kind": "act",
+ "sha": "492de6b10174975540b22b73035193e1f60d275fdf20e6a1768b7bbd6e1bc82a",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 5,
+ "pdf_sha": "a7109127f57ded5f448e27d900c10042cb5dd8d7ab640677cf9668c6fbe4952c"
+}

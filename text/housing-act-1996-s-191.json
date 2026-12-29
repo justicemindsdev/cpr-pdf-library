@@ -1,0 +1,87 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/1996/52/section/191",
+ "slug": "housing-act-1996-s-191",
+ "title": "Housing Act 1996 s.191",
+ "short": "Housing Act 1996 s.191",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Housing Act 1996 s.191, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Housing Act 1996\n1996 CHAPTER 52\nPART VII\nHOMELESSNESS[F1: ENGLAND]\nDuties to persons found to be homeless or threatened with homelessness\n191\nBecoming homeless intentionally.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.191(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-191-1",
+   "words": "(1) A person becomes homeless intentionally if he deliberately does or fails to do anything\nin consequence of which he ceases to occupy accommodation which is available for\nhis occupation and which it would have been reasonable for him to continue to occupy.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.191(1ZA)",
+   "label": "(1ZA)",
+   "heading": "",
+   "anchor": "section-191-1ZA",
+   "words": "[F1(1ZA) But a person does not become homeless intentionally in a case described in any of\nsubsections (1A) to (1C).]",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.191(1A)",
+   "label": "(1A)",
+   "heading": "",
+   "anchor": "section-191-1A",
+   "words": "[F2(1A) [F3The first case is where—]\n(a)\nthe accommodation the person ceases to occupy is supported exempt\naccommodation,\n(b)\nthe person’s reason for ceasing to occupy the accommodation relates to the\nstandard of the accommodation, or the standard of care, support or supervision\nprovided there, and\n(c)\nthe accommodation, or the care, support or supervision provided there, does\nnot meet National Supported Housing Standards.\n“Supported exempt accommodation” has the meaning given by section 12 of the\nSupported Housing (Regulatory Oversight) Act 2023.]",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.191(1B)",
+   "label": "(1B)",
+   "heading": "",
+   "anchor": "section-191-1B",
+   "words": "[F4(1B) The second case is where the person is a relevant child within the meaning given by\nsection 23A(2) of the Children Act 1989.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.191(1C)",
+   "label": "(1C)",
+   "heading": "",
+   "anchor": "section-191-1C",
+   "words": "(1C) The third case is where the person is a former relevant child within the meaning given\nby section 23C(1) of that Act and aged under 25.]\n30 November 2026. There are changes that may be brought into force at a future date. Changes that have been made\nappear in the content and are referenced with annotations. (See end of Document for details) View outstanding changes",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.191(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-191-2",
+   "words": "(2) For the purposes of subsection (1) an act or omission in good faith on the part of a\nperson who was unaware of any relevant fact shall not be treated as deliberate.",
+   "page": 3
+  },
+  {
+   "ref": "Housing Act 1996 s.191(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-191-3",
+   "words": "(3) A person [F5, other than a person described in subsection (1B) or (1C),] shall be treated\nas becoming homeless intentionally if—\n(a)\nhe enters into an arrangement under which he is required to cease to occupy\naccommodation which it would have been reasonable for him to continue to\noccupy, and\n(b)\nthe purpose of the arrangement is to enable him to become entitled to\nassistance under this Part,\nand there is no other good reason why he is homeless.",
+   "page": 3
+  },
+  {
+   "ref": "Housing Act 1996 s.191(4)",
+   "label": "(4)",
+   "heading": "",
+   "anchor": "section-191-4",
+   "words": "F6(4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "page": 3
+  }
+ ],
+ "kind": "act",
+ "sha": "fae3c2084355355b3b56cf915622c61bcf841b7f6358bca3c09bb361b7f5f4ee",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 5,
+ "pdf_sha": "8f5d662558e677c9a3badbe9a51b5069117ff71789e1f410bb9dd781d028d034"
+}

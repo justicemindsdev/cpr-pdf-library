@@ -28,7 +28,7 @@
    "label": "1.2",
    "heading": "Drawing up and filing of judgments and orders",
    "anchor": "text1",
-   "words": "1.2 A party who has been ordered or given permission to draw up an order must file it for sealing within 7 days of being ordered or permitted to do so1. If he fails to do so, any other party may draw it up and file it2.",
+   "words": "1.2 A party who has been ordered or given permission to draw up an order must file it for sealing within 7 days of being ordered or permitted to do so[1]. If he fails to do so, any other party may draw it up and file it[2].",
    "name": "PD 40B para 1.2",
    "page": 2
   },
@@ -46,7 +46,7 @@
    "label": "1.4",
    "heading": "Drawing up and filing of judgments and orders",
    "anchor": "text3",
-   "words": "1.4 If the court directs the parties to file an agreed statement of terms of an order which the court is to draw up3, the parties must do so no later than 7 days from the date the order was made, unless the court directs otherwise.",
+   "words": "1.4 If the court directs the parties to file an agreed statement of terms of an order which the court is to draw up[3], the parties must do so no later than 7 days from the date the order was made, unless the court directs otherwise.",
    "name": "PD 40B para 1.4",
    "page": 2
   },
@@ -91,7 +91,7 @@
    "label": "3.1",
    "heading": "Consent orders",
    "anchor": "3.1",
-   "words": "Consent orders\n3.1 Rule 40.6(3) sets out the types of consent judgments and orders which may be entered and sealed by a court officer. The court officer may do so in those cases provided that:\n(1) none of the parties is a litigant in person, and\n(2) the approval of the court is not required by the Rules, a practice direction or any enactment4.",
+   "words": "Consent orders\n3.1 Rule 40.6(3) sets out the types of consent judgments and orders which may be entered and sealed by a court officer. The court officer may do so in those cases provided that:\n(1) none of the parties is a litigant in person, and\n(2) the approval of the court is not required by the Rules, a practice direction or any enactment[4].",
    "name": "PD 40B para 3.1",
    "page": 2
   },
@@ -100,7 +100,7 @@
    "label": "3.2",
    "heading": "Consent orders",
    "anchor": "text5",
-   "words": "3.2 If a consent order filed for sealing appears to be unclear or incorrect the court officer may refer it to a judge for consideration5.",
+   "words": "3.2 If a consent order filed for sealing appears to be unclear or incorrect the court officer may refer it to a judge for consideration[5].",
    "name": "PD 40B para 3.2",
    "page": 2
   },
@@ -118,7 +118,7 @@
    "label": "3.4",
    "heading": "Consent orders",
    "anchor": "",
-   "words": "3.4 A consent judgment or order must:\n(1) be drawn up in the terms agreed,\n(2) bear on it the words ‘By Consent’, and\n(3) be signed by\n(a) solicitors or counsel acting for each of the parties to the order, or\n(b) where a party is a litigant in person, the litigant6.",
+   "words": "3.4 A consent judgment or order must:\n(1) be drawn up in the terms agreed,\n(2) bear on it the words ‘By Consent’, and\n(3) be signed by\n(a) solicitors or counsel acting for each of the parties to the order, or\n(b) where a party is a litigant in person, the litigant[6].",
    "name": "PD 40B para 3.4",
    "page": 3
   },
@@ -127,7 +127,7 @@
    "label": "3.5",
    "heading": "Consent orders",
    "anchor": "text7",
-   "words": "3.5 Where the parties draw up a consent order in the form of a stay of proceedings on agreed terms, disposing of the proceedings7, and where the terms are recorded in a schedule to the order, any direction for:\n(1) payment of money out of court, or\n(2) payment and assessment of costs\nshould be contained in the body of the order and not in the schedule.",
+   "words": "3.5 Where the parties draw up a consent order in the form of a stay of proceedings on agreed terms, disposing of the proceedings[7], and where the terms are recorded in a schedule to the order, any direction for:\n(1) payment of money out of court, or\n(2) payment and assessment of costs\nshould be contained in the body of the order and not in the schedule.",
    "name": "PD 40B para 3.5",
    "page": 3
   },
@@ -136,7 +136,7 @@
    "label": "4.1",
    "heading": "Correction of errors in judgments and orders",
    "anchor": "text8",
-   "words": "Correction of errors in judgments and orders\n4.1 Where a judgment or order contains an accidental slip or omission a party may apply for it to be corrected8.",
+   "words": "Correction of errors in judgments and orders\n4.1 Where a judgment or order contains an accidental slip or omission a party may apply for it to be corrected[8].",
    "name": "PD 40B para 4.1",
    "page": 3
   },
@@ -208,7 +208,7 @@
    "label": "6.1",
    "heading": "Adjustment of final judgment figure in respect of an interim payment",
    "anchor": "text9",
-   "words": "Adjustment of final judgment figure in respect of an interim payment\n6.1 In a final judgment9 where an interim payment has previously been made which is less than the total amount awarded by the judge, the judgment or order should set out in a preamble:\n(1) the total amount awarded by the judge, and\n(2) the amount and date of the interim payment(s).",
+   "words": "Adjustment of final judgment figure in respect of an interim payment\n6.1 In a final judgment[9] where an interim payment has previously been made which is less than the total amount awarded by the judge, the judgment or order should set out in a preamble:\n(1) the total amount awarded by the judge, and\n(2) the amount and date of the interim payment(s).",
    "name": "PD 40B para 6.1",
    "page": 4
   },
@@ -402,8 +402,8 @@
    "page": 7
   }
  ],
- "sha": "60c9b2afc104f662ad98313c7e2af54fd8814fcd7756b52018816abcc5f5ea89",
+ "sha": "b41ea689203df7b5b936ea2d3f51e6419523d89b7bca25bee43d9d6cdf9d1c84",
  "captured": "29 December 2026",
  "pages": 7,
- "pdf_sha": "d97393709431d40c15a931138a43c3c3b989d24a35b828ac4a1adabcd9d10966"
+ "pdf_sha": "5c35cdd030f3cffd979cd5e0b0be6d98461c6446f8f25f0bacfde3db4eda375e"
 }

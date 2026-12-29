@@ -19,7 +19,7 @@
    "label": "1.1",
    "heading": "Solicitor acting for a party",
    "anchor": "text1",
-   "words": "Solicitor acting for a party\n1.1 Rule 42.1 states that where the address for service of a party is the business address1 of that party’s solicitor, the solicitor will be considered to be acting for that party until the provisions of Part 42 have been complied with.",
+   "words": "Solicitor acting for a party\n1.1 Rule 42.1 states that where the address for service of a party is the business address[1] of that party’s solicitor, the solicitor will be considered to be acting for that party until the provisions of Part 42 have been complied with.",
    "name": "PD 42 para 1.1",
    "page": 1
   },
@@ -28,7 +28,7 @@
    "label": "1.2",
    "heading": "Solicitor acting for a party",
    "anchor": "",
-   "words": "1.2 Subject to rule 42.2(6) (where the certificate of a LSC funded client or assisted person is revoked or discharged), where a party has changed his solicitor or intends to act in person, the former solicitor will be considered to be the party’s solicitor unless or until;\n(1) a notice of the change is\n(a) filed with the court2, and\n(b) served on every other party3, or\n(2) the court makes an order under rule 42.3 and the order is served on every other party4.\nThe notice should not be filed until every other party has been served.",
+   "words": "1.2 Subject to rule 42.2(6) (where the certificate of a LSC funded client or assisted person is revoked or discharged), where a party has changed his solicitor or intends to act in person, the former solicitor will be considered to be the party’s solicitor unless or until;\n(1) a notice of the change is\n(a) filed with the court[2], and\n(b) served on every other party[3], or\n(2) the court makes an order under rule 42.3 and the order is served on every other party[4].\nThe notice should not be filed until every other party has been served.",
    "name": "PD 42 para 1.2",
    "page": 1
   },
@@ -73,7 +73,7 @@
    "label": "2.4",
    "heading": "Notice of change of solicitor",
    "anchor": "text5",
-   "words": "2.4 A party who, having conducted a claim by a solicitor, intends to act in person must give in the notice an address for service that is within the United Kingdom5.",
+   "words": "2.4 A party who, having conducted a claim by a solicitor, intends to act in person must give in the notice an address for service that is within the United Kingdom[5].",
    "name": "PD 42 para 2.4",
    "page": 2
   },
@@ -127,7 +127,7 @@
    "label": "3.2",
    "heading": "Application for an order that a solicitor has ceased to act",
    "anchor": "text6",
-   "words": "3.2 The application should be made in accordance with Part 236 and must be supported by evidence7. Unless the court directs otherwise the application notice must be served on the party8.",
+   "words": "3.2 The application should be made in accordance with Part 23[6] and must be supported by evidence[7]. Unless the court directs otherwise the application notice must be served on the party[8].",
    "name": "PD 42 para 3.2",
    "page": 2
   },
@@ -186,8 +186,8 @@
    "page": 3
   }
  ],
- "sha": "41c43493ede78a7d7d008b0be3c9faca99231ac164d8a772aceb4df5f1c55e77",
+ "sha": "e50b32210fd9cf448c43b1a92c482c651dda93307c30d2556e7623eaffc4a6af",
  "captured": "29 December 2026",
  "pages": 3,
- "pdf_sha": "8a0766f7ca54e3e32dedb3cf264e84f697479e5253dec22d22c87a63ec76c68a"
+ "pdf_sha": "865090452b2a77321622c3bdf8fdf9470ca9279f5098bda977be0ab4596b284d"
 }

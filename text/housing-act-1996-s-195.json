@@ -1,0 +1,103 @@
+{
+ "url": "https://www.legislation.gov.uk/ukpga/1996/52/section/195",
+ "slug": "housing-act-1996-s-195",
+ "title": "Housing Act 1996 s.195",
+ "short": "Housing Act 1996 s.195",
+ "updated": "",
+ "sections": [
+  {
+   "ref": "Housing Act 1996 s.195, heading",
+   "label": "",
+   "heading": "",
+   "anchor": "",
+   "words": "Housing Act 1996\n1996 CHAPTER 52\nPART VII\nHOMELESSNESS[F1: ENGLAND]\nDuties to persons found to be homeless or threatened with homelessness\n[F1195\nDuties in cases of threatened homelessness",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.195(1)",
+   "label": "(1)",
+   "heading": "",
+   "anchor": "section-195-1",
+   "words": "(1) This section applies where the local housing authority are satisfied that an applicant\nis—\n(a)\nthreatened with homelessness, and\n(b)\neligible for assistance.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.195(2)",
+   "label": "(2)",
+   "heading": "",
+   "anchor": "section-195-2",
+   "words": "(2) The authority must take reasonable steps to help the applicant to secure that\naccommodation does not cease to be available for the applicant's occupation.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.195(3)",
+   "label": "(3)",
+   "heading": "",
+   "anchor": "section-195-3",
+   "words": "(3) In deciding what steps they are to take, the authority must have regard to their\nassessment of the applicant's case under section 189A.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.195(4)",
+   "label": "(4)",
+   "heading": "",
+   "anchor": "section-195-4",
+   "words": "(4) Subsection (2) does not affect any right of the authority, whether by virtue of contract,\nenactment or rule of law, to secure vacant possession of any accommodation.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.195(5)",
+   "label": "(5)",
+   "heading": "",
+   "anchor": "section-195-5",
+   "words": "(5) If any of the circumstances mentioned in subsection (8) apply, the authority may give\nnotice to the applicant bringing the duty under subsection (2) to an end.",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.195(6)",
+   "label": "(6)",
+   "heading": "",
+   "anchor": "section-195-6",
+   "words": "(6) But the authority may not give notice to the applicant under subsection (5) on the basis\nthat the circumstances in subsection (8)(b) apply if a valid notice has been given to\nthe applicant under [F2section 21 of the Housing Act 1988 (orders for possession on\nexpiry or termination of assured shorthold tenancy)][F2section 8 of the Housing Act\n1988 (notice of proceedings for possession)] that—\n(a)\n[F3will expire][F3specifies a date that is] within 56 days or has\n[F4expired][F4passed], and\n(b)\nis in respect of the only accommodation that is available for the applicant's\noccupation.\n05 December 2026. There are changes that may be brought into force at a future date. Changes that have been made\nappear in the content and are referenced with annotations. (See end of Document for details) View outstanding changes",
+   "page": 2
+  },
+  {
+   "ref": "Housing Act 1996 s.195(7)",
+   "label": "(7)",
+   "heading": "",
+   "anchor": "section-195-7",
+   "words": "(7) The notice must—\n(a)\nspecify which of the circumstances apply, and\n(b)\ninform the applicant that the applicant has a right to request a review of the\nauthority's decision to bring the duty under subsection (2) to an end and of the\ntime within which such a request must be made.",
+   "page": 3
+  },
+  {
+   "ref": "Housing Act 1996 s.195(8)",
+   "label": "(8)",
+   "heading": "",
+   "anchor": "section-195-8",
+   "words": "(8) The circumstances are that the authority are satisfied that—\n(a)\nthe applicant has—\n(i) suitable accommodation available for occupation, and\n(ii) a reasonable prospect of having suitable accommodation available for\noccupation for at least 6 months, or such longer period not exceeding\n12 months as may be prescribed, from the date of the notice,\n(b)\nthe authority have complied with the duty under subsection (2) and the period\nof 56 days beginning with the day that the authority are first satisfied as\nmentioned in subsection (1) has ended (whether or not the applicant is still\nthreatened with homelessness),\n(c)\nthe applicant has become homeless,\n(d)\nthe applicant has refused an offer of suitable accommodation and, on the date\nof refusal, there was a reasonable prospect that suitable accommodation would\nbe available for occupation by the applicant for at least 6 months or such\nlonger period not exceeding 12 months as may be prescribed,\n(e)\nthe applicant has become homeless intentionally from any accommodation\nthat has been made available to the applicant as a result of the authority's\nexercise of their functions under subsection (2),\n(f)\nthe applicant is no longer eligible for assistance, or\n(g)\nthe applicant has withdrawn the application mentioned in section 183(1).",
+   "page": 3
+  },
+  {
+   "ref": "Housing Act 1996 s.195(9)",
+   "label": "(9)",
+   "heading": "",
+   "anchor": "section-195-9",
+   "words": "(9) A notice under this section must be given in writing and, if not received by the\napplicant, is to be treated as having been given to the applicant if it is made available\nat the authority's office for a reasonable period for collection by or on behalf of the\napplicant.",
+   "page": 3
+  },
+  {
+   "ref": "Housing Act 1996 s.195(10)",
+   "label": "(10)",
+   "heading": "",
+   "anchor": "section-195-10",
+   "words": "(10) The duty under subsection (2) can also be brought to an end under sections 193B\nand 193C (notices in cases of applicant's deliberate and unreasonable refusal to co-\noperate).]",
+   "page": 3
+  }
+ ],
+ "kind": "act",
+ "sha": "712bae7070f8610923d030e9ad98a1537a82929af3c721b6c99ee874f8919dd2",
+ "read_on": "2026-12-29",
+ "captured": "29 December 2026",
+ "pages": 5,
+ "pdf_sha": "d03d644f82f01431e39342168dd503f5a28497aa11378a3a7c70fcee87562e6c"
+}

@@ -28,7 +28,7 @@
    "label": "",
    "heading": "Rule 1",
    "anchor": "",
-   "words": "Rule 1\nAny powers conferred on the court by Part VI of the Act, section 4 of the Attachment of Earnings Act 19711 or this order may be exercised by a judge of the County Court or, in the circumstances mentioned in this order, by the court officer.",
+   "words": "Rule 1\nAny powers conferred on the court by Part VI of the Act, section 4 of the Attachment of Earnings Act 1971[1] or this order may be exercised by a judge of the County Court or, in the circumstances mentioned in this order, by the court officer.",
    "name": "CCR ORDER 39, Rule 1",
    "page": 2
   },
@@ -208,7 +208,7 @@
    "label": "",
    "heading": "Rule 12",
    "anchor": "",
-   "words": "Rule 12\nAn application by a creditor under section 112(4) of the Act2 for permission to present or join in a bankruptcy petition shall be made on notice to the debtor in accordance with CPR Part 23, but the court may, if it thinks fit, order that notice be given to any other creditor whose debt is scheduled to the administration order.",
+   "words": "Rule 12\nAn application by a creditor under section 112(4) of the Act[2] for permission to present or join in a bankruptcy petition shall be made on notice to the debtor in accordance with CPR Part 23, but the court may, if it thinks fit, order that notice be given to any other creditor whose debt is scheduled to the administration order.",
    "name": "CCR ORDER 39, Rule 12",
    "page": 5
   },
@@ -316,7 +316,7 @@
    "label": "",
    "heading": "Rule 18",
    "anchor": "",
-   "words": "Rule 18\nAll creditors scheduled under section 113(d) of the Act3 before an administration order is superseded under section 117(2) of the Act shall rank equally in proportion to the amount of their debts subject to the priority given by the said paragraph (d) to those scheduled as having been creditors before the date of the order, but no payment made to any creditor by way of dividend or otherwise shall be disturbed by reason of any subsequent proof by any creditor under the said paragraph (d).",
+   "words": "Rule 18\nAll creditors scheduled under section 113(d) of the Act[3] before an administration order is superseded under section 117(2) of the Act shall rank equally in proportion to the amount of their debts subject to the priority given by the said paragraph (d) to those scheduled as having been creditors before the date of the order, but no payment made to any creditor by way of dividend or otherwise shall be disturbed by reason of any subsequent proof by any creditor under the said paragraph (d).",
    "name": "CCR ORDER 39, Rule 18",
    "page": 7
   },
@@ -366,8 +366,8 @@
    "page": 8
   }
  ],
- "sha": "54d075bca2d8f11ef03007cb139d0c2766d5d571e3e2c6adf7b5082e6d2166ac",
+ "sha": "3113629b588f281e9011b4f716eeceb3013040aecac7b22a1931c27a398de893",
  "captured": "29 December 2026",
  "pages": 8,
- "pdf_sha": "9372f8ef9dfdf4dda756be7e0947659d0e0af86b7abdf64c13b00b745375107a"
+ "pdf_sha": "60618cf0637897b16edc40ef7aa2b98e5b9e455da2442be9d5bd000beec1cc16"
 }
