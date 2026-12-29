@@ -105,7 +105,7 @@ def print_all(todo, keep=lambda slug, data: (ROOT / "pdf" / f"{slug}.pdf").write
     out = {}; bad = []
     (ROOT / "pdf").mkdir(exist_ok=True)
     with sync_playwright() as p:
-        b = p.chromium.launch(); pg = b.new_page()
+        b = p.chromium.launch(channel="chrome"); pg = b.new_page()
         for d, content in todo:
             act = d.get("kind") == "act"
             if not act: pg.set_content(page_html(d, content), wait_until="load")
