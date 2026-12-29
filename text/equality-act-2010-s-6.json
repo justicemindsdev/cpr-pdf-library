@@ -42,14 +42,30 @@
    "label": "(4)",
    "heading": "",
    "anchor": "section-6-4",
-   "words": "(4) This Act (except Part 12 and section 190) applies in relation to a person who has had\na disability as it applies in relation to a person who has the disability; accordingly\n(except in that Part and that section)—\n(a)\na reference (however expressed) to a person who has a disability includes a\nreference to a person who has had the disability, and\n(b)\na reference (however expressed) to a person who does not have a disability\nincludes a reference to a person who has not had the disability.\nDocument Generated: 2026-12-23",
+   "words": "(4) This Act (except Part 12 and section 190) applies in relation to a person who has had\na disability as it applies in relation to a person who has the disability; accordingly\n(except in that Part and that section)—\n(a)\na reference (however expressed) to a person who has a disability includes a\nreference to a person who has had the disability, and\n(b)\na reference (however expressed) to a person who does not have a disability\nincludes a reference to a person who has not had the disability.",
    "page": 2
+  },
+  {
+   "ref": "Equality Act 2010 s.6(5)",
+   "label": "(5)",
+   "heading": "",
+   "anchor": "section-6-5",
+   "words": "(5) A Minister of the Crown may issue guidance about matters to be taken into account\nin deciding any question for the purposes of subsection (1).",
+   "page": 3
+  },
+  {
+   "ref": "Equality Act 2010 s.6(6)",
+   "label": "(6)",
+   "heading": "",
+   "anchor": "section-6-6",
+   "words": "(6) Schedule 1 (disability: supplementary provision) has effect.",
+   "page": 3
   }
  ],
  "kind": "act",
- "sha": "ee19c7e825c5f42e83eda826de8123c467412ea3a00066fde70988b2b1d71b1d",
+ "sha": "87776c1f17f876f95f46dac578349b5a0c066f407e5a89b86ad9971d06371a94",
  "read_on": "2026-12-29",
  "captured": "29 December 2026",
  "pages": 4,
- "pdf_sha": "026694572be5a53fd2b1e761a8d1beb9efdecb538391906966ce0cf4e01699ce"
+ "pdf_sha": "6c9d3a03918324401507f02bd1cca71a9fedb4e9f7200eca366e9f52d5ecc7e3"
 }
