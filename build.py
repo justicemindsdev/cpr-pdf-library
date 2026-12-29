@@ -89,13 +89,18 @@ def locate(pdf_bytes, d):
         if i < 0: i = text.find(want[:50]); 
         if i < 0: lost.append(s["ref"]); s["page"] = 0; continue
         s["page"] = page(i); pos = max(pos, i)
-    miss = [w for s in d["sections"] for w in s["words"].split("\n") if bare(w) and bare(w)[:40] not in text]
+    def there(line):
+        """Every word of the line, in order. A table row may be laid out cell by cell, so it may break where its cells do."""
+        if bare(line) in text: return True
+        w = [x for x in map(bare, line.split()) if x]; runs = ["".join(w[i:i + 4]) for i in range(max(1, len(w) - 3))]
+        return sum(r in text for r in runs) >= .8 * len(runs) and all(x in text for x in w)
+    miss = [w for s in d["sections"] for w in s["words"].split("\n") if not there(w)]
     toc = [[1, d["title"][:120], 1]] + [[2, (s["label"] + " " + s["heading"]).strip()[:120] or s["ref"], s["page"]] for s in d["sections"] if s["page"] and (s["label"] or s["heading"])]
     doc.set_toc(toc); doc.set_metadata({"title": d["title"], "author": "Justice Minds Forensic Intelligence Ltd", "subject": f"Official text captured {d['captured']} from {d['url']}"})
     return doc.tobytes(garbage=4, deflate=True, use_objstms=1), len(doc), lost, miss
 
 
-def print_all(todo):
+def print_all(todo, keep=lambda slug, data: (ROOT / "pdf" / f"{slug}.pdf").write_bytes(data)):
     from playwright.sync_api import sync_playwright
     out = {}; bad = []
     (ROOT / "pdf").mkdir(exist_ok=True)
@@ -108,10 +113,10 @@ def print_all(todo):
             top = f"<div style=\"{css};border-bottom:1px solid #125ea9;padding-bottom:5px\"><b style='color:#18202a;font-size:8pt'>{html.escape(d['short'].upper()[:70])}</b><span>CAPTURED {html.escape(d['captured'].upper())}</span></div>"
             foot = f"<div style=\"{css};border-top:1px solid #d7dfe7;padding-top:4px\"><span>Justice Minds PDF edition | Official text: {'www.gov.uk' if d.get('kind') else 'justice.gov.uk'}</span><span>Page <span class='pageNumber'></span> of <span class='totalPages'></span></span></div>"
             raw = framed(d, content) if act else pg.pdf(format="A4", print_background=True, display_header_footer=True, header_template=top, footer_template=foot,
-                         margin=dict(top="56pt", bottom="50pt", left="58pt", right="44pt"))
+                         margin=dict(top="0.78in", bottom="0.7in", left="0.8in", right="0.61in"))
             data, n, lost, miss = locate(raw, d); d["pages"] = n
             if lost or miss: bad.append((d["slug"], lost[:4], [m[:80] for m in miss[:4]]))
-            (ROOT / "pdf" / f"{d['slug']}.pdf").write_bytes(data); d["pdf_sha"] = hashlib.sha256(data).hexdigest()
+            keep(d["slug"], data); d["pdf_sha"] = hashlib.sha256(data).hexdigest()
         b.close()
     return bad
 
@@ -143,7 +148,7 @@ def run():
         else: bad.append((u, "not ready, last copy kept" if n in old else "not ready")); waiting.add(n)
     for n in waiting & set(old): new[n] = (old[n], None)
     gone = [s for s in old if s not in new]; blocked = [(u, e) for u, e in bad if "/civil/" in u and slug(u) in old and e != "http 404"]
-    print(f"captured {len(new)} pages in {time.time() - t0:.0f}s · unread {bad[:8]} · held before but not found now {gone}")
+    print(f"captured {len(new)} pages in {time.time() - t0:.0f}s · unread {len(bad)} {bad[:5]} {bad[-4:]} · held before but not found now {gone}")
     if blocked or cpr_pages < 200 or len(gone) > 15:
         print("STOPPED: capture not complete, nothing written"); return 1
     todo, first = [], not list((ROOT / "pdf").glob("*.pdf"))

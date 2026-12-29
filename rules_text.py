@@ -89,14 +89,35 @@ def parse(url, page, short="", page_name=""):
                 if same_head: cur["words"].append(head)
             elif cur is None: cur = new(f"{short}, opening text", "", "")
             cur["words"].append(text)
-    n = Counter(); out = []
-    for s in secs:
-        n[s["ref"]] += 1
-        if n[s["ref"]] > 1: s["ref"] += f" [{n[s['ref']]}]"
-        s["words"] = "\n".join(s["words"]); out.append(s)
+    for s in secs: s["words"] = "\n".join(s["words"])
+    out = settle(secs)
     clean_html = "".join(str(b) for b in parts)
     return dict(url=url, slug=page_name or slug(url), title=title, short=short, updated=updated, sections=out,
                 sha=hashlib.sha256("\n".join(s["ref"] + s["words"] for s in out).encode()).hexdigest()), clean_html
+
+
+PLACE = re.compile(r"(annex|appendix|schedule|section|part|table|form|chapter)\b", re.I)
+
+
+def settle(secs):
+    """One name for one place. A number used twice on a page is named by the annex or heading it sits under; a count is the last resort,
+    because a count moves when a paragraph is added and the place does not."""
+    place = ""; ref = []
+    for s in secs:
+        if PLACE.match(s["heading"]): place = s["heading"]
+        name = s.get("name") or re.sub(r" \[\d+\]$", "", s["ref"]); s["name"] = name
+        own = re.match(re.escape(s["label"]) + r"\.?\s?(\(\w{1,4}\))", s["words"]) if s["label"] else None
+        ref.append((name, place, s["heading"], own.group(1) if own else ""))
+    cut = lambda t: t if len(t) <= 70 else t[:70].rsplit(" ", 1)[0]
+    n = Counter(r[0] for r in ref); out = [r[0] for r in ref]
+    c = Counter(out); out = [o + r[3] if c[o] > 1 else o for r, o in zip(ref, out)]; own = out[:]
+    for how in (lambda r: r[1], lambda r: r[2], lambda r: f"{r[1]}, {r[2]}" if r[1] and r[2] and r[1] != r[2] else ""):
+        c = Counter(out)
+        out = [f"{b} (under {cut(how(r))})" if n[r[0]] > 1 and c[o] > 1 and how(r) and how(r) not in b else o for r, o, b in zip(ref, out, own)]
+    seen = Counter()
+    for s, o in zip(secs, out):
+        seen[o] += 1; s["ref"] = o + (f" [{seen[o]}]" if seen[o] > 1 else "")
+    return secs
 
 
 def parse_act(url, short, name, text):
@@ -127,7 +148,10 @@ def nice(iso): return dt.date.fromisoformat(iso).strftime("%-d %B %Y")
 
 
 def held():
-    return {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "text").glob("*.json"))}
+    out = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "text").glob("*.json"))}
+    for d in out.values():
+        if d.get("kind") != "act": settle(d["sections"])
+    return out
 
 
 def save(d): (ROOT / "text").mkdir(exist_ok=True); (ROOT / "text" / f"{d['slug']}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))

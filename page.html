@@ -47,7 +47,7 @@ function hit(i,ws){const[ref,head,k,p,a,w]=R[i],long=w.length>620;
 let ws=[];
 function find(){const q=$('q').value.trim().toLowerCase();$('ch').hidden=$('dl').hidden=!!q;if(!q){$('n').textContent='';$('r').innerHTML='';return}
  const m=q.match(/^(?:cpr|rule|r\.?|part)?\s*(\d+[a-z]*\.\d+[a-z]*)$/i);ws=m?[m[1]]:q.split(/\s+/).filter(w=>w.length>2||/\d/.test(w));let f=[];
- if(m){f=R.map((r,i)=>i).filter(i=>new RegExp('(^|\\s)'+m[1].replace('.','\\.')+'( \\[|$)','i').test(R[i][0]));f.sort((a,b)=>R[b][0].startsWith('CPR')-R[a][0].startsWith('CPR'))}
+ if(m){f=R.map((r,i)=>i).filter(i=>new RegExp('(^|\\s)'+m[1].replace('.','\\.')+'(\\(| \\(under| \\[|$)','i').test(R[i][0]));f.sort((a,b)=>R[b][0].startsWith('CPR')-R[a][0].startsWith('CPR'))}
  else f=L.map((t,i)=>{let s=0;for(const w of ws){const k=t.indexOf(w);if(k<0)return null;s+=(R[i][0]+R[i][1]).toLowerCase().includes(w)?5:1}if(t.includes(q))s+=20;return[s-Math.log10(t.length)/2,i]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
  $('n').textContent=f.length?`${f.length} found${f.length>40?', first 40 shown':''}`:'Nothing holds all of those words. Try fewer words, or a rule number.';
  $('r').innerHTML=f.slice(0,40).map(i=>hit(i,ws)).join('')}

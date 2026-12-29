@@ -10,12 +10,15 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
 
 def get_pdf(url):
     """legislation.gov.uk makes some PDFs on request and shows a status page meanwhile: ask again until it is the real one."""
-    for t in range(9):
+    why = ""
+    for t in range(5):
         try:
             r = requests.get(url, headers=UA, timeout=(10, 60))
             if r.content[:4] == b"%PDF" and "PDF Status" not in fitz.open(stream=r.content, filetype="pdf")[0].get_text()[:300]: return r.content
-        except Exception: pass
-        time.sleep(4 + 2 * t)
+            why = f"http {r.status_code} {len(r.content)} bytes {r.content[:40]!r}"
+        except Exception as e: why = type(e).__name__
+        time.sleep(3 + 2 * t)
+    print("no PDF:", url, why, flush=True)
     return b""
 
 
