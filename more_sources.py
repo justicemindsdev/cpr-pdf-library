@@ -32,10 +32,12 @@ def first_edition():
 
 
 def body_text(raw):
-    """The words between the official running header and footer, page by page, top to bottom."""
+    """The words of the section, page by page. The running header ends with "(See end of Document for details)"; its height differs from page to page."""
     out = []
     for p in fitz.open(stream=raw, filetype="pdf"):
-        out += [b[4] for b in p.get_text("blocks") if b[6] == 0 and b[3] > 90 and b[1] < p.rect.height - 60]
+        b = [x for x in p.get_text("blocks") if x[6] == 0 and x[1] < p.rect.height - 60]
+        top = max((x[3] for x in b if x[1] < 125 and re.search(r"See\s+end\s+of\s+Document", x[4])), default=66)
+        out += [x[4] for x in b if x[1] >= top - 2]
     return "\n".join(out)
 
 

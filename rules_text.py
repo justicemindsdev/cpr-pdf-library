@@ -129,10 +129,17 @@ def settle(secs):
     return secs
 
 
+def in_order(cuts):
+    """Subsections run in order (1, 1ZA, 1A, 1B, 2). A cross-reference that happens to start a line breaks the order: keep the longest run that is in order."""
+    k = [(int(re.match(r"\d+", c.group(1)).group()), re.sub(r"^\d+", "", c.group(1)).replace("Z", "!")) for c in cuts]; best = []
+    for i in range(len(k)): best.append(max((best[j] for j in range(i) if k[j] < k[i]), key=len, default=[]) + [i])
+    return [cuts[i] for i in max(best, key=len, default=[])]
+
+
 def parse_act(url, short, name, text):
     """A section of an Act, read from the official PDF's text and split at its own subsection numbers."""
-    text = re.split(r"\n\s*Textual Amendments|\n\s*Changes to legislation:", text)[0]; secs = []
-    cuts = list(re.finditer(r"(?m)^\s*(?:\d+[A-Z]*\s+)?(?:\[?F\d+\s*)?\[?(?:F\d+)?\((\d+[A-Z]{0,2})\)", text))
+    text = re.split(r"\n\s*(?:Textual Amendments|Commencement Information|Modifications etc|Marginal Citations|Subordinate Legislation|Extent Information|Changes to legislation:)", text)[0]; secs = []
+    cuts = list(re.finditer(r"(?m)^\s*(?:\d+[A-Z]*\s+)?(?:\[?F\d+\s*)?\[?(?:F\d+)?\((\d+[A-Z]{0,2})\)", text)); cuts = in_order(cuts)
     if not cuts: secs = [dict(ref=short, label="", heading="", anchor="", words=text)]
     else:
         secs.append(dict(ref=f"{short}, heading", label="", heading="", anchor="", words=text[:cuts[0].start()])); num = url.rsplit("/", 1)[1]
