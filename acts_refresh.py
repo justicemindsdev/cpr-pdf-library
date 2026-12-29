@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Read the official statute pages named in SOURCES.csv and hold them, unchanged, in acts/ of this repository.
 
-  python3 acts_refresh.py        needs a GitHub login (gh auth) that can write to this repository
+  python3 acts_refresh.py             read every section again (needs gh auth that can write to this repository)
+  python3 acts_refresh.py missing     read only the sections not held yet
 
 legislation.gov.uk does not answer GitHub's machines, so this step runs elsewhere, at the pace its robots.txt asks for
 (one page every 5 seconds). Nothing is written to the local disk. build.py then uses the held pages."""
@@ -40,8 +41,10 @@ def main():
     try: held = {r["FILE"]: r for r in csv.DictReader(io.StringIO(base64.b64decode(gh("contents/ACTS.csv")["content"]).decode()))}
     except RuntimeError: held = {}
     acts = [s for s in csv.DictReader(open(here / "SOURCES.csv", encoding="utf-8")) if s["TYPE"] == "act"]
+    name = lambda s: "acts/" + re.sub(r"[^a-z0-9]+", "-", s["SHORT NAME"].lower()).strip("-") + ".pdf"
+    if sys.argv[1:] == ["missing"]: rows = [held[name(s)] for s in acts if name(s) in held]; acts = [s for s in acts if name(s) not in held]
     for s, raw in zip(acts, cf.ThreadPoolExecutor(3).map(lambda s: read(s["URL"]), acts)):
-        f = "acts/" + re.sub(r"[^a-z0-9]+", "-", s["SHORT NAME"].lower()).strip("-") + ".pdf"
+        f = name(s)
         if not raw:
             lost.append(s["SHORT NAME"])
             if f in held: rows.append(held[f])

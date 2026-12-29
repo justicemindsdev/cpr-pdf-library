@@ -2,7 +2,7 @@ name: Check the official pages, update the PDFs, publish
 on:
   schedule: [{cron: "20 5 * * *"}]
   workflow_dispatch:
-  push: {branches: [main], paths: ["*.py", "page.html", "SOURCES.csv", ".github/workflows/update.yml"]}
+  push: {branches: [main], paths: ["*.py", "page.html", "SOURCES.csv", "ACTS.csv", ".github/workflows/update.yml"]}
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: update, cancel-in-progress: false}
 jobs:
