@@ -99,5 +99,6 @@
  "read_on": "2026-12-29",
  "captured": "29 December 2026",
  "pages": 5,
- "pdf_sha": "3839f9fbecbb63bc9744078522a49813d16be868f2304bb2af73bad92c00c109"
+ "pdf_sha": "3839f9fbecbb63bc9744078522a49813d16be868f2304bb2af73bad92c00c109",
+ "source_sha": "a31fa3cf938d43d83267e86bfeafba19597ef2f84cabd51de6cffbc0362d1a0a"
 }

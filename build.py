@@ -171,7 +171,8 @@ def run():
     if any(t[1] or t[2] for t in trouble): print("STOPPED: a PDF is missing words"); return 1
     rows = []
     for d, _ in todo:
-        if d["slug"] in old: rows += compare(old[d["slug"]], d)
+        if d["slug"] in old:
+            if not d.get("source_sha") or d["source_sha"] != old[d["slug"]].get("source_sha"): rows += compare(old[d["slug"]], d)   # better reading of the same official pages is not a change in the law
         elif old and not (first and d.get("kind")): rows.append([TODAY, d["title"], d["short"], "ADDED TO THIS LIBRARY" if d.get("kind") else "NEW PAGE", "", count(d), d["url"], f"{LIVE}pdf/{d['slug']}.pdf", "", d["updated"]])
     for s in gone:
         o = old[s]; rows.append([TODAY, o["title"], o["short"], "PAGE NO LONGER FOUND", count(o), "", o["url"], "", o["captured"], o["updated"]])

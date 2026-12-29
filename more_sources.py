@@ -48,7 +48,7 @@ def one(r):
         if not f.exists(): return n, r["URL"], None, None
         raw = f.read_bytes(); h = next(x for x in csv.DictReader(open(ROOT / "ACTS.csv", encoding="utf-8")) if x["FILE"] == f"acts/{n}.pdf")
         assert hashlib.sha256(raw).hexdigest() == h["PDF SHA-256"], f"{n}: the held pages are not the pages that were read"
-        d = parse_act(r["URL"], r["SHORT NAME"], n, body_text(raw)); d["read_on"] = h["READ ON"]; return n, r["URL"], d, raw
+        d = parse_act(r["URL"], r["SHORT NAME"], n, body_text(raw)); d["read_on"], d["source_sha"] = h["READ ON"], h["WORDS SHA-256"]; return n, r["URL"], d, raw
     for t in range(4):
         try:
             p = requests.get(r["URL"], headers=UA, timeout=(10, 45))
