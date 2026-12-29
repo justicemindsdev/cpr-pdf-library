@@ -42,8 +42,11 @@ def body_text(raw):
 def one(r):
     n = re.sub(r"[^a-z0-9]+", "-", r["SHORT NAME"].lower()).strip("-")
     if r["TYPE"] == "act":
-        raw = get_pdf(r["URL"] + "/data.pdf")
-        return (n, r["URL"], parse_act(r["URL"], r["SHORT NAME"], n, body_text(raw)), raw) if raw else (n, r["URL"], None, None)
+        f = ROOT / "acts" / f"{n}.pdf"   # the official pages, read by acts_refresh.py: legislation.gov.uk does not answer GitHub
+        if not f.exists(): return n, r["URL"], None, None
+        raw = f.read_bytes(); h = next(x for x in csv.DictReader(open(ROOT / "ACTS.csv", encoding="utf-8")) if x["FILE"] == f"acts/{n}.pdf")
+        assert hashlib.sha256(raw).hexdigest() == h["PDF SHA-256"], f"{n}: the held pages are not the pages that were read"
+        d = parse_act(r["URL"], r["SHORT NAME"], n, body_text(raw)); d["read_on"] = h["READ ON"]; return n, r["URL"], d, raw
     for t in range(4):
         try:
             p = requests.get(r["URL"], headers=UA, timeout=(10, 45))

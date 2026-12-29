@@ -137,24 +137,32 @@ def order(d):
     return (0, int(m.group(1)), 0 if d["short"].startswith("CPR") else 1, m.group(2), d["title"]) if m else (1, 0, 0, "", d["title"])
 
 
+def count(d): return f"{len(d['sections'])} " + ("rule or paragraph" if len(d["sections"]) == 1 else "rules or paragraphs")
+
+
 def run():
     first_edition(); old = held(); t0 = time.time(); pages, bad = crawl(); new = {}
     for u, t in pages.items():
         d, c = parse(u, t)
         if d["sections"]: new[d["slug"]] = (d, c)
+    twins, first_seen = [], {}   # the same page published at two addresses is held once, at the shorter address
+    for s, (d, c) in sorted(new.items(), key=lambda x: (len(x[1][0]["url"]), x[0])):
+        k = (d["title"], d["sha"])
+        if k in first_seen: twins.append(s); del new[s]; print("same page at two addresses, held once:", d["url"], "=", first_seen[k])
+        else: first_seen[k] = d["url"]
     cpr_pages = len(new); waiting = set()
     for n, u, d, c in extra():
         if d and d["sections"]: new[n] = (d, c)
         else: bad.append((u, "not ready, last copy kept" if n in old else "not ready")); waiting.add(n)
     for n in waiting & set(old): new[n] = (old[n], None)
-    gone = [s for s in old if s not in new]; blocked = [(u, e) for u, e in bad if "/civil/" in u and slug(u) in old and e != "http 404"]
+    gone = [s for s in old if s not in new and s not in twins]; blocked = [(u, e) for u, e in bad if "/civil/" in u and slug(u) in old and e != "http 404"]
     print(f"captured {len(new)} pages in {time.time() - t0:.0f}s · unread {len(bad)} {bad[:5]} {bad[-4:]} · held before but not found now {gone}")
     if blocked or cpr_pages < 200 or len(gone) > 15:
         print("STOPPED: capture not complete, nothing written"); return 1
     todo, first = [], not list((ROOT / "pdf").glob("*.pdf"))
     for s, (d, c) in new.items():
         o = old.get(s)
-        if c is not None: d["captured"] = nice(TODAY)
+        if c is not None: d["captured"] = nice(d.get("read_on") or TODAY)
         same = o and (c is None or o["sha"] == d["sha"])
         if same and (ROOT / "pdf" / f"{s}.pdf").exists(): new[s] = (o, None)
         else: todo.append((d, c))
@@ -164,10 +172,11 @@ def run():
     rows = []
     for d, _ in todo:
         if d["slug"] in old: rows += compare(old[d["slug"]], d)
-        elif old and not (first and d.get("kind")): rows.append([TODAY, d["title"], d["short"], "NEW PAGE", "", f"{len(d['sections'])} rules or paragraphs", d["url"], f"{LIVE}pdf/{d['slug']}.pdf", "", d["updated"]])
+        elif old and not (first and d.get("kind")): rows.append([TODAY, d["title"], d["short"], "ADDED TO THIS LIBRARY" if d.get("kind") else "NEW PAGE", "", count(d), d["url"], f"{LIVE}pdf/{d['slug']}.pdf", "", d["updated"]])
     for s in gone:
-        o = old[s]; rows.append([TODAY, o["title"], o["short"], "PAGE NO LONGER FOUND", f"{len(o['sections'])} rules or paragraphs", "", o["url"], "", o["captured"], o["updated"]])
+        o = old[s]; rows.append([TODAY, o["title"], o["short"], "PAGE NO LONGER FOUND", count(o), "", o["url"], "", o["captured"], o["updated"]])
         (ROOT / "text" / f"{s}.json").unlink(); (ROOT / "pdf" / f"{s}.pdf").unlink(missing_ok=True)
+    for s in twins: (ROOT / "text" / f"{s}.json").unlink(missing_ok=True); (ROOT / "pdf" / f"{s}.pdf").unlink(missing_ok=True)
     for d, _ in todo: save(d)
     append("CHANGES.csv", CH, rows)
     docs = sorted([d for d, _ in new.values()], key=order); tables(docs)
@@ -215,7 +224,7 @@ def site():
     rows = [[s["ref"], s["heading"] if s["heading"] not in s["ref"] else "", k, s.get("page") or 1, link(d, s).removeprefix(d["url"]), s["words"]] for k, d in enumerate(docs) for s in d["sections"]]
     (S / "index.json").write_text(json.dumps(dict(docs=[[d["title"], d["slug"], d["url"], d["updated"], d["captured"], d["pages"], d["short"]] for d in docs], rows=rows), ensure_ascii=False))
     ch = list(csv.DictReader(open(ROOT / "CHANGES.csv", encoding="utf-8"))); ck = list(csv.DictReader(open(ROOT / "CHECKS.csv", encoding="utf-8")))
-    (S / "changes.json").write_text(json.dumps(ch[::-1][:1500], ensure_ascii=False))
+    (S / "changes.json").write_text(json.dumps(sorted(ch[::-1], key=lambda x: (x["DATE FOUND"], x["CHANGE"] in ("CHANGED", "REMOVED", "ADDED")), reverse=True)[:1500], ensure_ascii=False))
     t = (ROOT / "page.html").read_text()
     for k, v in {"DOCS": len(docs), "PAGES": f"{n:,}", "SECTIONS": f"{len(rows):,}", "CHECKED": nice(ck[-1]["CHECKED AT (UTC)"][:10]), "CHANGES": f"{len(ch):,}"}.items(): t = t.replace("{{" + k + "}}", str(v))
     (S / "index.html").write_text(t); (S / ".nojekyll").write_text("")

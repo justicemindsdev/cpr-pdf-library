@@ -20,6 +20,9 @@ Checked against the official pages every morning. No AI is used: the words are r
 - Each PDF is searched for the words of its source page before it is saved. If any are missing, the update stops.
 - If an official page that was read before can't be read, nothing is changed that day.
 - Statute pages are legislation.gov.uk's own PDF pages, unchanged, inside our frame.
+- Statute is read by `acts_refresh.py`, not by the daily run, because legislation.gov.uk does not answer GitHub. `ACTS.csv` gives the date each section was read and last checked.
+- A page published at two official addresses is held once.
+- Raised footnote numbers are bracketed in the searchable words, so "Act 1990" with note 2 reads `Act 1990[2]`. The PDFs show them as the official page does.
 - The changes register starts from a capture made on 26 November 2026.
 
 Independent publication by Justice Minds Forensic Intelligence Ltd, not an official one. Contains public sector information licensed under the

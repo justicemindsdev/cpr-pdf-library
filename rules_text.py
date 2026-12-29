@@ -51,6 +51,15 @@ def blocks(node):
 MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
 
 
+def mark_notes(parts):
+    """A raised footnote number is not part of the word before it: "Act 1990" with note 2 reads "Act 1990[2]", never "19902"."""
+    for b in parts:
+        for x in b.select('sup, a[href*="#"]'):
+            t = x.get_text().strip(); before = x.find_previous(string=True)
+            if re.fullmatch(r"\d{1,3}", t) and (x.find("a") or x.name == "a" or re.search(r"\b(1[89]|20)\d\d$", str(before or "").rstrip())):
+                if re.search(r"[\w.,;:)’”'\"]\s*$", str(before or "")): x.replace_with(f"[{t}]")
+
+
 def parse(url, page, short="", page_name=""):
     soup = BeautifulSoup(page, "lxml")
     title = squash((soup.find("h1") or soup.title).get_text(" ")); parts = body_of(soup)
@@ -59,10 +68,11 @@ def parse(url, page, short="", page_name=""):
         for a in b.select("a.to-the-top"): a.decompose()
         for x in b.select("br"): x.insert_after(" ")
         for x in b.select("script,style,noscript,svg,img,iframe,form"): x.decompose()
+    clean_html = "".join(str(b) for b in parts); mark_notes(parts)   # the PDF keeps the raised number, as the official page shows it
     part = re.match(r"PART\s+(\d+[A-Z]?)", title, re.I); pd = re.match(r"PRACTICE DIRECTION\s+(?:–\s*)?(\d+[A-Z]*)", title, re.I)
     topic = re.match(r"PRACTICE DIRECTION\s+[–-]\s+(.+)", title, re.I)
     short = short or (f"PD {topic.group(1).title()}" if topic and not pd else "")
-    short = f"CPR Part {part.group(1).upper()}" if part else f"PD {pd.group(1).upper()}" if pd else short or re.split(r"\s+[–-]\s+", title)[0]
+    short = f"CPR Part {part.group(1).upper()}" if part else f"PD {pd.group(1).upper()}" if pd else short or (title if title.startswith("CPR –") else re.split(r"\s+[–-]\s+", title)[0])
     secs, head, cur, hid = [], "", None, ""
     seen_words = Counter()
 
@@ -91,7 +101,6 @@ def parse(url, page, short="", page_name=""):
             cur["words"].append(text)
     for s in secs: s["words"] = "\n".join(s["words"])
     out = settle(secs)
-    clean_html = "".join(str(b) for b in parts)
     return dict(url=url, slug=page_name or slug(url), title=title, short=short, updated=updated, sections=out,
                 sha=hashlib.sha256("\n".join(s["ref"] + s["words"] for s in out).encode()).hexdigest()), clean_html
 
@@ -172,13 +181,14 @@ def pdf_link(d, s): return f"{LIVE}pdf/{d['slug']}.pdf#page={s.get('page') or 1}
 
 
 def compare(old, new):
-    o = {s["ref"]: s for s in old["sections"]}; n = {s["ref"]: s for s in new["sections"]}; rows = []
+    key = lambda s: re.sub(r"[\[\]]", "", s["ref"])   # a bracketed footnote number is not a new name
+    o = {key(s): s for s in old["sections"]}; n = {key(s): s for s in new["sections"]}; rows = []
     was = old["captured"]
     for r, s in n.items():
-        if r not in o: rows.append([TODAY, new["title"], r, "ADDED", "", s["words"], link(new, s), pdf_link(new, s), was, new["updated"]])
-        elif bare(o[r]["words"]) != bare(s["words"]): rows.append([TODAY, new["title"], r, "CHANGED", o[r]["words"], s["words"], link(new, s), pdf_link(new, s), was, new["updated"]])
+        if r not in o: rows.append([TODAY, new["title"], s["ref"], "ADDED", "", s["words"], link(new, s), pdf_link(new, s), was, new["updated"]])
+        elif bare(o[r]["words"]) != bare(s["words"]): rows.append([TODAY, new["title"], s["ref"], "CHANGED", o[r]["words"], s["words"], link(new, s), pdf_link(new, s), was, new["updated"]])
     for r, s in o.items():
-        if r not in n: rows.append([TODAY, new["title"], r, "REMOVED", s["words"], "", new["url"], f"{LIVE}pdf/{new['slug']}.pdf", was, new["updated"]])
+        if r not in n: rows.append([TODAY, new["title"], s["ref"], "REMOVED", s["words"], "", new["url"], f"{LIVE}pdf/{new['slug']}.pdf", was, new["updated"]])
     return rows
 
 
